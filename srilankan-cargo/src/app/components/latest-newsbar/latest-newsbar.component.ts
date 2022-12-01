@@ -1,0 +1,15 @@
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-latest-newsbar',
+  templateUrl: './latest-newsbar.component.html',
+  styleUrls: ['./latest-newsbar.component.scss']
+})
+export class LatestNewsbarComponent implements OnInit {
+
+  constructor() { }
+
+  ngOnInit(): void {
+  }
+
+}
