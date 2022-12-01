@@ -1,8 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
 
+@import '~bootstrap/scss/bootstrap';
 /* Importing Bootstrap SCSS file. */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400;1,500;1,700;1,900&display=swap');
-@import '~bootstrap/scss/bootstrap';
 
 $gray:#4D4D4D;
 $light-blue:#0088DD;
@@ -27,3 +27,4 @@ $orange:#F26122;
     background: #D9D9D9;
     box-shadow: 0px 4px 20px rgba(33, 33, 33, 0.5);
 }
+
