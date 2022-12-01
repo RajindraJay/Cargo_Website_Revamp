@@ -2,7 +2,7 @@ $light-blue: #0088dd;
 $dark-blue: #153d8a;
 
 .navbar {
-    .nav-link {
+    .nav-link{
         color: $light-blue !important;
         text-transform: uppercase;
         font-family: "Roboto", sans-serif;
@@ -12,6 +12,8 @@ $dark-blue: #153d8a;
             color: darkblue !important;
         }
     }
+
+   
 
     .nav-item {
         position: relative;
@@ -29,6 +31,17 @@ $dark-blue: #153d8a;
         &:hover::after{
            background: darkblue;
         }
+    }
+
+    .dropdown-menu{
+        a{
+            color:$light-blue
+
+        }
+        a:hover {
+            background-color: transparent;
+        }
+        
     }
 
 
