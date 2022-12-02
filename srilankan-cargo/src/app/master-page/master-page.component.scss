@@ -2,7 +2,7 @@ $light-blue: #0088dd;
 $dark-blue: #153d8a;
 
 .navbar {
-    .nav-link{
+    .nav-link {
         color: $light-blue !important;
         text-transform: uppercase;
         font-family: "Roboto", sans-serif;
@@ -13,7 +13,6 @@ $dark-blue: #153d8a;
         }
     }
 
-   
     .nav-item {
         position: relative;
         &::after {
@@ -21,130 +20,115 @@ $dark-blue: #153d8a;
             bottom: 0;
             left: 0;
             right: 0;
-            background:transparent;
+            background: transparent;
             width: 100%;
             content: "";
             height: 2px;
             transition: all 0.5s;
         }
-        &:hover::after{
-           background: darkblue;
+        &:hover::after {
+            background: darkblue;
         }
     }
 
-    .dropdown-menu{
+    .dropdown-menu {
         box-shadow: 0px 4px 20px rgba(0, 136, 221, 0.5);
-        span{
+        span {
             border-bottom: 2px solid transparent;
             transition: all 0.5s;
-            
         }
-        & span:hover{
+        & span:hover {
             border-bottom: 2px solid $dark-blue;
         }
-        
-       
 
-        a{
-            color:$light-blue
-
+        a {
+            color: $light-blue;
         }
         a:hover {
             background-color: transparent;
         }
-        
     }
-
-
 }
 
 /*---------Latest News Hedline------*/
-$duration:30s;
-.latest-news-headline{
-    background-color: black;
-    height:40px;
+$duration: 30s;
+.latest-news-headline {
+    background-color: #212121;
+    height: 40px;
     color: white;
-    & h6{
-        font-size:1rem;
+    & h6 {
+        font-size: 1rem;
         font-weight: 700;
         padding: 8px 0 8px 4px;
         text-transform: uppercase;
-
     }
-
-   
 }
 
 @-webkit-keyframes ticker {
     0% {
-      -webkit-transform: translate3d(0, 0, 0);
-      transform: translate3d(0, 0, 0);
-      visibility: visible;
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+        visibility: visible;
     }
-  
+
     100% {
-      -webkit-transform: translate3d(-100%, 0, 0);
-      transform: translate3d(-100%, 0, 0);
+        -webkit-transform: translate3d(-100%, 0, 0);
+        transform: translate3d(-100%, 0, 0);
     }
-  }
-  
-  @keyframes ticker {
+}
+
+@keyframes ticker {
     0% {
-      -webkit-transform: translate3d(0, 0, 0);
-      transform: translate3d(0, 0, 0);
-      visibility: visible;
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+        visibility: visible;
     }
-  
+
     100% {
-      -webkit-transform: translate3d(-100%, 0, 0);
-      transform: translate3d(-100%, 0, 0);
+        -webkit-transform: translate3d(-100%, 0, 0);
+        transform: translate3d(-100%, 0, 0);
     }
-  }
+}
 
-
-
-  .mask{
-    background: rgb(0,0,0);
-    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.678) 100%); 
-    width: 100%;height: 40px;
+.mask {
+    background: rgb(33, 33, 33);
+    background: linear-gradient(
+        90deg,
+        rgba(33, 33, 33, 0.28335084033613445) 61%,
+        rgba(33, 33, 33, 0.8295693277310925) 81%
+    );
+    width: 100%;
+    height: 40px;
     z-index: 1;
-  }
+}
 
- 
-  
-  .ticker-wrap {
+.ticker-wrap {
     overflow: hidden;
     padding-left: 100%;
-       
+
     .ticker {
-       
-  
-      display: inline-block;
-      white-space: nowrap;
-      padding-right: 100%;
-      box-sizing: content-box;
-      padding: 8px 0 8px 4px;
-     
-  
-      -webkit-animation-iteration-count: infinite; 
-              animation-iteration-count: infinite;
-      -webkit-animation-timing-function: linear;
-              animation-timing-function: linear;
-     -webkit-animation-name: ticker;
-             animation-name: ticker;
-      -webkit-animation-duration: $duration;
-              animation-duration: $duration;
-  
-      &__item {
-       
         display: inline-block;
-        font-size: 1rem;
-        color: white;   
-  
-      }
-  
+        white-space: nowrap;
+        padding-right: 100%;
+        box-sizing: content-box;
+        padding: 8px 0 8px 4px;
+
+        -webkit-animation-iteration-count: infinite;
+        animation-iteration-count: infinite;
+        -webkit-animation-timing-function: linear;
+        animation-timing-function: linear;
+        -webkit-animation-name: ticker;
+        animation-name: ticker;
+        -webkit-animation-duration: $duration;
+        animation-duration: $duration;
+
+        &__item {
+            display: inline-block;
+            font-size: 1rem;
+            color: white;
+        }
     }
-  
-  }
-  
-  
+}
+
+
+/*-------footer section------*/
