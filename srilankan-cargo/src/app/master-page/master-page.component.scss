@@ -138,6 +138,20 @@ $duration: 30s;
 footer{
     background-color: $dark;
     color: white;
+    .footer-nav-1{
+        background-color: #161616;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+        border-radius: 5px;
+        text-align: center;
+    }
+
+    .footer-nav-2{
+        h3{
+            text-transform: uppercase;
+            margin: 0;
+        }
+        
+    }
    
 
 }
