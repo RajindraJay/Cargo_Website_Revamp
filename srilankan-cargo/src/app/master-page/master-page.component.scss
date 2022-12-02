@@ -1,5 +1,7 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
+$dark:#212121;
+
 
 .navbar {
     .nav-link {
@@ -54,7 +56,7 @@ $dark-blue: #153d8a;
 /*---------Latest News Hedline------*/
 $duration: 30s;
 .latest-news-headline {
-    background-color: #212121;
+    background-color: $dark;
    
     color: white;
     & h6 {
@@ -133,3 +135,9 @@ $duration: 30s;
 
 
 /*-------footer section------*/
+footer{
+    background-color: $dark;
+    color: white;
+   
+
+}

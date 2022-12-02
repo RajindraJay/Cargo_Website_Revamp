@@ -9,12 +9,12 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item dropdown">
+        <li class="nav-item pt-2">
           <a class="nav-link" href="#">
             Home
           </a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item pt-2">
           <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             About Us
           </a>
@@ -28,7 +28,7 @@
             <li><a class="dropdown-item" href="#"><span>GSA Advertisements</span></a></li>
           </ul>
         </li>
-        <li class="nav-item">
+        <li class="nav-item pt-2">
           <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Products
           </a>
@@ -39,7 +39,7 @@
 
           </ul>
         </li>
-        <li class="nav-item">
+        <li class="nav-item pt-2">
           <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Ground Handling
           </a>
@@ -52,7 +52,7 @@
 
           </ul>
         </li>
-        <li class="nav-item">
+        <li class="nav-item pt-2">
           <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Help & Support
           </a>
@@ -63,7 +63,7 @@
           </ul>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#"><i class="bi bi-person-fill"></i> | login</a>
+          <a class="nav-link" href="#"><button mat-raised-button color="primary"><i class="bi bi-person-fill"></i> LOGIN</button></a>
         </li>
       </ul>
     </div>
@@ -92,14 +92,36 @@
         </div>
       </div>
 
-
-
     </div>
   </div>
 </div>
 
+<router-outlet></router-outlet>
+
 
 <!-- footer section -->
 <footer class="footer">
+  <!---Footer Upper Part---->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <img src="/assets/images/logo.png" alt="footer logo" width="215" height="40">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. </p>
+        <p>For more information,<b>Follow Us</b></p>
+        <div class="row">
+          <div class="col-md-2"><i class="bi bi-linkedin"></i></div>
+          <div class="col-md-2"><i class="bi bi-facebook"></i></div>
+          <div class="col-md-2"><i class="bi bi-twitter"></i></div>
+          <div class="col-md-2"><i class="bi bi-youtube"></i></div>
+          <div class="col-md-2"><i class="bi bi-instagram"></i></div>
+          
+        </div>
+
+      
+      </div>
+      <div  class="col-md-8"></div>
+      
+    </div>
+  </div>
 
 </footer>
