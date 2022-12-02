@@ -135,7 +135,7 @@ $duration: 30s;
 
 
 /*-------footer section------*/
-footer{
+.footer-upper-part{
     background-color: $dark;
     color: white;
     .footer-nav-1{
@@ -154,4 +154,14 @@ footer{
     }
    
 
+}
+
+.footer-lower-part{
+    background-color: #161616;
+    color: white;
+    font-size: small;
+
+    .nav-link{
+        text-align: center;
+    }
 }
