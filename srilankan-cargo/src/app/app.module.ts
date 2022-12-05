@@ -10,6 +10,8 @@ import { FooterComponent } from './components/footer/footer.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatButtonModule} from '@angular/material/button';
+import { FloatingButtonComponent } from './components/floating-button/floating-button.component';
+import { MatIconModule } from '@angular/material/icon';
 
 @NgModule({
   declarations: [
@@ -17,14 +19,16 @@ import {MatButtonModule} from '@angular/material/button';
     MasterPageComponent,
     NavbarComponent,
     LatestNewsbarComponent,
-    FooterComponent
+    FooterComponent,
+    FloatingButtonComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     NgbModule,
     BrowserAnimationsModule,
-    MatButtonModule
+    MatButtonModule,
+    MatIconModule
   ],
   providers: [],
   bootstrap: [AppComponent]
