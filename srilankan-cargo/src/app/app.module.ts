@@ -28,7 +28,8 @@ import { MatIconModule } from '@angular/material/icon';
     NgbModule,
     BrowserAnimationsModule,
     MatButtonModule,
-    MatIconModule
+    MatIconModule,
+  
   ],
   providers: [],
   bootstrap: [AppComponent]
