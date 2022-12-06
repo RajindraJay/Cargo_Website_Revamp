@@ -12,6 +12,9 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatButtonModule} from '@angular/material/button';
 import { FloatingButtonComponent } from './components/floating-button/floating-button.component';
 import { MatIconModule } from '@angular/material/icon';
+import { HomeComponent } from './pages/home/home.component';
+import { SwiperModule } from 'swiper/angular';
+import { MainCaroselItemComponent } from './components/slide-items/main-carosel-item/main-carosel-item.component';
 
 @NgModule({
   declarations: [
@@ -20,7 +23,9 @@ import { MatIconModule } from '@angular/material/icon';
     NavbarComponent,
     LatestNewsbarComponent,
     FooterComponent,
-    FloatingButtonComponent
+    FloatingButtonComponent,
+    HomeComponent,
+    MainCaroselItemComponent
   ],
   imports: [
     BrowserModule,
@@ -29,6 +34,7 @@ import { MatIconModule } from '@angular/material/icon';
     BrowserAnimationsModule,
     MatButtonModule,
     MatIconModule,
+    SwiperModule
   
   ],
   providers: [],

@@ -12,4 +12,12 @@ export class MasterPageComponent implements OnInit {
   ngOnInit(): void {
   }
 
+  navMenuList = [
+    {
+      id: 1,
+      text: 'Home',
+      url:''
+    },
+  ]
+
 }

@@ -1,3 +1,7 @@
-<div class="main-carosel-section">
-    <p>Working</p>
+<div class="main-carousel-section">
+    <swiper [config]="mainCarouselConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let image of mainCaroselItems">
+            <app-main-carosel-item class="d-flex main-carousel" [data]='image'></app-main-carosel-item>
+        </ng-template>
+    </swiper>
 </div>
