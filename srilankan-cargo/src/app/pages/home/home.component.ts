@@ -27,28 +27,21 @@ export class HomeComponent implements OnInit {
       id: 1,
       title: 'Title 1',
       caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-1.png',
+      imgUrl: '/assets/images/main-carousel/img-1.jpg',
       btnOneDisplay: 'd-none',
     },
     {
       id: 2,
       title: 'Title 2',
       caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-2.png',
+      imgUrl: '/assets/images/main-carousel/img-2.jpg',
       btnOneDisplay: '',
     },
     {
       id: 3,
       title: 'Title 3',
       caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-3.png',
-      btnOneDisplay: '',
-    },
-    {
-      id: 4,
-      title: 'Title 4',
-      caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-4.png',
+      imgUrl: '/assets/images/main-carousel/img-3.jpg',
       btnOneDisplay: '',
     }
   ]

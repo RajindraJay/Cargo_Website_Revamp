@@ -1,8 +1,33 @@
 <!-- Main Carosel Section -->
 <div class="main-carousel-section">
-    <swiper [config]="mainCarouselConfig" class="mySwiper">
-        <ng-template swiperSlide *ngFor="let image of mainCaroselItems">
-            <app-main-carosel-item class="d-flex main-carousel" [data]='image'></app-main-carosel-item>
-        </ng-template>
-    </swiper>
+  <swiper [config]="mainCarouselConfig" class="mySwiper">
+    <ng-template swiperSlide *ngFor="let image of mainCaroselItems">
+      <app-main-carosel-item
+        class="d-flex main-carousel"
+        [data]="image"
+      ></app-main-carosel-item>
+    </ng-template>
+  </swiper>
+</div>
+
+<!-- Booking widget and Schedule section -->
+<div class="booking-widget-schedule-section">
+  <div class="container">
+    <div class="row position-relative">
+      <div class="col-md-12">
+        <div class="row d-flex justify-content-evenly">
+            <div class="col-md-3 col-sm-3 col-3 booking-widget-btn m-1">
+                <h3 class="text-center mt-3">Request Quote</h3>
+              </div>
+              <div class="col-md-3 col-sm-3 col-3 booking-widget-btn m-1">
+                <h3 class="text-center mt-3">Book Now</h3>
+              </div>
+              <div class="col-md-3 col-sm-3 col-3 booking-widget-btn m-1">
+                <h3 class="text-center mt-3">Track Shipment</h3>
+              </div>
+        </div>
+       
+      </div>
+    </div>
+  </div>
 </div>
