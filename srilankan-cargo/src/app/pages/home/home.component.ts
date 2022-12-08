@@ -20,6 +20,8 @@ export class HomeComponent implements OnInit {
   ngOnInit(): void {
   }
 
+  /*----Main Carosel Items---------*/
+
   mainCaroselItems = [
     {
       id: 1,
@@ -51,6 +53,8 @@ export class HomeComponent implements OnInit {
     }
   ]
 
+  /*----Main Carosel Configurations-------*/
+
   mainCarouselConfig : SwiperOptions = {
     spaceBetween:30,
     effect:'fade',
@@ -64,5 +68,8 @@ export class HomeComponent implements OnInit {
     },
     navigation: true
   }
+
+
+ 
 
 }

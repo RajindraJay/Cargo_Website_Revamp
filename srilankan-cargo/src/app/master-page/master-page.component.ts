@@ -12,12 +12,19 @@ export class MasterPageComponent implements OnInit {
   ngOnInit(): void {
   }
 
-  navMenuList = [
+   /*------Latest News Data-------*/
+   latestNewsItems=[
     {
-      id: 1,
-      text: 'Home',
-      url:''
+      news_id:1,
+      news_content:"News 1 Content"
     },
-  ]
-
+    {
+      news_id:2,
+      news_content:"News 2 Content"
+    },
+    {
+      news_id:3,
+      news_content:"News 3 Content"
+    }
+  ];
 }
