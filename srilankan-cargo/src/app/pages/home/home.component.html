@@ -1,0 +1,66 @@
+<!-- Main Carosel Section -->
+<div class="main-carousel-section">
+  <swiper [config]="mainCarouselConfig" class="mySwiper">
+    <ng-template swiperSlide *ngFor="let image of mainCaroselItems">
+      <app-main-carosel-item
+        class="d-flex main-carousel"
+        [data]="image"
+      ></app-main-carosel-item>
+    </ng-template>
+  </swiper>
+</div>
+
+<!-- Booking widget and Schedule section -->
+<div class="booking-widget-schedule-section">
+  <div class="container">
+    <div class="row position-relative">
+      <div class="col-md-12">
+        <div class="row d-flex justify-content-evenly">
+          <div
+            *ngFor="let widget of booking_widget_data"
+            class="col-md-4 col-sm-4 col-4"
+          >
+            <button class="booking-widget-btn">
+              <span class="widget-body-large"><i class="{{ widget.widget_icon_class }}"></i>&nbsp;&nbsp;{{
+                  widget.widget_body
+                }}</span
+              >
+              <span class="widget-body-mobile">{{widget.widget_body_mobile}}</span>
+            </button>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-2">
+            <h2>Flight Schedule</h2>
+          </div>
+          <div class="col-md-8">
+            <mat-form-field appearance="fill">
+              <mat-label>State</mat-label>
+              <mat-select>
+                <mat-option>None</mat-option>
+                <mat-option>Test-1</mat-option>
+              </mat-select>
+            </mat-form-field>
+            <mat-form-field appearance="fill">
+              <mat-label>State</mat-label>
+              <mat-select>
+                <mat-option>None</mat-option>
+                <mat-option>Test-1</mat-option>
+              </mat-select>
+            </mat-form-field>
+           
+            <mat-form-field appearance="fill">
+              <mat-label>Custom calendar header</mat-label>
+              <input matInput [matDatepicker]="picker">
+              <mat-hint>MM/DD/YYYY</mat-hint>
+              <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+              <mat-datepicker #picker></mat-datepicker>
+            </mat-form-field>
+
+          </div>
+          <div class="col-md-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
