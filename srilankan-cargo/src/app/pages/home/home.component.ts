@@ -86,6 +86,24 @@ export class HomeComponent implements OnInit {
     },
   ]
 
+  /*---------Selection------*/
+  states: string[] = [
+    'Alabama',
+    'Alaska',
+    'Arizona',
+    'Arkansas',
+    'California',
+    'Colorado',
+    'Connecticut',
+    'Delaware',
+    'Florida',
+    'Georgia',
+    'Hawaii',
+    'Idaho',
+    'Illinois',
+    'Indiana',
+    'Iowa']
+
 
  
 
