@@ -2,6 +2,7 @@
 @import "~swiper/css/pagination";
 @import "~swiper/css/navigation";
 $light-blue: #0088dd;
+$dark-blue: #153d8a;
 .main-carousel-section {
   .swiper {
     width: 100%;
@@ -51,17 +52,18 @@ $light-blue: #0088dd;
   }
 }
 
-/*------------Booking Widgets and Flight Schedule section----*/
+/*------------Booking Widgets---*/
 .booking-widget-btn {
   cursor: pointer;
-  border:3px solid transparent;
+  border: 3px solid transparent;
   box-shadow: 0px 4px 20px rgba(0, 136, 221, 0.5);
   border-radius: 15px;
   top: 30px;
   width: 100%;
   padding: 1rem;
   transition: 0.3s;
-  span{
+  color: $dark-blue;
+  span {
     font-size: small;
     font-weight: 500;
     transition: 0.3s;
@@ -74,6 +76,23 @@ $light-blue: #0088dd;
   span {
     font-size: large;
     font-weight: 600;
+    color: white;
   }
-  
 }
+
+@media (min-width: 426px) {
+  .widget-body-mobile {
+    display: none;
+  }
+}
+
+@media (max-width: 425px) {
+  .widget-body-large {
+    display: none;
+  }
+  .booking-widget-btn {
+    padding: 0.5rem;
+  }
+}
+
+/**------Flight Schedule section-------**/

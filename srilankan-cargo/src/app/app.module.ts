@@ -15,6 +15,11 @@ import { MatIconModule } from '@angular/material/icon';
 import { HomeComponent } from './pages/home/home.component';
 import { SwiperModule } from 'swiper/angular';
 import { MainCaroselItemComponent } from './components/slide-items/main-carosel-item/main-carosel-item.component';
+import { MatInputModule } from '@angular/material/input';
+import { MatFormFieldModule } from "@angular/material/form-field";
+import {MatSelectModule} from "@angular/material/select";
+import {MatDatepickerModule} from '@angular/material/datepicker';
+import { MatNativeDateModule } from '@angular/material/core';
 
 @NgModule({
   declarations: [
@@ -34,7 +39,12 @@ import { MainCaroselItemComponent } from './components/slide-items/main-carosel-
     BrowserAnimationsModule,
     MatButtonModule,
     MatIconModule,
-    SwiperModule
+    SwiperModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatSelectModule,
+    MatDatepickerModule,
+    MatNativeDateModule
   
   ],
   providers: [],

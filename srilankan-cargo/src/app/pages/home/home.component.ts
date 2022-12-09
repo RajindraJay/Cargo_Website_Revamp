@@ -18,7 +18,9 @@ export class HomeComponent implements OnInit {
   constructor() { }
 
   ngOnInit(): void {
+   
   }
+  
 
   /*----Main Carosel Items---------*/
 
@@ -61,6 +63,28 @@ export class HomeComponent implements OnInit {
     },
     navigation: true
   }
+
+  /*------Booking widget dynamic data----*/
+  booking_widget_data=[
+    {
+      id:1,
+      widget_icon_class:"bi bi-card-text",
+      widget_body:"Request Quote",
+      widget_body_mobile:"Request"
+    },
+    {
+      id:2,
+      widget_icon_class:"bi bi-hand-index",
+      widget_body:"Book Now",
+      widget_body_mobile:"Book"
+    },
+    {
+      id:3,
+      widget_icon_class:"bi bi-globe-americas",
+      widget_body:"Track Shipment",
+      widget_body_mobile:"Track"
+    },
+  ]
 
 
  
