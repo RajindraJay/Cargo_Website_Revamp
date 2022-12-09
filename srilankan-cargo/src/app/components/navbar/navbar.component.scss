@@ -47,6 +47,10 @@ $dark:#212121;
 
     .nav-item {
         position: relative;
+        button{
+            background-color:$light-blue;
+            color: white;
+        }
        
     }
 

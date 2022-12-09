@@ -1,14 +1,14 @@
 @import "~swiper/css";
 @import "~swiper/css/pagination";
 @import "~swiper/css/navigation";
-
+$light-blue: #0088dd;
 .main-carousel-section {
-    .swiper{
-        width: 100%;
-        height: 85vh;
-    }
+  .swiper {
+    width: 100%;
+    height: 85vh;
+  }
 
-      // Swiper navigation button styles
+  // Swiper navigation button styles
   .swiper-button-next,
   .swiper-rtl .swiper-button-prev,
   .swiper-button-prev,
@@ -28,7 +28,6 @@
 
   // Swiper carousel indicator styles
   .swiper-pagination-bullet {
-   
     width: 24px;
     height: 8px;
     border-radius: 10px;
@@ -47,35 +46,34 @@
     overflow: hidden;
   }
 
-  .swiper-pagination-horizontal{
+  .swiper-pagination-horizontal {
     bottom: 3.5rem;
   }
-
-
 }
 
 /*------------Booking Widgets and Flight Schedule section----*/
-.booking-widget-btn{
+.booking-widget-btn {
   cursor: pointer;
+  border:3px solid transparent;
   box-shadow: 0px 4px 20px rgba(0, 136, 221, 0.5);
   border-radius: 15px;
-  background-color: white;
-  top:30px;
-  h3{
-    font-weight: 400;
-    transform: scale(1);
-    width: 100%;
-    height: 100%;
-    transform: transition all 1s;
+  top: 30px;
+  width: 100%;
+  padding: 1rem;
+  transition: 0.3s;
+  span{
+    font-size: small;
+    font-weight: 500;
+    transition: 0.3s;
   }
-  h3:hover{
-    font-weight: 700;
-    transform: scale(1.2);
-  }
- 
-}
-.booking-widget-btn:hover{
-  background-color:#0088DD;
-  color: white;
 }
 
+.booking-widget-btn:hover {
+  background-color: $light-blue;
+  border: 3px solid white;
+  span {
+    font-size: large;
+    font-weight: 600;
+  }
+  
+}
