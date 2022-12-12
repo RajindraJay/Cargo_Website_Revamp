@@ -3,7 +3,8 @@ $dark-blue: #153d8a;
 /*------------Booking Widgets---*/
 .booking-widget-btn {
     cursor: pointer;
-    border: 3px solid transparent;
+    border: 1px solid rgba(0, 136, 221, 0.3);
+    //border: 3px solid transparent;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     // box-shadow: 0px 4px 20px rgba(0, 136, 221, 0.5);
     border-radius: 15px;
@@ -13,8 +14,14 @@ $dark-blue: #153d8a;
     transition: 0.3s;
     color: $dark-blue;
     background-color: white;
-    span {
+    .widget-body-large {
       font-size: medium;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .widget-body-mobile{
+        font-size: small;
       font-weight: 500;
       transition: 0.3s;
     }
@@ -23,13 +30,19 @@ $dark-blue: #153d8a;
   .booking-widget-btn:hover {
     background-color: $light-blue;
     border: 3px solid white;
-    span {
+    .widget-body-large {
       font-size: large;
       font-weight: 600;
       color: white;
     }
+    .widget-body-mobile{
+        font-size:medium;
+        font-weight: 500;
+        color: white;
+    }
   }
-  
+
+ 
   @media (min-width: 426px) {
     .widget-body-mobile {
       display: none;
@@ -43,10 +56,15 @@ $dark-blue: #153d8a;
     .booking-widget-btn {
       padding: 0.5rem;
     }
+    .form-select,.form-control{
+        margin-bottom:1rem !important;
+    }
+    
   }
   
   /**------Flight Schedule section-------**/
   .flight-schedule-section{
+    border: 1px solid rgba(0, 136, 221, 0.3);
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     border-radius: 15px;
     h3{

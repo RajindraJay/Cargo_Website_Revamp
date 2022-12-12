@@ -7,9 +7,12 @@ import { Component, Input, OnInit } from '@angular/core';
 })
 export class WidgetsFlightScheduleComponent implements OnInit {
   @Input() button_data: any
+  @Input() originData:any
+  @Input() destinationData:any
   constructor() { }
 
   ngOnInit(): void {
+    
   }
 
 }

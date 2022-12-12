@@ -15,16 +15,9 @@ SwiperCore.use([Pagination, Navigation]);
 })
 export class HomeComponent implements OnInit {
 
-  constructor() { }
+   /*----Main Carosel Items---------*/
 
-  ngOnInit(): void {
-   
-  }
-  
-
-  /*----Main Carosel Items---------*/
-
-  mainCaroselItems = [
+   mainCaroselItems = [
     {
       id: 1,
       title: 'Title 1',
@@ -86,23 +79,38 @@ export class HomeComponent implements OnInit {
     },
   ]
 
-  /*---------Selection------*/
-  states: string[] = [
-    'Alabama',
-    'Alaska',
-    'Arizona',
-    'Arkansas',
-    'California',
-    'Colorado',
-    'Connecticut',
-    'Delaware',
-    'Florida',
-    'Georgia',
-    'Hawaii',
-    'Idaho',
-    'Illinois',
-    'Indiana',
-    'Iowa']
+  /*--------Origin and Destination api data-----------*/
+  origin_data=[
+    {
+      "value":"location-1",
+      "displayName":"location-1"
+    },
+    {
+      "value":"location-2",
+      "displayName":"location-2"
+    }
+  ]
+  destination_data=[
+    {
+      "value":"location-destination-1",
+      "displayName":"location-destination-1"
+    },
+    {
+      "value":"location-destination-2",
+      "displayName":"location-destination-2"
+    }
+  ]
+
+
+  constructor() { }
+
+  ngOnInit(): void {
+   
+  }
+  
+
+ 
+  
 
 
  
