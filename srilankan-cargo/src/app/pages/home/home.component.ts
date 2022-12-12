@@ -70,7 +70,7 @@ export class HomeComponent implements OnInit {
       id:1,
       widget_icon_class:"bi bi-card-text",
       widget_body:"Request Quote",
-      widget_body_mobile:"Request"
+      widget_body_mobile:"Quote"
     },
     {
       id:2,
