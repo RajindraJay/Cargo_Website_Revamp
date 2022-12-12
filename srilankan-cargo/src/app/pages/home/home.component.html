@@ -21,11 +21,11 @@
             class="col-md-4 col-sm-4 col-4"
           >
             <button class="booking-widget-btn">
-              <span class="widget-body-large"><i class="{{ widget.widget_icon_class }}"></i>&nbsp;&nbsp;{{
-                  widget.widget_body
+              <span class="widget-body-large"><i class="{{ widget.widgetbtn_icon }}"></i>&nbsp;&nbsp;{{
+                  widget.widgetbtn_name
                 }}</span
               >
-              <span class="widget-body-mobile">{{widget.widget_body_mobile}}</span>
+              <span class="widget-body-mobile">{{widget.widgetbtn_mobile}}</span>
             </button>
           </div>
         </div>
@@ -48,7 +48,7 @@
                 <mat-option>Test-1</mat-option>
               </mat-select>
             </mat-form-field>
-           
+
             <mat-form-field appearance="fill">
               <mat-label>Custom calendar header</mat-label>
               <input matInput [matDatepicker]="picker">

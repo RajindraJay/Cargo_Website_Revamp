@@ -20,22 +20,22 @@ export class HomeComponent implements OnInit {
     {
       id: 1,
       title: 'Title 1 Offline',
-      caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-1.jpg',
+      content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+      image: '/assets/images/main-carousel/img-1.jpg',
       btnOneDisplay: 'd-none',
     },
     {
       id: 2,
       title: 'Title 2',
-      caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-2.jpg',
+      content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+      image: '/assets/images/main-carousel/img-2.jpg',
       btnOneDisplay: '',
     },
     {
       id: 3,
       title: 'Title 3',
-      caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      imgUrl: '/assets/images/main-carousel/img-3.jpg',
+      content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+      image: '/assets/images/main-carousel/img-3.jpg',
       btnOneDisplay: '',
     }
   ];
@@ -59,21 +59,21 @@ export class HomeComponent implements OnInit {
   booking_widget_data=[
     {
       id:1,
-      widget_icon_class:"bi bi-card-text",
-      widget_body:"Request Quote",
-      widget_body_mobile:"Request"
+      widgetbtn_icon:"bi bi-card-text",
+      widgetbtn_name:"Request Quote",
+      widgetbtn_mobile:"Request"
     },
     {
       id:2,
-      widget_icon_class:"bi bi-hand-index",
-      widget_body:"Book Now",
-      widget_body_mobile:"Book"
+      widgetbtn_icon:"bi bi-hand-index",
+      widgetbtn_name:"Book Now",
+      widgetbtn_mobile:"Book"
     },
     {
       id:3,
-      widget_icon_class:"bi bi-globe-americas",
-      widget_body:"Track Shipment",
-      widget_body_mobile:"Track"
+      widgetbtn_icon:"bi bi-globe-americas",
+      widgetbtn_name:"Track Shipment",
+      widgetbtn_mobile:"Track"
     },
   ];
 
@@ -81,7 +81,7 @@ export class HomeComponent implements OnInit {
   data :any = {
     PageCode : "PA002",
     InnerPageCode : "IP006",
-    CompoentList : ["COM009"],
+    CompoentList : ["COM009","COM014"],
     LanguageCode : "CLG001",
   }
   constructor(private contentService:ContentServices) { }
@@ -90,7 +90,7 @@ export class HomeComponent implements OnInit {
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.mainCaroselItems = JSON.parse(result[0].subComponent);
-        console.log(this.mainCaroselItems);
+        this.booking_widget_data = JSON.parse(result[1].subComponent);
       }
     );
   }
