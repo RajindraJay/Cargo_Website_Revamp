@@ -18,12 +18,12 @@ export class MasterPageComponent implements OnInit {
         {
           ComponentCode: "COM008",
           SequenceNo: 2,
-          news_content: "News 01"
+          news_content: "News 02"
         },
         {
           ComponentCode: "COM008",
           SequenceNo: 3,
-          news_content: "News 01"
+          news_content: "News 03"
         }
       ];
   data :any = {

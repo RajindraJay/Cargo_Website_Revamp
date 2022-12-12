@@ -3,6 +3,7 @@ import { SwiperComponent } from "swiper/angular";
 
 // import Swiper core and required modules
 import SwiperCore, { EffectFade, Autoplay, Pagination, Navigation, SwiperOptions } from "swiper";
+import { ContentServices } from 'src/content.service';
 
 // install Swiper modules
 SwiperCore.use([Pagination, Navigation]);
@@ -14,20 +15,11 @@ SwiperCore.use([Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-
-  constructor() { }
-
-  ngOnInit(): void {
-   
-  }
-  
-
   /*----Main Carosel Items---------*/
-
   mainCaroselItems = [
     {
       id: 1,
-      title: 'Title 1',
+      title: 'Title 1 Offline',
       caption: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
       imgUrl: '/assets/images/main-carousel/img-1.jpg',
       btnOneDisplay: 'd-none',
@@ -46,23 +38,22 @@ export class HomeComponent implements OnInit {
       imgUrl: '/assets/images/main-carousel/img-3.jpg',
       btnOneDisplay: '',
     }
-  ]
+  ];
 
   /*----Main Carosel Configurations-------*/
-
   mainCarouselConfig : SwiperOptions = {
-    spaceBetween:30,
-    effect:'fade',
-    centeredSlides:true,
-    autoplay:{
-      delay: 3500,
-      disableOnInteraction: false
-    },
-    pagination: {
-      clickable: true
-    },
-    navigation: true
-  }
+      spaceBetween:30,
+      effect:'fade',
+      centeredSlides:true,
+      autoplay:{
+        delay: 3500,
+        disableOnInteraction: false
+      },
+      pagination: {
+        clickable: true
+      },
+      navigation: true
+  };
 
   /*------Booking widget dynamic data----*/
   booking_widget_data=[
@@ -84,9 +75,34 @@ export class HomeComponent implements OnInit {
       widget_body:"Track Shipment",
       widget_body_mobile:"Track"
     },
-  ]
+  ];
+
+  /*------API Page Data----*/
+  data :any = {
+    PageCode : "PA002",
+    InnerPageCode : "IP006",
+    CompoentList : ["COM009"],
+    LanguageCode : "CLG001",
+  }
+  constructor(private contentService:ContentServices) { }
+
+  ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe(
+      result=>{
+        this.mainCaroselItems = JSON.parse(result[0].subComponent);
+        console.log(this.mainCaroselItems);
+      }
+    );
+  }
 
 
- 
+
+
+
+
+
+
+
+
 
 }
