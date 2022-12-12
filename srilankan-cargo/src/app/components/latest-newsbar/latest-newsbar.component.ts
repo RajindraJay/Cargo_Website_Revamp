@@ -12,8 +12,6 @@ export class LatestNewsbarComponent implements OnInit {
   constructor() { }
 
   ngOnInit() {
-  //  this.newsHeadlineList= this.appendNewsData();
-  // console.log(this.data);
 
   }
 

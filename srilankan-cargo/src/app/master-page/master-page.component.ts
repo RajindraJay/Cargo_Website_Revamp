@@ -8,7 +8,7 @@ import { ContentServices } from 'src/content.service';
 })
 export class MasterPageComponent implements OnInit {
 
-    // /*------Latest News Default Data-------*/
+    // /*------Latest News Default git Data-------*/
   latestNewsItems=[
         {
           ComponentCode: "COM008",
