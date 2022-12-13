@@ -88,11 +88,21 @@ export class HomeComponent implements OnInit {
     },
   ];
 
+  /*------Flight Shedule bar Contnet Data----*/
+  shedule_bar_data = [
+    {
+      id: 1,
+      shedule_title: 'Flight Schedule O',
+      shedule_btnTxt: 'Find Schedule O',
+      shedule_btnUrl: '#',
+    },
+  ];
+
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009', 'COM014'],
+    CompoentList: ['COM009','COM014','COM013'],
     LanguageCode: 'CLG001',
   };
 
@@ -102,6 +112,7 @@ export class HomeComponent implements OnInit {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
+      this.shedule_bar_data = JSON.parse(result[2].subComponent);
     });
   }
 }

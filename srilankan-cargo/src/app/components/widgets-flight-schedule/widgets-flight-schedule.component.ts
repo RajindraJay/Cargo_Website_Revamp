@@ -12,7 +12,9 @@ declare function getarrivalairports(data: any): any;
   styleUrls: ['./widgets-flight-schedule.component.scss'],
 })
 export class WidgetsFlightScheduleComponent implements OnInit {
+
   @Input() button_data: any;
+  @Input() data:any;
   departure_airports = [];
   arival_airports = [];
 
