@@ -1,13 +1,15 @@
 import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 
+// declare function test():any;
 @Component({
   selector: 'app-master-page',
   templateUrl: './master-page.component.html',
   styleUrls: ['./master-page.component.scss']
 })
-export class MasterPageComponent implements OnInit {
 
+export class MasterPageComponent implements OnInit {
+  // city=[];
     // /*------Latest News Default git Data-------*/
   latestNewsItems=[
         {
@@ -26,6 +28,7 @@ export class MasterPageComponent implements OnInit {
           news_content: "News 03"
         }
       ];
+
   data :any = {
     PageCode : "PA002",
     InnerPageCode : "IP006",
@@ -33,9 +36,13 @@ export class MasterPageComponent implements OnInit {
     LanguageCode : "CLG001",
   }
   newsHeadlineList: any;
-  constructor(private contentService:ContentServices) { }
+  constructor(private contentService:ContentServices) {
+    // this.city=test();
+    // console.log(this.city);
+   }
 
   ngOnInit(): void {
+    // console.log(this.city);
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.latestNewsItems = JSON.parse(result[0].subComponent);
@@ -44,3 +51,5 @@ export class MasterPageComponent implements OnInit {
   }
 
 }
+
+
