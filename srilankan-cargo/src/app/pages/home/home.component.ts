@@ -47,6 +47,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 1 Offline',
       content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
       image: '/assets/images/main-carousel/img-1.jpg',
+      btnOneText:'Explore',
       btnOneDisplay: 'd-none',
     },
     {
@@ -54,6 +55,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 2',
       content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
       image: '/assets/images/main-carousel/img-2.jpg',
+      btnOneText:'Explore',
       btnOneDisplay: '',
     },
     {
@@ -61,6 +63,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 3',
       content: 'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
       image: '/assets/images/main-carousel/img-3.jpg',
+      btnOneText:'Explore',
       btnOneDisplay: '',
     }
   ];

@@ -23,6 +23,7 @@ import { MatNativeDateModule } from '@angular/material/core';
 import { HttpClientModule } from '@angular/common/http';
 import {TextFieldModule} from '@angular/cdk/text-field';
 import { WidgetsFlightScheduleComponent } from './components/widgets-flight-schedule/widgets-flight-schedule.component';
+import { ProductCategoryItemComponent } from './components/product-category-item/product-category-item.component';
 
 @NgModule({
   declarations: [
@@ -34,7 +35,8 @@ import { WidgetsFlightScheduleComponent } from './components/widgets-flight-sche
     FloatingButtonComponent,
     HomeComponent,
     MainCaroselItemComponent,
-    WidgetsFlightScheduleComponent
+    WidgetsFlightScheduleComponent,
+    ProductCategoryItemComponent
   ],
   imports: [
     BrowserModule,
