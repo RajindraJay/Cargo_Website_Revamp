@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-master-page',
@@ -7,24 +8,39 @@ import { Component, OnInit } from '@angular/core';
 })
 export class MasterPageComponent implements OnInit {
 
-  constructor() { }
+    // /*------Latest News Default git Data-------*/
+  latestNewsItems=[
+        {
+          ComponentCode: "COM008",
+          SequenceNo: 1,
+          news_content: "News 01"
+        },
+        {
+          ComponentCode: "COM008",
+          SequenceNo: 2,
+          news_content: "News 02"
+        },
+        {
+          ComponentCode: "COM008",
+          SequenceNo: 3,
+          news_content: "News 03"
+        }
+      ];
+  data :any = {
+    PageCode : "PA002",
+    InnerPageCode : "IP006",
+    CompoentList : ["COM008"],
+    LanguageCode : "CLG001",
+  }
+  newsHeadlineList: any;
+  constructor(private contentService:ContentServices) { }
 
   ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe(
+      result=>{
+        this.latestNewsItems = JSON.parse(result[0].subComponent);
+      }
+    );
   }
 
-   /*------Latest News Data-------*/
-   latestNewsItems=[
-    {
-      news_id:1,
-      news_content:"News 1 Content"
-    },
-    {
-      news_id:2,
-      news_content:"News 2 Content"
-    },
-    {
-      news_id:3,
-      news_content:"News 3 Content"
-    }
-  ];
 }

@@ -6,24 +6,15 @@ import { Component, Input, OnInit } from '@angular/core';
   styleUrls: ['./latest-newsbar.component.scss']
 })
 export class LatestNewsbarComponent implements OnInit {
-  
-  @Input() data: any
-  newsHeadlineList : string = '';
+
+  @Input() data: any;
 
   constructor() { }
 
-  ngOnInit(): void {
-   this.newsHeadlineList= this.appendNewsData();
-  
+  ngOnInit() {
+
   }
 
-  appendNewsData():string{
-    let newsGap='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'
-    for(let i in this.data){
-      this.newsHeadlineList+=this.data[i]["news_content"]+newsGap;
-    }
-    return this.newsHeadlineList;
-  }
 
 
 }

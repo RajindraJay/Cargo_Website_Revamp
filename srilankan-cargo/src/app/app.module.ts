@@ -20,6 +20,9 @@ import { MatFormFieldModule } from "@angular/material/form-field";
 import {MatSelectModule} from "@angular/material/select";
 import {MatDatepickerModule} from '@angular/material/datepicker';
 import { MatNativeDateModule } from '@angular/material/core';
+import { HttpClientModule } from '@angular/common/http';
+import {TextFieldModule} from '@angular/cdk/text-field';
+import { WidgetsFlightScheduleComponent } from './components/widgets-flight-schedule/widgets-flight-schedule.component';
 
 @NgModule({
   declarations: [
@@ -30,7 +33,8 @@ import { MatNativeDateModule } from '@angular/material/core';
     FooterComponent,
     FloatingButtonComponent,
     HomeComponent,
-    MainCaroselItemComponent
+    MainCaroselItemComponent,
+    WidgetsFlightScheduleComponent
   ],
   imports: [
     BrowserModule,
@@ -44,8 +48,9 @@ import { MatNativeDateModule } from '@angular/material/core';
     MatInputModule,
     MatSelectModule,
     MatDatepickerModule,
-    MatNativeDateModule
-  
+    MatNativeDateModule,
+    HttpClientModule,
+    TextFieldModule
   ],
   providers: [],
   bootstrap: [AppComponent]
