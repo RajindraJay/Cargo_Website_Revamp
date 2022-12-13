@@ -3,10 +3,12 @@ import { SwiperComponent } from "swiper/angular";
 
 // import Swiper core and required modules
 import SwiperCore, { EffectFade, Autoplay, Pagination, Navigation, SwiperOptions } from "swiper";
+import { auto } from '@popperjs/core';
+
 import { ContentServices } from 'src/content.service';
 
 // install Swiper modules
-SwiperCore.use([Pagination, Navigation]);
+SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 
 @Component({
   selector: 'app-home',
@@ -15,6 +17,29 @@ SwiperCore.use([Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
+
+  /*--------Origin and Destination api data-----------*/
+  origin_data=[
+    {
+      "value":"location-1",
+      "displayName":"location-1"
+    },
+    {
+      "value":"location-2",
+      "displayName":"location-2"
+    }
+  ]
+  destination_data=[
+    {
+      "value":"location-destination-1",
+      "displayName":"location-destination-1"
+    },
+    {
+      "value":"location-destination-2",
+      "displayName":"location-destination-2"
+    }
+  ]
+
   /*----Main Carosel Items---------*/
   mainCaroselItems = [
     {
@@ -84,6 +109,7 @@ export class HomeComponent implements OnInit {
     CompoentList : ["COM009","COM014"],
     LanguageCode : "CLG001",
   }
+  
   constructor(private contentService:ContentServices) { }
 
   ngOnInit(): void {
@@ -94,15 +120,4 @@ export class HomeComponent implements OnInit {
       }
     );
   }
-
-
-
-
-
-
-
-
-
-
-
 }
