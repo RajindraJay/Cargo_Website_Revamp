@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-product-category-item',
@@ -6,10 +6,12 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./product-category-item.component.scss']
 })
 export class ProductCategoryItemComponent implements OnInit {
+  @Input()product_data:any
 
   constructor() { }
 
   ngOnInit(): void {
+    console.log(this.product_data)
   }
 
 }

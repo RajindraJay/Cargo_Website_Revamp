@@ -1,1 +1,11 @@
-<p>product-category-item works!</p>
+<div class="product-item-frame d-flex justify-content-center m-2">
+    <div style="min-height:170px;" class="card widget-box-shadow">
+        <div class="image-wrapper">
+            <img src={{product_data.category_image}} alt={{product_data.category_name}} class="card-img-top">
+        </div>
+
+        <div class="card-body">
+            <p class="card-text text-center">{{product_data.category_name}}</p>
+        </div>
+    </div>
+</div>

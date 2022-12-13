@@ -54,10 +54,37 @@ $dark-blue: #153d8a;
   }
 }
 
+/*-----booking widget--main wrapper-----*/
+
 .booking-widget-wrapper{
   position: relative;
   top:-5%;
   z-index:1;
+}
+/*---Product Categories Section----*/
+.product-category-section{
+  h2{
+    color: $light-blue;
+  }
+  hr{
+    color: $light-blue;
+  }
+  .swiper-button-next,
+  .swiper-rtl .swiper-button-prev,
+  .swiper-button-prev,
+  .swiper-rtl .swiper-button-next {
+    background: rgba(71, 70, 70, 0.4);
+    border-radius: 5px;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: small;
+    color: white;
+    font-weight: bold;
+  }
 }
 
 

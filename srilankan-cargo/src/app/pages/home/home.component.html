@@ -18,28 +18,12 @@
   <div class="container">
     <h2>Product Categories</h2>
     <hr>
-    <div class="row">
-      <div class="col-md-2">
-        <div class="card">
-          <img src="/assets/images/product-categories/product-1.png" alt="product-1" class="card-img-top">
-          <div class="card-body">
-            <p class="card-text text-center">General Cargo</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-2">
-        <div class="product-item">
-          
-        </div>
-      </div>
-      <div class="col-md-2">
-        <div class="product-item">
-          
-        </div>
-      </div>
-
+    <div class="services-preview p-1">
+      <swiper [config]="productCategoryConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let item of product_category">
+          <app-product-category-item style="min-height:100px;" [product_data]='item'></app-product-category-item>
+        </ng-template>
+      </swiper>
     </div>
-
   </div>
-
 </div>
