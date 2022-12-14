@@ -25,6 +25,47 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
+
+/*----special services section-----*/
+special_services=[
+  {
+    service_id:"1",
+    service_name:"Bag It services",
+    service_image:"/assets/images/special-services/service-1.png"
+  },
+  {
+    service_id:"2",
+    service_name:"UL-Express (ULX)",
+    service_image:"/assets/images/special-services/service-2.png"
+  },
+  {
+    service_id:"3",
+    service_name:"Charter Flights",
+    service_image:"/assets/images/special-services/service-3.png"
+  }
+]
+
+/*---special services config---*/
+specialServiceConfig : SwiperOptions = {
+  spaceBetween:30,
+  pagination: false,
+  navigation: true,
+  breakpoints:{
+    // 320:{
+    //   slidesPerView: 2,
+    // },
+    // 425:{
+    //   slidesPerView: 2,
+    // },
+    768:{
+      slidesPerView: 2,
+    },
+    1024:{
+      slidesPerView: 3,
+    }
+  }
+}
+
   /*------Product Categories---------*/
   product_category = [
     {
@@ -201,7 +242,7 @@ export class HomeComponent implements OnInit {
 
   /**-----onclick open modal category------- */
   openMoreDetailModal(item:any){
-    const modalRef = this.modalService.open(ProductCategoryModalComponent,{ size: 'lg',windowClass: 'product-cat-modal' });
+    const modalRef = this.modalService.open(ProductCategoryModalComponent,{ size: 'lg',windowClass: 'product-cat-modal',centered:true });
     modalRef.componentInstance.categoryData=item;
     
   }

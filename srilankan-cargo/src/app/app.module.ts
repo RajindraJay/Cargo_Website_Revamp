@@ -25,6 +25,7 @@ import {TextFieldModule} from '@angular/cdk/text-field';
 import { WidgetsFlightScheduleComponent } from './components/widgets-flight-schedule/widgets-flight-schedule.component';
 import { ProductCategoryItemComponent } from './components/product-category-item/product-category-item.component';
 import { ProductCategoryModalComponent } from './components/product-category-modal/product-category-modal.component';
+import { SpecialServiceItemComponent } from './components/special-service-item/special-service-item.component';
 
 @NgModule({
   declarations: [
@@ -38,7 +39,8 @@ import { ProductCategoryModalComponent } from './components/product-category-mod
     MainCaroselItemComponent,
     WidgetsFlightScheduleComponent,
     ProductCategoryItemComponent,
-    ProductCategoryModalComponent
+    ProductCategoryModalComponent,
+    SpecialServiceItemComponent
   ],
   imports: [
     BrowserModule,
