@@ -1,5 +1,6 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
+import { NgbActiveModal, NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 
 // import Swiper core and required modules
 import SwiperCore, {
@@ -12,6 +13,7 @@ import SwiperCore, {
 import { auto } from '@popperjs/core';
 
 import { ContentServices } from 'src/content.service';
+import { ProductCategoryModalComponent } from 'src/app/components/product-category-modal/product-category-modal.component';
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
@@ -90,6 +92,7 @@ export class HomeComponent implements OnInit {
       }
     }
   }
+
 
   /*--------Origin and Destination api data-----------*/
   origin_data = [
@@ -189,7 +192,19 @@ export class HomeComponent implements OnInit {
     LanguageCode: 'CLG001',
   };
 
-  constructor(private contentService: ContentServices) {}
+
+
+  constructor(config: NgbModalConfig, private modalService: NgbModal,private contentService: ContentServices) {
+      config.backdrop = 'static';
+		  config.keyboard = false;
+  }
+
+  /**-----onclick open modal category------- */
+  openMoreDetailModal(item:any){
+    const modalRef = this.modalService.open(ProductCategoryModalComponent);
+    modalRef.componentInstance.categoryData=item;
+
+  }
 
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {

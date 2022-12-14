@@ -1,0 +1,17 @@
+<div class="product-category-modal">
+    <div class="modal-header">
+        <button type="button" class="btn-close" aria-label="Close"
+            (click)="activeModal.dismiss('Cross click')"></button>
+    </div>
+    <div class="modal-body mt-0 ms-3 me-3 mb-3">
+
+        <div class="row d-flex justify-content-center align-items-center">
+            <div class="col-md-6 left">
+                    <h1>{{categoryData.category_name}}</h1>
+            </div>
+            <div class="col-md-6 right">
+                    <img src={{categoryData.category_image}} alt={{categoryData.category_name}}>
+            </div>
+        </div>
+    </div>
+</div>

@@ -21,7 +21,7 @@
     <div class="services-preview p-1">
       <swiper [config]="productCategoryConfig" class="mySwiper">
         <ng-template swiperSlide *ngFor="let item of product_category">
-          <app-product-category-item style="min-height:100px;" [product_data]='item'></app-product-category-item>
+          <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item' (click)="openMoreDetailModal(item)"></app-product-category-item>
         </ng-template>
       </swiper>
     </div>
