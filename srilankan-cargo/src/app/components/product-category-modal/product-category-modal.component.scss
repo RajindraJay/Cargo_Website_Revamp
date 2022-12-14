@@ -6,12 +6,17 @@ $green: #018f47;
 $red: #d71440;
 $orange: #f26122;
 
-.product-cat-modal{
+.product-category-frame {
     margin: 0 !important;
-    padding:0 !important;
+    padding: 0 !important;
     .product-category-modal {
         width: 100%;
         height: 100%;
+        .button-close-section {
+            button {
+                top: 2%;
+            }
+        }
         .modal-header {
             color: $dark;
             border-bottom: none;
@@ -26,10 +31,42 @@ $orange: #f26122;
                     button {
                         background-color: $light-blue;
                         color: white;
+                        min-width: 130px;
+                        margin: 0.25rem;
+                        text-transform: uppercase;
+                    }
+                    .btn-book{
+                        background-color: $light-blue;
+                        transition: all 0.3s;
+                    }
+                    .btn-book:hover{
+                        background-color: $dark-blue;
+                    }
+                    .btn-request {
+                        background-color: white !important;
+                        color: $dark;
+                        border: 3px solid $light-blue;
                     }
                 }
             }
         }
     }
-   
-  }
+}
+
+@media (max-width:768px) {
+    .product-category-frame {
+        .product-category-modal {
+            .left-border-wrap {
+                border-left:none;
+            }
+        }
+    }
+}
+
+@media (max-width:320px) {
+    .button-section {
+        button {
+            font-size: small;
+        }
+    }
+}

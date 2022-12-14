@@ -242,7 +242,7 @@ specialServiceConfig : SwiperOptions = {
 
   /**-----onclick open modal category------- */
   openMoreDetailModal(item:any){
-    const modalRef = this.modalService.open(ProductCategoryModalComponent,{ size: 'lg',windowClass: 'product-cat-modal',centered:true });
+    const modalRef = this.modalService.open(ProductCategoryModalComponent,{ size: 'lg',windowClass: 'product-category-frame',centered:true });
     modalRef.componentInstance.categoryData=item;
     
   }
