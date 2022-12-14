@@ -201,9 +201,9 @@ export class HomeComponent implements OnInit {
 
   /**-----onclick open modal category------- */
   openMoreDetailModal(item:any){
-    const modalRef = this.modalService.open(ProductCategoryModalComponent);
+    const modalRef = this.modalService.open(ProductCategoryModalComponent,{ size: 'lg',windowClass: 'product-cat-modal' });
     modalRef.componentInstance.categoryData=item;
-
+    
   }
 
   ngOnInit(): void {
