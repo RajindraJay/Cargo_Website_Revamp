@@ -18,10 +18,11 @@
   <div class="container">
     <h2>Product Categories</h2>
     <hr>
-    <div class="services-preview p-1">
+    <div class="p-1">
       <swiper [config]="productCategoryConfig" class="mySwiper">
         <ng-template swiperSlide *ngFor="let item of product_category">
-          <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item' (click)="openMoreDetailModal(item)"></app-product-category-item>
+          <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'
+            (click)="openMoreDetailModal(item)"></app-product-category-item>
         </ng-template>
       </swiper>
     </div>
@@ -32,14 +33,22 @@
   <div class="container">
     <h2>Special Services</h2>
     <hr>
-    <div class="services-preview p-1">
+    <div class="p-1">
       <swiper [config]="specialServiceConfig" class="mySwiper">
         <ng-template swiperSlide *ngFor="let service of special_services">
-          <app-special-service-item style="min-height:100px;cursor: pointer;" [special_service_data]="service"></app-special-service-item>
+          <app-special-service-item style="min-height:100px;cursor: pointer;"
+            [special_service_data]="service"></app-special-service-item>
           <!-- <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'></app-product-category-item> -->
         </ng-template>
       </swiper>
     </div>
   </div>
-  
+</div>
+
+<!-- our network section -->
+<div class="our-network-section">
+  <div class="container">
+    <h2>Our Network</h2>
+    <hr>
+  </div>
 </div>
