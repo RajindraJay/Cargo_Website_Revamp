@@ -5,6 +5,8 @@
 
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
+$dark:#212121;
+$widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 .main-carousel-section {
   .swiper {
     width: 100%;
@@ -117,11 +119,44 @@ $dark-blue: #153d8a;
 
 /*------Our Network section------*/
 .our-network-section{
+  color: white;
   h2{
     color: $light-blue;
   }
   hr{
     color: $light-blue;
+  }
+  .btn-learn-more{
+    right: 10%;
+    bottom:10%;
+    color: white;
+    background-color:$dark;
+    border:3px solid white;
+    box-shadow: $widget-box-shadow;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-size: small;
+  }
+  img{
+    border-radius: 15px;
+  }
+
+  .worldwide-office-section{
+    background-color: $light-blue;
+    border-radius: 15px;
+
+    hr{
+      color:white;
+    }
+
+    button,select{
+      width: 100%;
+      font-size: small;
+    }
+    
+  }
+  .contact-us-section{
+    color: $dark;
   }
 }
 
