@@ -1,0 +1,32 @@
+<div class="product-category-frame">
+    <div class="product-category-modal">
+        <div class="modal-body">
+            <div class="row">
+                <div class="row button-close-section">
+                    <div class="col-md-12 position-relative">
+                        <button type="button" class="btn-close position-absolute bottom-0 end-0" aria-label="Close"
+                            (click)="activeModal.dismiss('Cross click')"></button>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+                    <img class="img-fluid" src={{categoryData.category_image}} alt={{categoryData.category_name}}>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <div class="row left-border-wrap">
+                        <div class="col-md-12 content-section">
+                            <h3 class="text-center">{{categoryData.category_name}}</h3>
+                            <p class="text-center">{{categoryData.category_desc}}</p>
+                            <div class="row button-section">
+                                <div class="col-12 d-flex justify-content-evenly">
+                                    <button class="btn-book" mat-flat-button color="primary">Book Now</button>
+                                    <button class="btn-request" mat-flat-button color="primary">Request Quote</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -23,6 +23,11 @@ import { MatNativeDateModule } from '@angular/material/core';
 import { HttpClientModule } from '@angular/common/http';
 import {TextFieldModule} from '@angular/cdk/text-field';
 import { WidgetsFlightScheduleComponent } from './components/widgets-flight-schedule/widgets-flight-schedule.component';
+import { ProductCategoryItemComponent } from './components/product-category-item/product-category-item.component';
+import { ProductCategoryModalComponent } from './components/product-category-modal/product-category-modal.component';
+import { SpecialServiceItemComponent } from './components/special-service-item/special-service-item.component';
+import { OurNetworkComponent } from './components/our-network/our-network.component';
+import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
 
 @NgModule({
   declarations: [
@@ -34,7 +39,11 @@ import { WidgetsFlightScheduleComponent } from './components/widgets-flight-sche
     FloatingButtonComponent,
     HomeComponent,
     MainCaroselItemComponent,
-    WidgetsFlightScheduleComponent
+    WidgetsFlightScheduleComponent,
+    ProductCategoryItemComponent,
+    ProductCategoryModalComponent,
+    SpecialServiceItemComponent,
+    OurNetworkComponent
   ],
   imports: [
     BrowserModule,
@@ -50,7 +59,8 @@ import { WidgetsFlightScheduleComponent } from './components/widgets-flight-sche
     MatDatepickerModule,
     MatNativeDateModule,
     HttpClientModule,
-    TextFieldModule
+    TextFieldModule,
+    NgbDropdownModule
   ],
   providers: [],
   bootstrap: [AppComponent]
