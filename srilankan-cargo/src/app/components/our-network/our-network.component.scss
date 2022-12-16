@@ -35,10 +35,20 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         hr {
             color: white;
         }
-        button,
-        select {
-            width: 100%;
-            font-size: small;
+        // button,
+        // select {
+        //     width: 100%;
+        //     font-size: small;
+        // }
+        .btn-select-location{
+           button{
+            color: white;
+            border: 1px solid white;
+            font-size: small !important;
+           }
+           option{
+            font-size: smaller;
+           }
         }
     }
 

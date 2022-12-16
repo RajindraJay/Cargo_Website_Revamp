@@ -22,10 +22,21 @@
                     </p>
                     <div class="row">
                         <div class="col-lg-12 col-md-12 col-sm-12 col-12 mt-2">
-                            <select (change)="onSelect($event.target)" class="form-select location-selection w-50">
+                            <!-- <select (change)="onSelect($event.target)" class="form-select location-selection w-50">
                                 <option class="p-2" *ngFor="let location of worldWideOffices" [value]="location.id">
                                     {{location.locationName}} </option>
-                            </select>
+                            </select> -->
+                            <div ngbDropdown class="d-inline-block btn-select-location">
+                                <button #locationValue type="button" class="btn" ngbDropdownToggle>
+                                    Colombo
+                                </button>
+                                <div ngbDropdownMenu class="btn-select-option">
+                                    <option ngbDropdownItem value="1">testing 1</option>
+                                    <option ngbDropdownItem value="1">testing 1</option>
+                                    <option ngbDropdownItem value="1">testing 1</option>
+                                    <!-- <button ngbDropdownItem>Action - 1</button> -->
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>

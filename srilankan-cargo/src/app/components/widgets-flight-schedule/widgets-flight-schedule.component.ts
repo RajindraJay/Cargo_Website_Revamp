@@ -27,4 +27,5 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   get_arrivalairports(depcode: any) {
     this.arival_airports = getarrivalairports(depcode);
   }
+  
 }

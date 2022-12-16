@@ -274,6 +274,7 @@ export class HomeComponent implements OnInit {
       shedule_btnUrl: '#',
     },
   ];
+ 
 
   /*------API Page Data----*/
   data: any = {
