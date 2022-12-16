@@ -11,3 +11,38 @@
 <div class="booking-widget-wrapper">
   <app-widgets-flight-schedule [button_data]="booking_widget_data" [data]="shedule_bar_data" ></app-widgets-flight-schedule>
 </div>
+
+<!-- product categories section -->
+<div class="product-category-section">
+  <div class="container">
+    <h2>Product Categories</h2>
+    <hr>
+    <div class="p-1">
+      <swiper [config]="productCategoryConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let item of product_category">
+          <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'
+            (click)="openMoreDetailModal(item)"></app-product-category-item>
+        </ng-template>
+      </swiper>
+    </div>
+  </div>
+</div>
+<!-- special services section -->
+<div class="special-services-section mt-2">
+  <div class="container">
+    <h2>Special Services</h2>
+    <hr>
+    <div class="p-1">
+      <swiper [config]="specialServiceConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let service of special_services">
+          <app-special-service-item style="min-height:100px;cursor: pointer;"
+            [special_service_data]="service"></app-special-service-item>
+          <!-- <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'></app-product-category-item> -->
+        </ng-template>
+      </swiper>
+    </div>
+  </div>
+</div>
+
+<!-- our network section -->
+<app-our-network [ourNetworkImage]="our_network" [worldWideOffices]="sla_locations"></app-our-network>
