@@ -16,7 +16,8 @@
                     <h3>Worldwide Offices</h3>
                     <hr class="m-0">
                     <p class="mt-1">
-                        Our global teams are standing by to assist. Get in touch with your nearest SriLankan Cargo office
+                        Our global teams are standing by to assist. Get in touch with your nearest SriLankan Cargo
+                        office
                         below.
                     </p>
                     <div class="row">
@@ -25,7 +26,6 @@
                                 <option class="p-2" *ngFor="let location of worldWideOffices" [value]="location.id">
                                     {{location.locationName}} </option>
                             </select>
-    
                         </div>
                     </div>
                 </div>
@@ -53,7 +53,8 @@
                                                 <td class="pb-0 pt-0"><i class="bi bi-telephone"></i></td>
                                                 <td class="pb-0 pt-0">
                                                     <p class="mb-0" [innerHtml]="selectedLocationExportExtension"></p>
-                                                    <p class="mb-0" [innerHtml]="selectedLocationReservationExtension"></p>
+                                                    <p class="mb-0" [innerHtml]="selectedLocationReservationExtension">
+                                                    </p>
                                                     <p class="mb-0" [innerHtml]="selectedLocationImportsExtension"></p>
                                                 </td>
                                             </tr>

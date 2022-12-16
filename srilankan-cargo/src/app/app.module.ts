@@ -27,6 +27,7 @@ import { ProductCategoryItemComponent } from './components/product-category-item
 import { ProductCategoryModalComponent } from './components/product-category-modal/product-category-modal.component';
 import { SpecialServiceItemComponent } from './components/special-service-item/special-service-item.component';
 import { OurNetworkComponent } from './components/our-network/our-network.component';
+import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
 
 @NgModule({
   declarations: [
@@ -58,7 +59,8 @@ import { OurNetworkComponent } from './components/our-network/our-network.compon
     MatDatepickerModule,
     MatNativeDateModule,
     HttpClientModule,
-    TextFieldModule
+    TextFieldModule,
+    NgbDropdownModule
   ],
   providers: [],
   bootstrap: [AppComponent]
