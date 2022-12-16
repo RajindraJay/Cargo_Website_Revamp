@@ -29,32 +29,66 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-  /*-----SLA Locations Section----*/
-  
+  /*-----Worldwide office Section----*/
+
   sla_locations = [
     {
       id: '1',
       locationName: 'Colombo',
       locationAddress:
-        'Colombo,No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01, Sri Lanka',
+        'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
+      exportsExtension:'<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
+      reservationsExtension:'<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
+      importsExtension:'<b>Imports</b> - 3281 , 3280',
+      fax:'<b>Fax</b> - 00 941 9733 5313',
+      email:'<b>E-mail</b> - clifford.rodrigo@srilankan.com',
+      locationImage:'/assets/images/worldwide-offices/map-colombo.png'
     },
     {
       id: '2',
-      locationName: 'England',
-      locationAddress: '518 N,Lower River Road,Grandville, MI 49418',
+      locationName: 'London',
+      locationAddress:
+        '9138 Bow Ridge Street,Oak Park, MI 48237',
+      exportsExtension:'<b>Exports</b> - Exports London',
+      reservationsExtension:'<b>Reservations</b> - Reservations London',
+      importsExtension:'<b>Imports</b> - Imports London',
+      fax:'<b>Fax</b> - 123456',
+      email:'<b>E-mail</b> - testing.1@srilankan.com',
+      locationImage:'/assets/images/worldwide-offices/map-london.jpg'
     },
   ];
 
-  /*--------Change the location address on select------*/
-
-  selectedProduct=this.sla_locations[0]["locationAddress"]
+  /*--------On select Change the location address------*/
+//onLoad Selected Location Details
+  selectedLocationName=this.sla_locations[0]["locationName"]
+  selectedLocationAddress=this.sla_locations[0]["locationAddress"]
+  selectedLocationExportExtension=this.sla_locations[0]["exportsExtension"]
+  selectedLocationReservationExtension=this.sla_locations[0]["reservationsExtension"]
+  selectedLocationImportsExtension=this.sla_locations[0]["importsExtension"]
+  selectedLocationFax=this.sla_locations[0]["fax"]
+  selectedLocationEmail=this.sla_locations[0]["email"]
+  selectedLocationImage=this.sla_locations[0]["locationImage"]
+//onLoad Split Loacation address by comma  
+  splittedArray=this.splitLocationAddressByComma(this.selectedLocationAddress)
+//onSelect get current address and split the location
   onSelect(selectedValue:any) {
-    this.selectedProduct=selectedValue.value;
-    this.splitLocationAddressByComma(this.selectedProduct)
+    for(let i in this.sla_locations){
+      if(selectedValue.value==this.sla_locations[i]["id"]){
+        this.selectedLocationName=this.sla_locations[i]["locationName"]
+        this.selectedLocationAddress=this.sla_locations[i]["locationAddress"]
+         /*get the location and split the location by comma*/
+        this.splittedArray=this.splitLocationAddressByComma(this.selectedLocationAddress)
+        this.selectedLocationExportExtension
+        this.selectedLocationReservationExtension=this.sla_locations[i]["reservationsExtension"]
+        this.selectedLocationImportsExtension=this.sla_locations[i]["importsExtension"]
+        this.selectedLocationFax=this.sla_locations[i]["fax"]
+        this.selectedLocationEmail=this.sla_locations[i]["email"]
+        this.selectedLocationImage=this.sla_locations[i]["locationImage"]
+      }
+    }
   }
-  splittedArray=this.splitLocationAddressByComma(this.selectedProduct)
+//address splitting function
   splitLocationAddressByComma(selectedProduct:any){
-
     return selectedProduct.split(",")
   }
 
@@ -297,7 +331,7 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
     });
-    console.log(this.splittedArray)
+    
   }
 
 
