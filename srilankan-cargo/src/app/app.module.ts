@@ -26,6 +26,7 @@ import { WidgetsFlightScheduleComponent } from './components/widgets-flight-sche
 import { ProductCategoryItemComponent } from './components/product-category-item/product-category-item.component';
 import { ProductCategoryModalComponent } from './components/product-category-modal/product-category-modal.component';
 import { SpecialServiceItemComponent } from './components/special-service-item/special-service-item.component';
+import { OurNetworkComponent } from './components/our-network/our-network.component';
 
 @NgModule({
   declarations: [
@@ -40,7 +41,8 @@ import { SpecialServiceItemComponent } from './components/special-service-item/s
     WidgetsFlightScheduleComponent,
     ProductCategoryItemComponent,
     ProductCategoryModalComponent,
-    SpecialServiceItemComponent
+    SpecialServiceItemComponent,
+    OurNetworkComponent
   ],
   imports: [
     BrowserModule,

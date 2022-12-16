@@ -5,7 +5,7 @@
 
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
-$dark:#212121;
+$dark: #212121;
 $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 .main-carousel-section {
   .swiper {
@@ -58,17 +58,17 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 
 /*-----booking widget--main wrapper-----*/
 
-.booking-widget-wrapper{
+.booking-widget-wrapper {
   position: relative;
-  top:-5%;
-  z-index:1;
+  top: -5%;
+  z-index: 1;
 }
 /*---Product Categories Section----*/
-.product-category-section{
-  h2{
+.product-category-section {
+  h2 {
     color: $light-blue;
   }
-  hr{
+  hr {
     color: $light-blue;
   }
   .swiper-button-next,
@@ -87,15 +87,14 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     color: white;
     font-weight: bold;
   }
-  
 }
 
 /*----special services section-----*/
-.special-services-section{
-  h2{
+.special-services-section {
+  h2 {
     color: $light-blue;
   }
-  hr{
+  hr {
     color: $light-blue;
   }
 
@@ -116,64 +115,6 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     font-weight: bold;
   }
 }
-
-/*------Our Network section------*/
-.our-network-section{
-  color: white;
-  h2{
-    color: $light-blue;
-  }
-  hr{
-    color: $light-blue;
-  }
-  .btn-learn-more{
-    right: 10%;
-    bottom:10%;
-    color: white;
-    background-color:$dark;
-    border:3px solid white;
-    box-shadow: $widget-box-shadow;
-    border-radius: 10px;
-    text-transform: uppercase;
-    font-size: small;
-  }
-  img{
-    border-radius: 15px;
-  }
-
-  .worldwide-office-section{
-    background-color: $light-blue;
-    border-radius: 15px;
-
-    hr{
-      color:white;
-    }
-
-    button,select{
-      width: 100%;
-      font-size: small;
-    }
-    
-  }
-
-  .contact-details-section{
-    box-shadow:$widget-box-shadow;
-    border-radius: 15px;
-    color: $dark;
-    h3{
-      color: $light-blue !important;
-    }
-
-    .worldwide-location-map{
-      // background-image: url('/assets/images/worldwide-offices/map-colombo.png');
-      object-fit: contain;
-      border-top-right-radius: 15px;
-      border-bottom-right-radius: 15px;
-    }
-  }
- 
-}
-
 
 
 
