@@ -1,4 +1,9 @@
-import { Component, OnInit, ViewEncapsulation, ElementRef } from '@angular/core';
+import {
+  Component,
+  OnInit,
+  ViewEncapsulation,
+  ElementRef,
+} from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
 
 // import Swiper core and required modules
@@ -31,7 +36,6 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-
   /*-----Worldwide office Section----*/
   sla_locations = [
     {
@@ -105,73 +109,6 @@ export class HomeComponent implements OnInit {
       },
       1024: {
         slidesPerView: 3,
-      },
-    },
-  };
-
-  /*------Product Categories---------*/
-  product_category = [
-    {
-      category_id: '1',
-      category_name: 'General Cargo',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-1.png',
-    },
-    {
-      category_id: '2',
-      category_name: 'Dangerous Goods',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-2.png',
-    },
-    {
-      category_id: '3',
-      category_name: 'Live Animals',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-3.png',
-    },
-    {
-      category_id: '4',
-      category_name: 'Perishables',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-4.png',
-    },
-    {
-      category_id: '5',
-      category_name: 'Valuables',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-5.png',
-    },
-    {
-      category_id: '6',
-      category_name: 'Vulnerables',
-      category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-6.png',
-    },
-  ];
-
-  /*---------Product Category Config---------*/
-  productCategoryConfig: SwiperOptions = {
-    spaceBetween: 10,
-    pagination: false,
-    navigation: true,
-    breakpoints: {
-      // 320:{
-      //   slidesPerView: 2,
-      // },
-      425: {
-        slidesPerView: 2,
-      },
-      768: {
-        slidesPerView: 3,
-      },
-      1024: {
-        slidesPerView: 6,
       },
     },
   };
@@ -275,22 +212,114 @@ export class HomeComponent implements OnInit {
     },
   ];
 
+  /*------Product Categories---------*/
+  product_category = [
+    {
+      category_id: '1',
+      category_name: 'General Cargo o',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-1.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+    {
+      category_id: '2',
+      category_name: 'Dangerous Goods o',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-2.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+    {
+      category_id: '3',
+      category_name: 'Live Animals',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-3.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+    {
+      category_id: '4',
+      category_name: 'Perishables',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-4.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+    {
+      category_id: '5',
+      category_name: 'Valuables',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-5.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+    {
+      category_id: '6',
+      category_name: 'Vulnerables',
+      category_desc:
+        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+      category_image: '/assets/images/product-categories/product-6.png',
+      category_btn1txt:'Book Now',
+      category_btn1txtURL:'',
+      category_btn2txt:'Request Quote',
+      category_btn2txtURL:''
+    },
+  ];
+
+  /*---------Product Category Config---------*/
+  productCategoryConfig: SwiperOptions = {
+    spaceBetween: 10,
+    pagination: false,
+    navigation: true,
+    breakpoints: {
+      // 320:{
+      //   slidesPerView: 2,
+      // },
+      425: {
+        slidesPerView: 2,
+      },
+      768: {
+        slidesPerView: 3,
+      },
+      1024: {
+        slidesPerView: 6,
+      },
+    },
+  };
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009','COM014','COM013'],
+    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010'],
     LanguageCode: 'CLG001',
   };
 
-  constructor(config: NgbModalConfig,
+  constructor(
+    config: NgbModalConfig,
     private modalService: NgbModal,
-    private contentService: ContentServices) {
-      config.backdrop = 'static';
+    private contentService: ContentServices
+  ) {
+    config.backdrop = 'static';
     config.keyboard = false;
-    }
+  }
 
-    /**-----onclick open modal category------- */
+  /**-----onclick open modal category------- */
   openMoreDetailModal(item: any) {
     const modalRef = this.modalService.open(ProductCategoryModalComponent, {
       size: 'lg',
@@ -305,6 +334,7 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
+      this.product_category= JSON.parse(result[3].subComponent);
     });
   }
 }
