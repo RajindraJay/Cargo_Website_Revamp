@@ -73,45 +73,6 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-  /*----special services section-----*/
-  special_services = [
-    {
-      service_id: '1',
-      service_name: 'Bag It services',
-      service_image: '/assets/images/special-services/service-1.png',
-    },
-    {
-      service_id: '2',
-      service_name: 'UL-Express (ULX)',
-      service_image: '/assets/images/special-services/service-2.png',
-    },
-    {
-      service_id: '3',
-      service_name: 'Charter Flights',
-      service_image: '/assets/images/special-services/service-3.png',
-    },
-  ];
-
-  /*---special services config---*/
-  specialServiceConfig: SwiperOptions = {
-    spaceBetween: 30,
-    pagination: false,
-    navigation: true,
-    breakpoints: {
-      // 320:{
-      //   slidesPerView: 2,
-      // },
-      // 425:{
-      //   slidesPerView: 2,
-      // },
-      768: {
-        slidesPerView: 2,
-      },
-      1024: {
-        slidesPerView: 3,
-      },
-    },
-  };
 
   /*--------Origin and Destination api data-----------*/
   origin_data = [
@@ -302,11 +263,54 @@ export class HomeComponent implements OnInit {
       },
     },
   };
+
+    /*----special services section-----*/
+    special_services = [
+      {
+        service_id: '1',
+        lgcardText: 'Bag It services o',
+        lgcardImage: '/assets/images/special-services/service-1.png',
+        lgcardURL:'#'
+      },
+      {
+        service_id: '2',
+        lgcardText: 'UL-Express (ULX) o',
+        lgcardImage: '/assets/images/special-services/service-2.png',
+        lgcardURL:'#'
+      },
+      {
+        service_id: '3',
+        lgcardText: 'Charter Flights o',
+        lgcardImage: '/assets/images/special-services/service-3.png',
+        lgcardURL:'#'
+      },
+    ];
+
+    /*---special services config---*/
+    specialServiceConfig: SwiperOptions = {
+      spaceBetween: 30,
+      pagination: false,
+      navigation: true,
+      breakpoints: {
+        // 320:{
+        //   slidesPerView: 2,
+        // },
+        // 425:{
+        //   slidesPerView: 2,
+        // },
+        768: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      },
+    };
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010'],
+    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011'],
     LanguageCode: 'CLG001',
   };
 
@@ -334,7 +338,8 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
-      this.product_category= JSON.parse(result[3].subComponent);
+      // this.product_category= JSON.parse(result[3].subComponent);
+      this.special_services=JSON.parse(result[4].subComponent);
     });
   }
 }
