@@ -11,7 +11,7 @@
 <div class="booking-widget-wrapper">
   <app-widgets-flight-schedule [button_data]="booking_widget_data" [data]="shedule_bar_data" ></app-widgets-flight-schedule>
 </div>
-
+ 
 <!-- product categories section -->
 <div class="product-category-section">
   <div class="container">
@@ -37,7 +37,6 @@
         <ng-template swiperSlide *ngFor="let service of special_services">
           <app-special-service-item style="min-height:100px;cursor: pointer;"
             [special_service_data]="service"></app-special-service-item>
-          <!-- <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'></app-product-category-item> -->
         </ng-template>
       </swiper>
     </div>

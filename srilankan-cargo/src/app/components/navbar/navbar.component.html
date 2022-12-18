@@ -24,19 +24,19 @@
           <li class="nav-item pt-2">
             <a  class="nav-link nav-link-styles" routerLink="/srilankan-cargo/home" routerLinkActive="active"> Home </a>
           </li>
-          <li class="nav-item pt-2">
+          <li class="nav-item pt-2" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
             <a
               class="nav-link nav-link-styles"
-              href="#"
               role="button"
               data-bs-toggle="dropdown"
               aria-expanded="false"
+              
             >
               About Us
             </a>
             <ul class={{hoverClassName}} >
               <li>
-                <a class="dropdown-item"  href="#"><span>About Srilankan Cargo</span></a
+                <a class="dropdown-item" routerLinkActive="active" routerLink="about-us/about-srilankan-cargo"><span>About Srilankan Cargo</span></a
                 >
               </li>
               <li>

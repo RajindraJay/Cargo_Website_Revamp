@@ -28,6 +28,10 @@ import { ProductCategoryModalComponent } from './components/product-category-mod
 import { SpecialServiceItemComponent } from './components/special-service-item/special-service-item.component';
 import { OurNetworkComponent } from './components/our-network/our-network.component';
 import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
+import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
+import { AboutUsComponent } from './pages/about-us/about-us.component';
+import { NewshightlightBannerItemComponent } from './components/newshightlight-banner-item/newshightlight-banner-item.component';
+
 
 @NgModule({
   declarations: [
@@ -43,7 +47,10 @@ import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
     ProductCategoryItemComponent,
     ProductCategoryModalComponent,
     SpecialServiceItemComponent,
-    OurNetworkComponent
+    OurNetworkComponent,
+    AboutSrilankanCargoComponent,
+    AboutUsComponent,
+    NewshightlightBannerItemComponent,
   ],
   imports: [
     BrowserModule,
