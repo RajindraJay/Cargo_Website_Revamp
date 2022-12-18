@@ -64,16 +64,6 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-  /*----our network section-----*/
-  our_network = [
-    {
-      id: '1',
-      imageName: 'Map',
-      imageUrl: '/assets/images/our-network/Map.png',
-    },
-  ];
-
-
   /*--------Origin and Destination api data-----------*/
   origin_data = [
     {
@@ -181,10 +171,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-1.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
     {
       category_id: '2',
@@ -192,10 +182,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-2.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
     {
       category_id: '3',
@@ -203,10 +193,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-3.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
     {
       category_id: '4',
@@ -214,10 +204,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-4.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
     {
       category_id: '5',
@@ -225,10 +215,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-5.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
     {
       category_id: '6',
@@ -236,10 +226,10 @@ export class HomeComponent implements OnInit {
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
       category_image: '/assets/images/product-categories/product-6.png',
-      category_btn1txt:'Book Now',
-      category_btn1txtURL:'',
-      category_btn2txt:'Request Quote',
-      category_btn2txtURL:''
+      category_btn1txt: 'Book Now',
+      category_btn1txtURL: '',
+      category_btn2txt: 'Request Quote',
+      category_btn2txtURL: '',
     },
   ];
 
@@ -264,53 +254,64 @@ export class HomeComponent implements OnInit {
     },
   };
 
-    /*----special services section-----*/
-    special_services = [
-      {
-        service_id: '1',
-        lgcardText: 'Bag It services o',
-        lgcardImage: '/assets/images/special-services/service-1.png',
-        lgcardURL:'#'
-      },
-      {
-        service_id: '2',
-        lgcardText: 'UL-Express (ULX) o',
-        lgcardImage: '/assets/images/special-services/service-2.png',
-        lgcardURL:'#'
-      },
-      {
-        service_id: '3',
-        lgcardText: 'Charter Flights o',
-        lgcardImage: '/assets/images/special-services/service-3.png',
-        lgcardURL:'#'
-      },
-    ];
+  /*----special services section-----*/
+  special_services = [
+    {
+      service_id: '1',
+      lgcardText: 'Bag It services o',
+      lgcardImage: '/assets/images/special-services/service-1.png',
+      lgcardURL: '#',
+    },
+    {
+      service_id: '2',
+      lgcardText: 'UL-Express (ULX) o',
+      lgcardImage: '/assets/images/special-services/service-2.png',
+      lgcardURL: '#',
+    },
+    {
+      service_id: '3',
+      lgcardText: 'Charter Flights o',
+      lgcardImage: '/assets/images/special-services/service-3.png',
+      lgcardURL: '#',
+    },
+  ];
 
-    /*---special services config---*/
-    specialServiceConfig: SwiperOptions = {
-      spaceBetween: 30,
-      pagination: false,
-      navigation: true,
-      breakpoints: {
-        // 320:{
-        //   slidesPerView: 2,
-        // },
-        // 425:{
-        //   slidesPerView: 2,
-        // },
-        768: {
-          slidesPerView: 2,
-        },
-        1024: {
-          slidesPerView: 3,
-        },
+  /*---special services config---*/
+  specialServiceConfig: SwiperOptions = {
+    spaceBetween: 30,
+    pagination: false,
+    navigation: true,
+    breakpoints: {
+      // 320:{
+      //   slidesPerView: 2,
+      // },
+      // 425:{
+      //   slidesPerView: 2,
+      // },
+      768: {
+        slidesPerView: 2,
       },
-    };
+      1024: {
+        slidesPerView: 3,
+      },
+    },
+  };
+
+  /*----our network section-----*/
+  our_network = [
+    {
+      id: '1',
+      fullImageBtnTxt: 'Learn More O',
+      fullImageURL: '/assets/images/our-network/Map.png',
+      fullImageBtnURL:'#'
+    },
+  ];
+
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011'],
+    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011', 'COM012'],
     LanguageCode: 'CLG001',
   };
 
@@ -338,8 +339,9 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
-      // this.product_category= JSON.parse(result[3].subComponent);
-      this.special_services=JSON.parse(result[4].subComponent);
+      // this.product_category= JSON.parse(result[3].subComponent);//Comment due to JSOM Size Isuue In API
+      this.special_services = JSON.parse(result[4].subComponent);
+      this.our_network = JSON.parse(result[5].subComponent);
     });
   }
 }
