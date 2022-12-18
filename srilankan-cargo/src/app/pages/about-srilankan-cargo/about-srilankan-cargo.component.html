@@ -18,22 +18,17 @@
   </div>
 </div>
 <!-- news highlight banner -->
-<div class="news-banner">
+<div class="news-highlight-banner p-4">
     <div class="container">
+        <div>
+            <swiper [config]="newsHightlightBannerConfig" class="mySwiper">
+                <ng-template swiperSlide *ngFor="let newsHighlight of newsHighlightItems">
+                    <app-newshightlight-banner-item [newsHighlightData]="newsHighlight"></app-newshightlight-banner-item>
+                </ng-template>
+              </swiper>
+
+        </div>
 
     </div>
-
-    <!-- <div class="container">
-        <h2>Special Services</h2>
-        <hr>
-        <div class="p-1">
-          <swiper [config]="specialServiceConfig" class="mySwiper">
-            <ng-template swiperSlide *ngFor="let service of special_services">
-              <app-special-service-item style="min-height:100px;cursor: pointer;"
-                [special_service_data]="service"></app-special-service-item>
-            </ng-template>
-          </swiper>
-        </div>
-      </div> -->
 </div>
 

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-newshightlight-banner-item',
@@ -6,10 +6,12 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./newshightlight-banner-item.component.scss']
 })
 export class NewshightlightBannerItemComponent implements OnInit {
+  @Input() newsHighlightData:any
 
   constructor() { }
 
   ngOnInit(): void {
+   
   }
 
 }
