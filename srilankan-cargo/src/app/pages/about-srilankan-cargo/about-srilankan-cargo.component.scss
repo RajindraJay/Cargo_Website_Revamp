@@ -2,9 +2,12 @@
 @import "~swiper/css/pagination";
 @import "~swiper/css/navigation";
 @import "~swiper/css/effect-fade";
+$light-blue:#0088DD;
+$widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 
 /*-------page Intro Section eith the image---*/
 .page-intro-section {
+  height: 35vh;
   background: linear-gradient(
       90deg,
       rgba(0, 0, 0, 0.9) 0%,
@@ -50,5 +53,24 @@
     font-size: small;
     color: white;
     font-weight: bold;
+  }
+}
+
+
+/*---Recent News Highlight Section---*/
+.recent-news-section{
+  h4{
+    color: $light-blue;
+    position: relative;
+    &::after{
+      content: "";
+      display: inline;
+      width:15rem;
+      height: 2px;
+      background:$light-blue;
+      top: 130%;
+      left: 0%;
+      position: absolute; 
+    }
   }
 }

@@ -31,6 +31,7 @@ import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { NewshightlightBannerItemComponent } from './components/newshightlight-banner-item/newshightlight-banner-item.component';
+import { RecentnewsHighlightItemComponent } from './components/recentnews-highlight-item/recentnews-highlight-item.component';
 
 
 @NgModule({
@@ -51,6 +52,7 @@ import { NewshightlightBannerItemComponent } from './components/newshightlight-b
     AboutSrilankanCargoComponent,
     AboutUsComponent,
     NewshightlightBannerItemComponent,
+    RecentnewsHighlightItemComponent,
   ],
   imports: [
     BrowserModule,

@@ -1,5 +1,7 @@
 $light-blue:#0088DD;
+$dark-blue:#153D8A;
 $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+
 .card{
     cursor: pointer;
     transition:all 0.3s;
@@ -37,6 +39,7 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     .card-body{
         button{
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.453);
+            background-color: $dark-blue;
         }
     }
 }

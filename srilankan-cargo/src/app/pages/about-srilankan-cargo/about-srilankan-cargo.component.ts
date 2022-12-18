@@ -16,9 +16,8 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   selector: 'app-about-srilankan-cargo',
   templateUrl: './about-srilankan-cargo.component.html',
   styleUrls: ['./about-srilankan-cargo.component.scss'],
-  encapsulation: ViewEncapsulation.None
+  encapsulation: ViewEncapsulation.None,
 })
-
 export class AboutSrilankanCargoComponent implements OnInit {
   /*---news hightligt banner data---*/
   newsHighlightItems = [
@@ -27,22 +26,25 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_title: 'Our Story',
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
-      news_image: '/assets/images/about-srilankan-cargo/find-out-more/img-1.png',
+      news_image:
+        '/assets/images/about-srilankan-cargo/find-out-more/img-1.png',
     },
     {
       news_id: '2',
       news_title: 'Our Fleet',
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
-      news_image: '/assets/images/about-srilankan-cargo/find-out-more/img-2.png',
+      news_image:
+        '/assets/images/about-srilankan-cargo/find-out-more/img-2.png',
     },
     {
       news_id: '3',
       news_title: 'Our Network',
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
-      news_image: '/assets/images/about-srilankan-cargo/find-out-more/img-3.png',
-    }
+      news_image:
+        '/assets/images/about-srilankan-cargo/find-out-more/img-3.png',
+    },
   ];
 
   /*---News Highlight banner config---*/
@@ -62,6 +64,55 @@ export class AboutSrilankanCargoComponent implements OnInit {
       },
       1024: {
         slidesPerView: 3,
+      },
+    },
+  };
+
+  /*------recent news highlight section-----*/
+  recentNewsHighlights = [
+    {
+      recent_news_id: '1',
+      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-1.png',
+      recent_news_desc:
+        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+    },
+    {
+      recent_news_id: '2',
+      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-2.png',
+      recent_news_desc: 
+        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+    },
+    {
+      recent_news_id: '3',
+      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-3.png',
+      recent_news_desc:
+        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+    },
+    {
+      recent_news_id: '4',
+      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-4.png',
+      recent_news_desc:
+        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+    },
+  ];
+
+  /*---recent news highlight config-----*/
+  recentNewsHightlightConfig: SwiperOptions = {
+    spaceBetween: 30,
+    pagination:true,
+    navigation: true,
+    breakpoints: {
+      // 320:{
+      //   slidesPerView: 2,
+      // },
+      // 425:{
+      //   slidesPerView: 2,
+      // },
+      768: {
+        slidesPerView: 2,
+      },
+      1024: {
+        slidesPerView:4,
       },
     },
   };
