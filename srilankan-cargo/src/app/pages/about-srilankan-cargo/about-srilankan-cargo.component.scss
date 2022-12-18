@@ -2,7 +2,8 @@
 @import "~swiper/css/pagination";
 @import "~swiper/css/navigation";
 @import "~swiper/css/effect-fade";
-$light-blue:#0088DD;
+$light-blue: #0088dd;
+$dark-blue:#153D8A;
 $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 
 /*-------page Intro Section eith the image---*/
@@ -21,23 +22,22 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   .header-section {
     h1 {
       position: relative;
-      &::after{
+      &::after {
         content: "";
         display: inline;
         width: 85%;
         height: 2px;
-        background:white;
+        background: white;
         top: 100%;
         left: 0%;
-        position: absolute; 
+        position: absolute;
       }
     }
   }
 }
 
-
 /*----nes highlight banner----*/
-.news-highlight-banner{
+.news-highlight-banner {
   .swiper-button-next,
   .swiper-rtl .swiper-button-prev,
   .swiper-button-prev,
@@ -56,21 +56,81 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   }
 }
 
-
 /*---Recent News Highlight Section---*/
-.recent-news-section{
-  h4{
+.recent-news-section {
+  h4 {
     color: $light-blue;
     position: relative;
-    &::after{
+    &::after {
       content: "";
       display: inline;
-      width:15rem;
+      width: 15rem;
       height: 2px;
-      background:$light-blue;
+      background: $light-blue;
       top: 130%;
       left: 0%;
-      position: absolute; 
+      position: absolute;
     }
   }
+
+  .swiper-button-next,
+  .swiper-rtl .swiper-button-prev,
+  .swiper-button-prev,
+  .swiper-rtl .swiper-button-next {
+    background: rgba(71, 70, 70, 0.4);
+    border-radius: 5px;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: small;
+    color: white;
+    font-weight: bold;
+  }
+}
+
+/*---planet friendlys section---*/
+.planet-friendly-section {
+  height:50vh;
+  background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.9) 0%,
+      rgba(0, 0, 0, 0.54) 50.52%,
+      rgba(0, 0, 0, 0.18) 100%
+    ),
+    url("/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    color: white;
+    .header-section {
+      h1 {
+        position: relative;
+        &::after {
+          content: "";
+          display: inline;
+          width:18rem;
+          height: 2px;
+          background: white;
+          top: 120%;
+          left: 0%;
+          position: absolute;
+        }
+      }
+    }
+
+    .body{
+      p{
+        font-size:medium;
+      }
+      button{
+        transition: all 0.3s;
+        background-color: $light-blue;
+        color: white;
+      }
+      button:hover{
+        background-color:$dark-blue;
+      }
+    }
 }
