@@ -1,6 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
 
-
 @Component({
   selector: 'app-our-network',
   templateUrl: './our-network.component.html',
@@ -26,12 +25,9 @@ export class OurNetworkComponent implements OnInit {
     //onLoad Selected Location Details
     this.selectedLocationName = this.worldWideOffices[0]['locationName'];
     this.selectedLocationAddress = this.worldWideOffices[0]['locationAddress'];
-    this.selectedLocationExportExtension =
-      this.worldWideOffices[0]['exportsExtension'];
-    this.selectedLocationReservationExtension =
-      this.worldWideOffices[0]['reservationsExtension'];
-    this.selectedLocationImportsExtension =
-      this.worldWideOffices[0]['importsExtension'];
+    this.selectedLocationExportExtension = this.worldWideOffices[0]['exportsExtension'];
+    this.selectedLocationReservationExtension = this.worldWideOffices[0]['reservationsExtension'];
+    this.selectedLocationImportsExtension = this.worldWideOffices[0]['importsExtension'];
     this.selectedLocationFax = this.worldWideOffices[0]['fax'];
     this.selectedLocationEmail = this.worldWideOffices[0]['email'];
     this.selectedLocationImage = this.worldWideOffices[0]['locationImage'];
