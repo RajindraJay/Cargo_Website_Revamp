@@ -20,14 +20,15 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 })
 export class AboutSrilankanCargoComponent implements OnInit {
   /*-----Main Banner-----------*/
-  mainBannerData=[
+  mainBannerData = [
     {
-      id:"1",
-      banner_heading:"About SriLankan Airlines",
-      banner_desc:"Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.",
-      banner_image:"/assets/images/about-srilankan-cargo/intro-image.jpg"
-    }
-  ]
+      id: '1',
+      banner_heading: 'About SriLankan Airlines',
+      banner_desc:
+        'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
+      banner_image: '/assets/images/about-srilankan-cargo/intro-image.jpg',
+    },
+  ];
   /*---news hightligt banner data---*/
   newsHighlightItems = [
     {
@@ -83,25 +84,29 @@ export class AboutSrilankanCargoComponent implements OnInit {
   recentNewsHighlights = [
     {
       recent_news_id: '1',
-      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-1.png',
+      recent_news_image:
+        '/assets/images/about-srilankan-cargo/view-more/img-1.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
     },
     {
       recent_news_id: '2',
-      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-2.png',
-      recent_news_desc: 
+      recent_news_image:
+        '/assets/images/about-srilankan-cargo/view-more/img-2.png',
+      recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
     },
     {
       recent_news_id: '3',
-      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-3.png',
+      recent_news_image:
+        '/assets/images/about-srilankan-cargo/view-more/img-3.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
     },
     {
       recent_news_id: '4',
-      recent_news_image: '/assets/images/about-srilankan-cargo/view-more/img-4.png',
+      recent_news_image:
+        '/assets/images/about-srilankan-cargo/view-more/img-4.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
     },
@@ -110,7 +115,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   /*---recent news highlight config-----*/
   recentNewsHightlightConfig: SwiperOptions = {
     spaceBetween: 30,
-    pagination:true,
+    pagination: true,
     navigation: true,
     breakpoints: {
       // 320:{
@@ -123,10 +128,20 @@ export class AboutSrilankanCargoComponent implements OnInit {
         slidesPerView: 2,
       },
       1024: {
-        slidesPerView:4,
+        slidesPerView: 4,
       },
     },
   };
+
+  /*------planet friendly srilankan-----*/
+  planetFriendlyData = [
+    {
+      bottom_banner_header: 'Planet Friendly Srilankan',
+      bottom_banner_desc:
+        'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
+      bottom_banner_image:'',
+    },
+  ];
 
   constructor() {}
 

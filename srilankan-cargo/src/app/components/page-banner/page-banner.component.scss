@@ -1,0 +1,23 @@
+.page-intro-section {
+    background: linear-gradient(90deg,rgba(0, 0, 0, 0.9) 0%,rgba(0, 0, 0, 0.54) 50.52%,rgba(0, 0, 0, 0.18) 100%),var(--background-image);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 35vh;
+    color: white;
+    .header-section {
+      h1 {
+        position: relative;
+        &::after {
+          content: "";
+          display: inline;
+          width: 85%;
+          height: 2px;
+          background: white;
+          top: 100%;
+          left: 0%;
+          position: absolute;
+        }
+      }
+    }
+  }
+  

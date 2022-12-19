@@ -32,6 +32,7 @@ import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { NewshightlightBannerItemComponent } from './components/slide-items/newshightlight-banner-item/newshightlight-banner-item.component';
 import { RecentnewsHighlightItemComponent } from './components/slide-items/recentnews-highlight-item/recentnews-highlight-item.component';
 import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
+import { PageBannerComponent } from './components/page-banner/page-banner.component';
 
 @NgModule({
   declarations: [
@@ -52,6 +53,7 @@ import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
     AboutUsComponent,
     NewshightlightBannerItemComponent,
     RecentnewsHighlightItemComponent,
+    PageBannerComponent,
   ],
   imports: [
     BrowserModule,

@@ -1,20 +1,5 @@
 <!-- page intro section -->
-<div
-  style=" background: linear-gradient(90deg,rgba(0, 0, 0, 0.9) 0%,rgba(0, 0, 0, 0.54) 50.52%,rgba(0, 0, 0, 0.18) 100%),url({{mainBannerData[0].banner_image}});background-repeat: no-repeat;background-size: cover;"
-  class="page-intro-section">
-  <div class="container h-100">
-    <div class="row d-flex align-items-center h-100">
-      <div class="col-lg-6">
-        <div class="header-section">
-          <h1>{{mainBannerData[0].banner_heading}}</h1>
-        </div>
-        <div class="body">
-          <p>{{mainBannerData[0].banner_desc}}</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+<app-page-banner [banner_data]="mainBannerData[0]"></app-page-banner>
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
   <div class="container">
