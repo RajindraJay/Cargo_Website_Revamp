@@ -1,17 +1,15 @@
 <!-- page intro section -->
-<div class="page-intro-section">
+<div
+  style=" background: linear-gradient(90deg,rgba(0, 0, 0, 0.9) 0%,rgba(0, 0, 0, 0.54) 50.52%,rgba(0, 0, 0, 0.18) 100%),url({{mainBannerData[0].banner_image}});background-repeat: no-repeat;background-size: cover;"
+  class="page-intro-section">
   <div class="container h-100">
     <div class="row d-flex align-items-center h-100">
       <div class="col-lg-6">
         <div class="header-section">
-          <h1>About SriLankan Airlines</h1>
+          <h1>{{mainBannerData[0].banner_heading}}</h1>
         </div>
         <div class="body">
-          <p>
-            Launched in 1979, Sri Lanka’s National Carrier is an award winning
-            airline with a solid reputation for service, comfort, safety,
-            reliability, and punctuality.
-          </p>
+          <p>{{mainBannerData[0].banner_desc}}</p>
         </div>
       </div>
     </div>
@@ -20,7 +18,8 @@
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
   <div class="container">
-    <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'"  [fontSize]="'13px'" [fontColor]="'#0088dd'"  [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+    <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+      [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
   </div>
 </div>
 <!-- news highlight banner -->
@@ -28,13 +27,8 @@
   <div class="container">
     <div>
       <swiper [config]="newsHightlightBannerConfig" class="mySwiper">
-        <ng-template
-          swiperSlide
-          *ngFor="let newsHighlight of newsHighlightItems"
-        >
-          <app-newshightlight-banner-item
-            [newsHighlightData]="newsHighlight"
-          ></app-newshightlight-banner-item>
+        <ng-template swiperSlide *ngFor="let newsHighlight of newsHighlightItems">
+          <app-newshightlight-banner-item [newsHighlightData]="newsHighlight"></app-newshightlight-banner-item>
         </ng-template>
       </swiper>
     </div>
@@ -52,13 +46,8 @@
     </p>
     <div>
       <swiper [config]="recentNewsHightlightConfig" class="mySwiper">
-        <ng-template
-          swiperSlide
-          *ngFor="let recentNewsHighlight of recentNewsHighlights"
-        >
-          <app-recentnews-highlight-item
-            [recentNewsHighlight]="recentNewsHighlight"
-          ></app-recentnews-highlight-item>
+        <ng-template swiperSlide *ngFor="let recentNewsHighlight of recentNewsHighlights">
+          <app-recentnews-highlight-item [recentNewsHighlight]="recentNewsHighlight"></app-recentnews-highlight-item>
         </ng-template>
       </swiper>
     </div>

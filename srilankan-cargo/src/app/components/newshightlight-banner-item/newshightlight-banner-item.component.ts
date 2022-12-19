@@ -11,7 +11,7 @@ export class NewshightlightBannerItemComponent implements OnInit {
   constructor() { }
 
   ngOnInit(): void {
-   
+   console.log(this.newsHighlightData)
   }
 
 }

@@ -19,6 +19,15 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class AboutSrilankanCargoComponent implements OnInit {
+  /*-----Main Banner-----------*/
+  mainBannerData=[
+    {
+      id:"1",
+      banner_heading:"About SriLankan Airlines",
+      banner_desc:"Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.",
+      banner_image:"/assets/images/about-srilankan-cargo/intro-image.jpg"
+    }
+  ]
   /*---news hightligt banner data---*/
   newsHighlightItems = [
     {
@@ -49,7 +58,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
 
   /*---News Highlight banner config---*/
   newsHightlightBannerConfig: SwiperOptions = {
-    spaceBetween: 30,
+    spaceBetween: 80,
     pagination: false,
     navigation: true,
     breakpoints: {
@@ -60,10 +69,12 @@ export class AboutSrilankanCargoComponent implements OnInit {
       //   slidesPerView: 2,
       // },
       768: {
-        slidesPerView: 2,
+        slidesPerView: 3,
+        spaceBetween: 10,
       },
       1024: {
         slidesPerView: 3,
+        spaceBetween: 80,
       },
     },
   };

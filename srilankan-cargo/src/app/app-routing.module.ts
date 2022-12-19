@@ -34,7 +34,7 @@ const routes: Routes = [
                   url: '/srilankan-cargo/home'
                 },
                 {
-                  label: 'About Us/ About Srilankan Cargo',
+                  label: 'About Us / About Srilankan Cargo',
                   url: ''
                 }
               ]
