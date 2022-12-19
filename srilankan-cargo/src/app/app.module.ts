@@ -1,6 +1,5 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { MasterPageComponent } from './master-page/master-page.component';
@@ -30,7 +29,7 @@ import { OurNetworkComponent } from './components/our-network/our-network.compon
 import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
-import { NewshightlightBannerItemComponent } from './components/newshightlight-banner-item/newshightlight-banner-item.component';
+import { NewshightlightBannerItemComponent } from './components/slide-items/newshightlight-banner-item/newshightlight-banner-item.component';
 import { RecentnewsHighlightItemComponent } from './components/slide-items/recentnews-highlight-item/recentnews-highlight-item.component';
 import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
 
