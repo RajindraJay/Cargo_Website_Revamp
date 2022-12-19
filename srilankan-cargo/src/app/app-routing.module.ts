@@ -26,6 +26,19 @@ const routes: Routes = [
           {
             component:AboutSrilankanCargoComponent,
             path: 'about-cargo',
+            data: {
+              title: 'About-cargo',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/srilankan-cargo/home'
+                },
+                {
+                  label: 'About Us/ About Srilankan Cargo',
+                  url: ''
+                }
+              ]
+            },
           }
         ]
       }

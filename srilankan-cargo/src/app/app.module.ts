@@ -32,7 +32,7 @@ import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/abou
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { NewshightlightBannerItemComponent } from './components/newshightlight-banner-item/newshightlight-banner-item.component';
 import { RecentnewsHighlightItemComponent } from './components/recentnews-highlight-item/recentnews-highlight-item.component';
-
+import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
 
 @NgModule({
   declarations: [
@@ -69,7 +69,8 @@ import { RecentnewsHighlightItemComponent } from './components/recentnews-highli
     MatNativeDateModule,
     HttpClientModule,
     TextFieldModule,
-    NgbDropdownModule
+    NgbDropdownModule,
+    NgDynamicBreadcrumbModule
   ],
   providers: [],
   bootstrap: [AppComponent]

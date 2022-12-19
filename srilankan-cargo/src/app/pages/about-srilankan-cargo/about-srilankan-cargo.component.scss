@@ -36,7 +36,15 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   }
 }
 
-/*----nes highlight banner----*/
+/*----bread crumb section--*/
+.breadcrumb-section{
+  .custom-bread-crumb{
+    margin-bottom: 0;
+    margin-top:1rem;
+  }
+}
+
+/*----news highlight banner----*/
 .news-highlight-banner {
   .swiper-button-next,
   .swiper-rtl .swiper-button-prev,
