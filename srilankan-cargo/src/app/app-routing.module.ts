@@ -20,8 +20,14 @@ const routes: Routes = [
         path:'home'
       },
       {
-        component:AboutSrilankanCargoComponent,
-        path:'about-us/about-srilankan-cargo'
+        component:AboutUsComponent,
+        path:'about-us',
+        children:[
+          {
+            component:AboutSrilankanCargoComponent,
+            path: 'about-cargo',
+          }
+        ]
       }
     
     ]
