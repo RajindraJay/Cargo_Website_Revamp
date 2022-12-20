@@ -162,6 +162,7 @@ export class HomeComponent implements OnInit {
       shedule_btnUrl: '#',
     },
   ];
+ 
 
   /*------Product Categories---------*/
   product_category = [

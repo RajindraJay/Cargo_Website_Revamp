@@ -1,0 +1,62 @@
+<!-- page intro section -->
+<app-page-banner [banner_data]="mainBannerData[0]"></app-page-banner>
+<!-- Bread Crumb Section -->
+<div class="breadcrumb-section">
+  <div class="container">
+    <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+      [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+  </div>
+</div>
+<!-- news highlight banner -->
+<div class="news-highlight-banner p-4">
+  <div class="container">
+    <div>
+      <swiper [config]="newsHightlightBannerConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let newsHighlight of newsHighlightItems">
+          <app-newshightlight-banner-item [newsHighlightData]="newsHighlight"></app-newshightlight-banner-item>
+        </ng-template>
+      </swiper>
+    </div>
+  </div>
+</div>
+
+<!-- Recent News Section -->
+<div class="recent-news-section">
+  <div class="container">
+    <h4>Recent News Highlights</h4>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate
+      libero et velit interdum, ac aliquet odio
+      mattis.app-recentnews-highlight-item
+    </p>
+    <div>
+      <swiper [config]="recentNewsHightlightConfig" class="mySwiper">
+        <ng-template swiperSlide *ngFor="let recentNewsHighlight of recentNewsHighlights">
+          <app-recentnews-highlight-item [recentNewsHighlight]="recentNewsHighlight"></app-recentnews-highlight-item>
+        </ng-template>
+      </swiper>
+    </div>
+  </div>
+</div>
+
+<!-- planet friendly srilankan section -->
+<div class="planet-friendly-section">
+  <div class="container h-100">
+    <div class="row d-flex align-items-center h-100">
+      <div class="col-lg-6">
+        <div class="header-section">
+          <h1>Planet Friendly Srilankan</h1>
+        </div>
+        <div class="body">
+          <p class="mt-4">
+            As the National Carrier of a country that thrives on tourism, we
+            have dedicated ourselves to steer sustainable initiatives, fulfil
+            national obligations and sensitize the community, thereby becoming
+            an inspiration for others to follow.
+          </p>
+          <button class="mt-4" mat-raised-button>Find Out More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

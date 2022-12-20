@@ -1,5 +1,6 @@
 
 import { Component, OnInit } from '@angular/core';
+import { NavigationEnd, Router } from '@angular/router';
 
 
 @Component({
@@ -8,24 +9,24 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./navbar.component.scss']
 })
 export class NavbarComponent implements OnInit {
-  
+  currentUrl:any
 
-  constructor() { }
-
-  ngOnInit(): void {
+  constructor(private router: Router) { 
     
   }
 
- hoverClassName:String="dropdown-menu";
-dropTrigger:boolean=false;
- dropDownOpenTrigger(){
-  this.dropTrigger=!this.dropTrigger;
-  if(this.dropTrigger==true){
-    this.hoverClassName="dropdown-menu show";
-  }else{
-    this.hoverClassName="dropdown-menu";
+  ngOnInit(): void {
+    this.getCurrentUrl()
   }
- }
+  
+  getCurrentUrl(){
+    this.currentUrl=this.router.url
+    console.log(this.currentUrl)
+  }
+
+  
+
+
 
 
   

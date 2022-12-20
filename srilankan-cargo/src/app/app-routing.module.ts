@@ -1,6 +1,8 @@
-import { NgModule } from '@angular/core';
+import { Component, NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { MasterPageComponent } from './master-page/master-page.component';
+import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
+import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { HomeComponent } from './pages/home/home.component';
 
 const routes: Routes = [
@@ -16,7 +18,31 @@ const routes: Routes = [
       {
         component:HomeComponent,
         path:'home'
+      },
+      {
+        component:AboutUsComponent,
+        path:'about-us',
+        children:[
+          {
+            component:AboutSrilankanCargoComponent,
+            path: 'about-cargo',
+            data: {
+              title: 'About-cargo',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/srilankan-cargo/home'
+                },
+                {
+                  label: 'About Us / About Srilankan Cargo',
+                  url: ''
+                }
+              ]
+            },
+          }
+        ]
       }
+    
     ]
   }
 ];
