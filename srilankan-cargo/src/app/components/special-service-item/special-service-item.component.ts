@@ -11,7 +11,6 @@ export class SpecialServiceItemComponent implements OnInit {
   constructor() { }
 
   ngOnInit(): void {
-    
   }
 
 }
