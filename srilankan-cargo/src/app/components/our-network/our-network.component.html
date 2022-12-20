@@ -28,13 +28,10 @@
                             </select> -->
                             <div ngbDropdown class="d-inline-block btn-select-location">
                                 <button #locationValue type="button" class="btn" ngbDropdownToggle>
-                                    Colombo
+                                    {{selectedItem}}
                                 </button>
                                 <div ngbDropdownMenu class="btn-select-option">
-                                    <option ngbDropdownItem value="1">testing 1</option>
-                                    <option ngbDropdownItem value="1">testing 1</option>
-                                    <option ngbDropdownItem value="1">testing 1</option>
-                                    <!-- <button ngbDropdownItem>Action - 1</button> -->
+                                    <button (click)="onClickGetLocation($event)" *ngFor="let location of worldWideOffices" style="color: black;" ngbDropdownItem >{{location.locationName}}</button>
                                 </div>
                             </div>
                         </div>

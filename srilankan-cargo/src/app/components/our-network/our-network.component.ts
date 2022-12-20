@@ -65,4 +65,12 @@ export class OurNetworkComponent implements OnInit {
   splitLocationAddressByComma(selectedProduct: any) {
     return selectedProduct.split(',');
   }
+
+
+  /*----onclick get value------*/
+  selectedItem="Colombo"
+  onClickGetLocation(event:any){
+      console.log(event.target.innerText);
+      this.selectedItem=event.target.innerText
+  }
 }
