@@ -1,4 +1,5 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 // import Swiper core and required modules
 import SwiperCore, {
@@ -23,7 +24,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   mainBannerData = [
     {
       id: '1',
-      banner_heading: 'About SriLankan Airlines',
+      banner_heading: 'About SriLankan Airlines Offline',
       banner_desc:
         'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
       banner_image: '/assets/images/about-srilankan-cargo/intro-image.jpg',
@@ -143,7 +144,18 @@ export class AboutSrilankanCargoComponent implements OnInit {
     },
   ];
 
-  constructor() {}
+    /*------API Page Data----*/
+    data: any = {
+      PageCode: 'PA002',
+      InnerPageCode: 'IP007',
+      CompoentList: ['COM023'],
+      LanguageCode: 'CLG001',
+    };
+  constructor(private contentService: ContentServices) {}
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe((result) => {
+      this.mainBannerData=JSON.parse(result[0].subComponent);
+    });
+  }
 }
