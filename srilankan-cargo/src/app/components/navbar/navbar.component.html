@@ -1,157 +1,178 @@
-<nav class="navbar navbar-expand-lg bg-light p-0 sticky-top shadow">
-    <div class="container">
-      <a  class="navbar-brand" routerLink="/"
-        ><img
-          src="/assets/images/Cargo-logo.png"
-          alt="cargo-logo"
-          width="215"
-          height="40"
-      /></a>
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarTogglerDemo02"
-        aria-controls="navbarTogglerDemo02"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-       
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-          <li class="nav-item pt-2">
-            <a  class="nav-link nav-link-styles" routerLink="/srilankan-cargo/home" routerLinkActive="active"> Home </a>
-          </li>
-          <li class="nav-item pt-2" >
-            <a
-              class="nav-link nav-link-styles"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-              About Us
-            </a>
-            <ul class="dropdown-menu" >
-              <li>
-                <a class="dropdown-item" routerLinkActive="active"  routerLink="/srilankan-cargo/about-us/about-cargo"><span>About Srilankan Cargo</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Our Network</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Flight Schedule</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Fleet</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>ULDs</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>News Highlights</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>GSA Advertisements</span></a
-                >
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item pt-2">
-            <a
-              class="nav-link nav-link-styles"
-              href="#"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-              Products
-            </a>
-            <ul class="dropdown-menu">
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Product Category</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Special Services</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Request A Quote</span></a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item pt-2">
-            <a
-              class="nav-link nav-link-styles"
-              href="#"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-              Ground Handling
-            </a>
-            <ul class="dropdown-menu">
-              <li>
-                <a class="dropdown-item" href="#"><span>Cargo Center</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Facilities</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Handling Reliability</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Charges</span></a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"><span>Statistics</span></a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item pt-2">
-            <a
-              class="nav-link nav-link-styles"
-              href="#"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-              Help & Support
-            </a>
-            <ul class="dropdown-menu">
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Volume Calculator</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Retricted Commodoties</span></a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="#"
-                  ><span>Conditions Of Carriage</span></a
-                >
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#"
-              ><button mat-raised-button>
-                <i class="bi bi-person-fill"></i> LOGIN
-              </button></a
-            >
-          </li>
-        </ul>
+<header class="header">
+   <div id="header-sticky"
+      [ngClass]="headerSticky ? 'header__area header__transparent header__padding sticky p-0' : 'bg-white' "
+      [class.header__white]="header__white">
+      <div class="container m-auto">
+         <div class="row align-items-center p-2">
+            <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-2 col-sm-4 col-6">
+               <div class="header__left d-flex">
+                  <div class="logo">
+                     <a [routerLink]="['/']">
+                        <img src="/assets/images/Cargo-logo.png" alt="logo" width="266" height="50">
+                     </a>
+                  </div>
+
+               </div>
+            </div>
+            <div class="col-xxl-9 col-xl-9 col-lg-8 col-md-10 col-sm-8 col-6">
+               <div class="header__right d-flex justify-content-end align-items-center">
+                  <div class="main-menu" [class.main-menu-3]="header__white">
+                     <nav id="mobile-menu" class="d-none d-xl-block">
+                        <ul>
+                           <li>
+                              <a [routerLink]="['/']">Home</a>
+                           </li>
+                           <li>
+                              <a [routerLink]="['/courses']">About Us</a>
+                              <ul class="submenu">
+                                 <li><a [routerLink]="['/courses']">About Srilankan cargo</a></li>
+                                 <li><a [routerLink]="['/courses-list']">Our network</a></li>
+                                 <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
+                                 <li><a [routerLink]="['/course-details']">Fleet</a></li>
+                                 <li><a [routerLink]="['/course-details']">ULDs</a></li>
+                                 <li><a [routerLink]="['/course-details']">News highlights</a></li>
+                                 <li><a [routerLink]="['/course-details']">GSA advertisements</a></li>
+                              </ul>
+                           </li>
+                           <li>
+                              <a [routerLink]="['/blog']">Products</a>
+                              <ul class="submenu">
+                                 <li><a [routerLink]="['/blog']">Product categories</a></li>
+                                 <li><a [routerLink]="['/blog-details']">Special Services</a></li>
+                                 <li><a [routerLink]="['/blog']">Request a quote</a></li>
+                              </ul>
+                           </li>
+                           <li>
+                              <a [routerLink]="['/courses']">Ground Handling</a>
+                              <ul class="submenu">
+                                 <li><a [routerLink]="['/about']">cargo center</a></li>
+                                 <li><a [routerLink]="['/instructor']">cargo center</a></li>
+                                 <li><a [routerLink]="['/instructor-details']">handling reliability</a></li>
+                                 <li><a [routerLink]="['/event-details']">charges</a></li>
+                                 <li><a [routerLink]="['/cart']">statistics</a></li>
+
+                              </ul>
+                           </li>
+                           <li>
+                              <a [routerLink]="['/courses']">Help & Support</a>
+                              <ul class="submenu">
+                                 <li><a [routerLink]="['/about']">volume calculator</a></li>
+                                 <li><a [routerLink]="['/instructor']">restricted commodities</a></li>
+                                 <li><a [routerLink]="['/instructor-details']">conditions of carriage</a></li>
+
+
+                              </ul>
+                           </li>
+                           <li>
+                              <div class="header__btn ml-20 d-none d-sm-block">
+                                 <button class="btn-login" mat-raised-button>
+                                    <i class="bi bi-person-fill"></i> LOGIN
+                                 </button>
+                                
+                              </div>
+                           </li>
+                           
+                        </ul>
+                     </nav>
+                  </div>
+
+                  <div class="sidebar__menu d-xl-none">
+                     <div (click)="handleSidebar()" class="sidebar-toggle-btn ml-30" id="sidebar-toggle">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
       </div>
-    </div>
-  </nav>
+      <app-latest-newsbar></app-latest-newsbar>
+   </div>
+</header>
+
+
+<!-- sidebar area start -->
+<div class="sidebar__area" [class.sidebar-opened]="showSidebar">
+   <div class="sidebar__wrapper">
+      <div (click)="handleSidebarClose()" class="sidebar__close">
+         <button class="sidebar__close-btn" id="sidebar__close-btn">
+            <span><i class="fal fa-times"></i></span>
+         </button>
+      </div>
+      <div class="sidebar__content">
+         <div class="logo mb-40">
+            <a [routerLink]="['/']">
+               <img width="133" height="25" src="/assets/images/Cargo-logo.png" alt="logo">
+            </a>
+         </div>
+
+         <div class="side-info-content sidebar-menu mm-menu">
+
+            <ul>
+               <li [class.active]="showHomeDropdown">
+                  <a (click)="homeDropdown()">Home</a>
+
+               </li>
+
+               <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
+                  <a (click)="coursesDropdown()">About Us</a>
+                  <ul class="sub-menu" [class.active]="showCoursesDropdown">
+                     <li><a [routerLink]="['/courses']">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/courses-list']">Our network</a></li>
+                     <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
+                     <li><a [routerLink]="['/course-details']">Fleet</a></li>
+                     <li><a [routerLink]="['/course-details']">ULDs</a></li>
+                     <li><a [routerLink]="['/course-details']">News highlights</a></li>
+                     <li><a [routerLink]="['/course-details']">GSA advertisements</a></li>
+                  </ul>
+               </li>
+
+               <li class="menu-item-has-children has-droupdown" [class.active]="showBlogDropdown">
+
+                  <a (click)="blogDropdown()">Products</a>
+                  <ul class="sub-menu" [class.active]="showBlogDropdown">
+                     <li><a [routerLink]="['/blog']">Product categories</a></li>
+                     <li><a [routerLink]="['/blog-details']">Special Services</a></li>
+                     <li><a [routerLink]="['/blog']">Request a quote</a></li>
+                  </ul>
+               </li>
+
+               <li class="menu-item-has-children has-droupdown" [class.active]="showPagesDropdown">
+                  <a (click)="pagesDropDown()">Ground Handling</a>
+                  <ul class="sub-menu" [class.active]="showPagesDropdown">
+                     <li><a [routerLink]="['/about']">cargo center</a></li>
+                     <li><a [routerLink]="['/instructor']">cargo center</a></li>
+                     <li><a [routerLink]="['/instructor-details']">handling reliability</a></li>
+                     <li><a [routerLink]="['/event-details']">charges</a></li>
+                     <li><a [routerLink]="['/cart']">statistics</a></li>
+                  </ul>
+               </li>
+               <li class="menu-item-has-children has-droupdown" [class.active]="showHelpSupport">
+                  <a (click)="helpSupportDropDown()">Help & Support</a>
+                  <ul class="sub-menu" [class.active]="showHelpSupport">
+                     <li><a [routerLink]="['/about']">volume calculator</a></li>
+                     <li><a [routerLink]="['/instructor']">restricted commodities</a></li>
+                     <li><a [routerLink]="['/instructor-details']">conditions of carriage</a></li>
+                  </ul>
+               </li>
+               <div class="header__btn">
+                  <div class="row">
+                     <button class="btn-login mt-2" mat-raised-button>
+                        <i class="bi bi-person-fill"></i> LOGIN
+                     </button>
+                  </div>
+                  
+                 
+               </div>
+
+
+            </ul>
+           
+         </div>
+      </div>
+   </div>
+</div>
+
+<div (click)="handleSidebarClose()" class="body-overlay" [class.opened]="showSidebar"></div>
+<!-- sidebar area end -->
