@@ -1,3 +1,4 @@
+<!-- Main navigation bar starts -->
 <header class="header">
    <div id="header-sticky"
       [ngClass]="headerSticky ? 'header__area header__transparent header__padding sticky p-0' : 'bg-white' "
@@ -20,45 +21,45 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li>
-                              <a [routerLink]="['/']">Home</a>
+                              <a [routerLink]="['/srilankan-cargo/home']">Home</a>
                            </li>
                            <li>
-                              <a [routerLink]="['/courses']">About Us</a>
+                              <a>About Us</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/courses']">About Srilankan cargo</a></li>
-                                 <li><a [routerLink]="['/courses-list']">Our network</a></li>
-                                 <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
-                                 <li><a [routerLink]="['/course-details']">Fleet</a></li>
-                                 <li><a [routerLink]="['/course-details']">ULDs</a></li>
-                                 <li><a [routerLink]="['/course-details']">News highlights</a></li>
-                                 <li><a [routerLink]="['/course-details']">GSA advertisements</a></li>
+                                 <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
+                                 <li><a [routerLink]="['#']">Our network</a></li>
+                                 <li><a [routerLink]="['#']">Flight schedule</a></li>
+                                 <li><a [routerLink]="['#']">Fleet</a></li>
+                                 <li><a [routerLink]="['#']">ULDs</a></li>
+                                 <li><a [routerLink]="['#']">News highlights</a></li>
+                                 <li><a [routerLink]="['#']">GSA advertisements</a></li>
                               </ul>
                            </li>
                            <li>
-                              <a [routerLink]="['/blog']">Products</a>
+                              <a [routerLink]="['#']">Products</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/blog']">Product categories</a></li>
-                                 <li><a [routerLink]="['/blog-details']">Special Services</a></li>
-                                 <li><a [routerLink]="['/blog']">Request a quote</a></li>
+                                 <li><a [routerLink]="['#']">Product categories</a></li>
+                                 <li><a [routerLink]="['#']">Special Services</a></li>
+                                 <li><a [routerLink]="['#']">Request a quote</a></li>
                               </ul>
                            </li>
                            <li>
-                              <a [routerLink]="['/courses']">Ground Handling</a>
+                              <a [routerLink]="['#']">Ground Handling</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/about']">cargo center</a></li>
-                                 <li><a [routerLink]="['/instructor']">cargo center</a></li>
-                                 <li><a [routerLink]="['/instructor-details']">handling reliability</a></li>
-                                 <li><a [routerLink]="['/event-details']">charges</a></li>
-                                 <li><a [routerLink]="['/cart']">statistics</a></li>
+                                 <li><a [routerLink]="['#']">cargo center</a></li>
+                                 <li><a [routerLink]="['#']">cargo center</a></li>
+                                 <li><a [routerLink]="['#']">handling reliability</a></li>
+                                 <li><a [routerLink]="['#']">charges</a></li>
+                                 <li><a [routerLink]="['#']">statistics</a></li>
 
                               </ul>
                            </li>
                            <li>
-                              <a [routerLink]="['/courses']">Help & Support</a>
+                              <a [routerLink]="['#']">Help & Support</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/about']">volume calculator</a></li>
-                                 <li><a [routerLink]="['/instructor']">restricted commodities</a></li>
-                                 <li><a [routerLink]="['/instructor-details']">conditions of carriage</a></li>
+                                 <li><a [routerLink]="['#']">volume calculator</a></li>
+                                 <li><a [routerLink]="['#']">restricted commodities</a></li>
+                                 <li><a [routerLink]="['#']">conditions of carriage</a></li>
 
 
                               </ul>
@@ -87,23 +88,27 @@
             </div>
          </div>
       </div>
-      <app-latest-newsbar></app-latest-newsbar>
+      <!-- latest news bar component -->
+      <app-latest-newsbar [data]="latest_news_data"></app-latest-newsbar>
    </div>
 </header>
+<!-- Main navigation bar ends -->
 
-
-<!-- sidebar area start -->
+<!-- Side Navigation bar Start -->
 <div class="sidebar__area" [class.sidebar-opened]="showSidebar">
    <div class="sidebar__wrapper">
-      <div (click)="handleSidebarClose()" class="sidebar__close">
-         <button class="sidebar__close-btn" id="sidebar__close-btn">
-            <span><i class="fal fa-times"></i></span>
+      <div   (click)="handleSidebarClose()" class="sidebar__close">
+         <svg style="color: #0088DD;" xmlns="http://www.w3.org/2000/svg"  width="30" height="30" fill="currentColor" class="bi bi-x-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293 5.354 4.646z"/>
+          </svg>
+         <button style="border: none;" class="sidebar__close-btn" id="sidebar__close-btn">
+            <span></span>
          </button>
       </div>
       <div class="sidebar__content">
          <div class="logo mb-40">
             <a [routerLink]="['/']">
-               <img width="133" height="25" src="/assets/images/Cargo-logo.png" alt="logo">
+               <img width="155" height="30" src="/assets/images/Cargo-logo.png" alt="logo">
             </a>
          </div>
 
@@ -175,4 +180,4 @@
 </div>
 
 <div (click)="handleSidebarClose()" class="body-overlay" [class.opened]="showSidebar"></div>
-<!-- sidebar area end -->
+<!-- Side Navigation bar End -->

@@ -9,6 +9,7 @@ import { NavigationEnd, Router } from '@angular/router';
   styleUrls: ['./navbar.component.scss']
 })
 export class NavbarComponent implements OnInit {
+  @Input() latest_news_data:any
   /////currentUrl:any
   @Input () header__white : string | undefined
 
