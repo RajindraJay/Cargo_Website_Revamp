@@ -79,7 +79,7 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
       rgba(0, 0, 0, 0.54) 50.52%,
       rgba(0, 0, 0, 0.18) 100%
     ),
-    url("/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png");
+    var(--background-image);
     background-repeat: no-repeat;
     background-size:cover;
     color: white;
