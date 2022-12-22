@@ -5,6 +5,7 @@ $dark:#212121;
 /*---------Latest News Hedline------*/
 $duration: 30s;
 .latest-news-headline {
+   
     background-color: $dark;
     color: white;
     & h6 {
@@ -28,5 +29,8 @@ $duration: 30s;
         z-index: 10;
 
     }
+
+   
+    
 }
 

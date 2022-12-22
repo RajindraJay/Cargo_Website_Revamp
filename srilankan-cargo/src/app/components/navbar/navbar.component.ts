@@ -10,7 +10,7 @@ import { NavigationEnd, Router } from '@angular/router';
 })
 export class NavbarComponent implements OnInit {
   @Input() latest_news_data:any
-  /////currentUrl:any
+ 
   @Input () header__white : string | undefined
 
   headerSticky : boolean = false;
@@ -30,42 +30,14 @@ export class NavbarComponent implements OnInit {
 // sticky nav
   @HostListener('window:scroll',['$event']) onscroll () {
     // this.headerSticky = true
-    if(window.scrollY >99){
+    if(window.scrollY >90){
       this.headerSticky = true
     }
     else{
       this.headerSticky = false
     }
   }
-// handleCartToggle
-  handleCartToggle () {
-    this.showCart = true;
-  }
-  handleCartClose () {
-    this.showCart = false;
-  }
-  handleAddCart (number : string) {
-    if(number === 'one'){
-      this.count++
-    }
-    if(number === 'two'){
-      this.countTwo++
-    }
-    if(number === 'three'){
-      this.countThree++
-    }
-  }
-  handleDecreaseCart (number : string){
-    if(number === 'one' && this.count > 1){
-      this.count--
-    }
-    if(number === 'two' && this.countTwo > 1){
-      this.countTwo--
-    }
-    if(number === 'one' && this.countThree > 1){
-      this.countThree--
-    }
-  }
+
   // handleSidebar
   handleSidebar () {
     this.showSidebar = true;
