@@ -1,4 +1,5 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 // import Swiper core and required modules
 import SwiperCore, {
@@ -23,7 +24,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   mainBannerData = [
     {
       id: '1',
-      banner_heading: 'About SriLankan Airlines',
+      banner_heading: 'About SriLankan Airlines Offline',
       banner_desc:
         'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
       banner_image: '/assets/images/about-srilankan-cargo/intro-image.jpg',
@@ -33,11 +34,13 @@ export class AboutSrilankanCargoComponent implements OnInit {
   newsHighlightItems = [
     {
       news_id: '1',
-      news_title: 'Our Story',
+      news_title: 'Our Story O',
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-1.png',
+      news_btnTxt: 'Find Out More',
+      news_action: '#',
     },
     {
       news_id: '2',
@@ -46,6 +49,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-2.png',
+      news_btnTxt: 'Find Out More',
+      news_action: '#',
     },
     {
       news_id: '3',
@@ -54,6 +59,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-3.png',
+      news_btnTxt: 'Find Out More',
+      news_action: '#',
     },
   ];
 
@@ -80,6 +87,16 @@ export class AboutSrilankanCargoComponent implements OnInit {
     },
   };
 
+  /*------recent news header section-----*/
+  recentNewsHeaderItems = [
+    {
+      id: '1',
+      recentNewsHeader_Caption: 'Recent News Highlights of',
+      recentNewsHeader_Details:
+        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.app-recentnews-highlight-item',
+    },
+  ];
+
   /*------recent news highlight section-----*/
   recentNewsHighlights = [
     {
@@ -88,6 +105,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         '/assets/images/about-srilankan-cargo/view-more/img-1.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+      recent_news_btnTxt: 'Find out more',
+      recent_news_btnURL: '#',
     },
     {
       recent_news_id: '2',
@@ -95,6 +114,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         '/assets/images/about-srilankan-cargo/view-more/img-2.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+      recent_news_btnTxt: 'Find out more',
+      recent_news_btnURL: '#',
     },
     {
       recent_news_id: '3',
@@ -102,6 +123,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         '/assets/images/about-srilankan-cargo/view-more/img-3.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+      recent_news_btnTxt: 'Find out more',
+      recent_news_btnURL: '#',
     },
     {
       recent_news_id: '4',
@@ -109,6 +132,8 @@ export class AboutSrilankanCargoComponent implements OnInit {
         '/assets/images/about-srilankan-cargo/view-more/img-4.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+      recent_news_btnTxt: 'Find out more',
+      recent_news_btnURL: '#',
     },
   ];
 
@@ -133,17 +158,34 @@ export class AboutSrilankanCargoComponent implements OnInit {
     },
   };
 
-  /*------planet friendly srilankan-----*/
-  planetFriendlyData = [
+  /*------Environment site srilankan-----*/
+  environmentSiteData = [
     {
-      bottom_banner_header: 'Planet Friendly Srilankan',
+      bottom_banner_header: 'Planet Friendly Srilankan of',
       bottom_banner_desc:
         'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
-      bottom_banner_image:'/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
+      bottom_banner_image: '/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
+      bottom_banner_btnTxt:'Find out more o',
+      bottom_banner_btnURL:''
     },
   ];
 
-  constructor() {}
+  /*------API Page Data----*/
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP007',
+    CompoentList: ['COM023', 'COM024', 'COM026', 'COM028', 'COM031'],
+    LanguageCode: 'CLG001',
+  };
+  constructor(private contentService: ContentServices) {}
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe((result) => {
+      this.mainBannerData = JSON.parse(result[0].subComponent);
+      this.newsHighlightItems = JSON.parse(result[1].subComponent);
+      this.recentNewsHeaderItems= JSON.parse(result[2].subComponent);
+      this.recentNewsHighlights=JSON.parse(result[3].subComponent);
+      this.environmentSiteData= JSON.parse(result[4].subComponent);
+    });
+  }
 }
