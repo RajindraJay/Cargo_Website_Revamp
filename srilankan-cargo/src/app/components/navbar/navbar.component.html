@@ -1,7 +1,7 @@
 <!-- Main navigation bar starts -->
 <header class="header">
    <div id="header-sticky"
-      [ngClass]="headerSticky ? 'header__area header__transparent header__padding sticky p-0' : 'bg-white' "
+      [ngClass]="headerSticky ? 'header__area header__transparent header__padding sticky scrolled p-0' : 'header__area header__padding p-0' "
       [class.header__white]="header__white">
       <div class="container m-auto">
          <div class="row align-items-center p-2">
@@ -123,7 +123,7 @@
                <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
-                     <li><a [routerLink]="['/courses']">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
                      <li><a [routerLink]="['/courses-list']">Our network</a></li>
                      <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
                      <li><a [routerLink]="['/course-details']">Fleet</a></li>

@@ -470,6 +470,13 @@ $dark:#212121;
     }
 }
 
+.scrolled {
+    background-color: #fff !important;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .2);
+    transition: background-color 100ms linear;
+    
+}
+
 .logo-black{
 	display: none;
 }
