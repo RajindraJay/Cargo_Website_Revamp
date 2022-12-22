@@ -139,7 +139,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       bottom_banner_header: 'Planet Friendly Srilankan',
       bottom_banner_desc:
         'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
-      bottom_banner_image:'',
+      bottom_banner_image:'/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
     },
   ];
 

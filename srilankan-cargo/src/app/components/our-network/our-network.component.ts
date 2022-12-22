@@ -37,32 +37,36 @@ export class OurNetworkComponent implements OnInit {
     );
   }
 
-  //onSelect get current address and split the location
-  onSelect(selectedValue: any) {
-    for (let i in this.worldWideOffices) {
-      if (selectedValue.value == this.worldWideOffices[i]['id']) {
-        this.selectedLocationName = this.worldWideOffices[i]['locationName'];
-        this.selectedLocationAddress =
-          this.worldWideOffices[i]['locationAddress'];
-        /*get the location and split the location by comma*/
-        this.splittedArray = this.splitLocationAddressByComma(
-          this.selectedLocationAddress
-        );
-        this.selectedLocationExportExtension;
-        this.selectedLocationReservationExtension =
-          this.worldWideOffices[i]['reservationsExtension'];
-        this.selectedLocationImportsExtension =
-          this.worldWideOffices[i]['importsExtension'];
-        this.selectedLocationFax = this.worldWideOffices[i]['fax'];
-        this.selectedLocationEmail = this.worldWideOffices[i]['email'];
-        this.selectedLocationImage = this.worldWideOffices[i]['locationImage'];
-      }
-    }
-  }
-
   //address splitting function
 
   splitLocationAddressByComma(selectedProduct: any) {
     return selectedProduct.split(',');
+  }
+
+
+  /*----onclick get value------*/
+  selectedItem="Colombo"
+  onClickGetLocation(event:any){
+      this.selectedItem=event.target.innerText
+
+      for (let i in this.worldWideOffices) {
+        if (this.selectedItem == this.worldWideOffices[i]['locationName']) {
+          this.selectedLocationName = this.worldWideOffices[i]['locationName'];
+          this.selectedLocationAddress =
+            this.worldWideOffices[i]['locationAddress'];
+          /*get the location and split the location by comma*/
+          this.splittedArray = this.splitLocationAddressByComma(
+            this.selectedLocationAddress
+          );
+          this.selectedLocationExportExtension;
+          this.selectedLocationReservationExtension =
+            this.worldWideOffices[i]['reservationsExtension'];
+          this.selectedLocationImportsExtension =
+            this.worldWideOffices[i]['importsExtension'];
+          this.selectedLocationFax = this.worldWideOffices[i]['fax'];
+          this.selectedLocationEmail = this.worldWideOffices[i]['email'];
+          this.selectedLocationImage = this.worldWideOffices[i]['locationImage'];
+        }
+      }
   }
 }

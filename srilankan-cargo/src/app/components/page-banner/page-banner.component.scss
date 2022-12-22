@@ -2,15 +2,15 @@
     background: linear-gradient(90deg,rgba(0, 0, 0, 0.9) 0%,rgba(0, 0, 0, 0.54) 50.52%,rgba(0, 0, 0, 0.18) 100%),var(--background-image);
     background-repeat: no-repeat;
     background-size: cover;
-    height: 35vh;
     color: white;
+    padding:1.5rem 0;
     .header-section {
       h1 {
         position: relative;
         &::after {
           content: "";
           display: inline;
-          width: 85%;
+          width:30%;
           height: 2px;
           background: white;
           top: 100%;
