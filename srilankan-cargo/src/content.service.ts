@@ -8,7 +8,8 @@ import { Observable } from 'rxjs';
 
 export class ContentServices{
 
-    baseUrl: string = 'http://localhost:5109/'
+    // baseUrl: string = 'http://localhost:5268/'
+    baseUrl: string = 'http://192.168.3.81/server/'
 
     constructor(private http: HttpClient){}
 

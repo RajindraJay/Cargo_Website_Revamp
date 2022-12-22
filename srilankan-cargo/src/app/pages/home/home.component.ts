@@ -162,7 +162,7 @@ export class HomeComponent implements OnInit {
       shedule_btnUrl: '#',
     },
   ];
- 
+
 
   /*------Product Categories---------*/
   product_category = [
@@ -340,7 +340,7 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
-      // this.product_category= JSON.parse(result[3].subComponent);//Comment due to JSOM Size Isuue In API
+      this.product_category= JSON.parse(result[3].subComponent);//Comment due to JSOM Size Isuue In API
       this.special_services = JSON.parse(result[4].subComponent);
       this.our_network = JSON.parse(result[5].subComponent);
     });
