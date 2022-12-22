@@ -44,20 +44,23 @@ const routes: Routes = [
           {
             component:OurStoryComponent,
             path:'our-story',
-            data:[
-              {
-                label:'Home',
-                url:'/srilankan-cargo/home'
-              },
-              {
-                label: 'About Us / About Srilankan Cargo',
-                url: '/srilankan-cargo/about-us/about-cargo'
-              },
-              {
-                label:'our story',
-                url:''
-              }
-            ]
+            data:{
+              title:'Our Story',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/srilankan-cargo/home'
+                },
+                {
+                  label: 'About Us / About Srilankan Cargo',
+                  url: '/srilankan-cargo/about-us/about-cargo'
+                },
+                {
+                  label:'our story',
+                  url:''
+                }
+              ]
+            }
           }
         ]
       }

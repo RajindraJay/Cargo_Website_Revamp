@@ -7,7 +7,7 @@ import { Component, Input, OnInit } from '@angular/core';
 })
 export class PageBannerComponent implements OnInit {
   @Input() banner_data:any
-
+  
   constructor() { }
 
   ngOnInit(): void {
