@@ -3,11 +3,11 @@ import { Component, OnInit } from '@angular/core';
 @Component({
   selector: 'app-our-story',
   templateUrl: './our-story.component.html',
-  styleUrls: ['./our-story.component.scss']
+  styleUrls: ['./our-story.component.scss'],
 })
 export class OurStoryComponent implements OnInit {
-   /*-----Main Banner-----------*/
-   ourStoryBannerData = [
+  /*-----Main Banner-----------*/
+  ourStoryBannerData = [
     {
       id: '1',
       banner_heading: 'SriLankan Cargo',
@@ -17,9 +17,29 @@ export class OurStoryComponent implements OnInit {
     },
   ];
 
-  constructor() { }
+  /*------our story content-------*/
+  ourStory =
+    '<p>Our scheduled service makes us one of the major air cargo operators into the region and the most efficient gateway to the large South Indian market. Our ‘Shipped as Booked’ policy, guarantees reliability and value for money. Promoting sales for all categories of cargo including dangerous goods, perishables, courier, valuables and livestock, using our ‘people brand’ – the natural warmth and hospitality of Sri Lankan’s, differentiates our product. Our sales teams are committed to providing customers with top of the range customer service.</p><p>Since the inception of the Airline in 1979, SriLankan Cargo continuously supports the country’s fast growing export industry. SriLankan Cargo has introduced a unique service taking the Airline to its customers in the Southern, Eastern, Northern and Central Provinces of Sri Lanka by commissioning Cargo Authorised Agents Offices in these regions. We also offers a convenient one stop service to any worldwide destination enabling customers to hand over their personal goods, sample and gift items up to 100 kgs, completing all cargo related formalities, including Customs, at the Bag It Office in Colombo. This service is available regardless of which airline they travel and to non-travellers as well. There is even an Airport to Door Delivery Service from Colombo to any destination in the United Kingdom.</p><p><br data-mce-bogus="1"></p><p>Our new fully equipped Cargo Terminal located at Bandaranaike International Airport Katunayake is the sole handling agent for all airlines operating into Sri Lanka and moves over 200,000 metric tonnes of cargo annually offering the most sophisticated storage and efficient handling. We provide customers with the fastest service in delivery and collection and have set up express channels for urgent and courier consignments. Our advanced automated cargo tracking system, SkyChain efficient handling operations and tracks each shipment from the point of reservation through to the final delivery.</p><p><br data-mce-bogus="1"></p><p>We thank you for visiting our website, www.srilankancargo.com and invite you to visit us again. Please also feel free to contact us if you have any ideas and suggestions that would help us to improve our service and serve you better in the future.</p>';
+  
+  /*---our vision-------*/
+  ourVision=[
+    {
+      id:"1",
+      title:"our vision",
+      content:'To be the most preferred airline in Asia',
+      image:'/assets/images/our-story/our-vision.jpg'
+    }
+  ]
+  /*-----our mission----*/
+  ourMission=[
+    {
+      id:"1",
+      title:"our mission",
+      content:'We are in the air transportation business. We provide our customers with a reliable and pleasant travel experience. We provide our business partners with a variety of innovative, professional and mutually profitable services. We meet Shareholder expectations of profitably marketing Sri Lanka and contributing towards the well-being of Society. We are a competent, proactive and diligent team. Our contribution is recognized and rewarded.',
+      image:'/assets/images/our-story/our-mission.jpg'
+    }
+  ]
+  constructor() {}
 
-  ngOnInit(): void {
-  }
-
+  ngOnInit(): void {}
 }

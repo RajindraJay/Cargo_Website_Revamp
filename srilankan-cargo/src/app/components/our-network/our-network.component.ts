@@ -48,6 +48,9 @@ export class OurNetworkComponent implements OnInit {
   selectedItem="Colombo"
   onClickGetLocation(event:any){
       this.selectedItem=event.target.innerText
+      /*-----location id-------------*/
+      console.log(event.target.childNodes[1].innerText)
+
 
       for (let i in this.worldWideOffices) {
         if (this.selectedItem == this.worldWideOffices[i]['locationName']) {

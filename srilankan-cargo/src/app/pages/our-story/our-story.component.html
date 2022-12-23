@@ -3,8 +3,45 @@
 
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
-    <div class="container">
+    <div class="container ps-0">
         <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
             [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+    </div>
+</div>
+<!-- our story section -->
+<div class="our-story-content">
+    <div class="container">
+        <div class="row" [innerHTML]="ourStory"></div>
+    </div>
+</div>
+<!-- our vision & mission -->
+<div class="our-vision-mission">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-md-5 col-sm-12 vision-col">
+                <div class="card">
+                    <div class="image-wrapper">
+                        <img src="{{ ourVision[0].image }}" class="img-fluid card-img-top"
+                            alt="{{  ourVision[0].title }}" />
+                    </div>
+                    <div class="card-body d-flex flex-column align-items-center ">
+                        <h5 class="card-title">{{ ourVision[0].title }}</h5>
+                        <p class="card-text text-center">{{ ourVision[0].content }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-7 col-sm-12">
+                <div class="card">
+                    <div class="image-wrapper">
+                        <img src="{{ ourMission[0].image }}" class="img-fluid card-img-top"
+                            alt="{{  ourMission[0].title }}" />
+                    </div>
+                    <div class="card-body d-flex flex-column align-items-center justify-content-center">
+                        <h5 class="card-title">{{ ourMission[0].title }}</h5>
+                        <p class="card-text text-center">{{ ourMission[0].content }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>

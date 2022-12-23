@@ -32,7 +32,7 @@
                                     </div>
                                 </div>
                                 <div ngbDropdownMenu class="btn-select-option w-100">
-                                    <button (click)="onClickGetLocation($event)" *ngFor="let location of worldWideOffices" style="color: black;" ngbDropdownItem >{{location.locationName}}</button>
+                                    <button (click)="onClickGetLocation($event)" *ngFor="let location of worldWideOffices" style="color: black;" ngbDropdownItem >{{location.locationName}} <span class="location-id" style="display: none;">{{location.id}}</span></button>
                                 </div>
                             </div>
                         </div>
