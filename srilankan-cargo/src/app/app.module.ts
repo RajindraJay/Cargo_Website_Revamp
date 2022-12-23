@@ -34,6 +34,7 @@ import { RecentnewsHighlightItemComponent } from './components/slide-items/recen
 import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
 import { PageBannerComponent } from './components/page-banner/page-banner.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
+import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 
 @NgModule({
   declarations: [
@@ -56,6 +57,7 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
     RecentnewsHighlightItemComponent,
     PageBannerComponent,
     OurStoryComponent,
+    OurFleetComponent,
   ],
   imports: [
     BrowserModule,
