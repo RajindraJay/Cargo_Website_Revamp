@@ -4,6 +4,7 @@ import { MasterPageComponent } from './master-page/master-page.component';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { HomeComponent } from './pages/home/home.component';
+import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 
 const routes: Routes = [
@@ -57,6 +58,27 @@ const routes: Routes = [
                 },
                 {
                   label:'our story',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:OurFleetComponent,
+            path:'our-fleet',
+            data:{
+              title:'Our Fleet',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/srilankan-cargo/home'
+                },
+                {
+                  label: 'About Us / About Srilankan Cargo',
+                  url: '/srilankan-cargo/about-us/about-cargo'
+                },
+                {
+                  label:'Our Fleet',
                   url:''
                 }
               ]
