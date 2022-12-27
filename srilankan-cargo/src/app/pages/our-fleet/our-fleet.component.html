@@ -20,10 +20,11 @@
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse sidebar" id="sidebar">
-            <ul class="navbar-nav h-100 w-750 my-3 d-flex  flex-column text-center border-end">
+            <ul #flightList class="navbar-nav h-100 w-750 my-3 d-flex  flex-column text-center border-end">
               <!-- flight name list -->
-              <li *ngFor="let flightName of fleetData;let i =index"><a (click)="onClickFlightName($event)"
-                  class="nav-link" [attr.data-index]="i">{{flightName.flightName}}</a></li>
+              <li  class="nav-item" *ngFor="let flightName of fleetData;let i =index"><a
+                  (click)="onClickFlightName($event)" class="nav-link"
+                  [attr.data-index]="i" >{{flightName.flightName}}</a></li>
             </ul>
           </div>
         </nav>

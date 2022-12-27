@@ -2,13 +2,29 @@
 @import "~swiper/css/pagination";
 @import "~swiper/css/navigation";
 @import "~swiper/css/effect-fade";
+$light-blue:#0088DD;
+$dark-blue:#153D8A;
 
-.fleet-data-wrapper{
+.our-fleet-section{
+  .nav-link{
+    cursor: pointer;
+  }
+
+ .flight-item-name{
+  border-right:1px solid $light-blue;
+  
+  a{
+    color: $light-blue;
+  }
+ }
+
+  .fleet-data-wrapper{
     width: 50%;
     height: 300px;
 }
 
-.swiper {
+
+  .swiper {
     width: 100%;
     height: 100%;
   }
@@ -112,3 +128,6 @@
     opacity: 1;
   }
   
+}
+
+
