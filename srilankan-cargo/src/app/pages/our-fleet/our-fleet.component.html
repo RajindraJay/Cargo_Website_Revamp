@@ -10,33 +10,123 @@
 </div>
 <!-- our fleet content -->
 <div class="our-fleet-section">
-    <div class="container d-flex flex-column flex-md-row">
-        <nav class="navbar navbar-expand navbar-light flex-column" style="height: 100vh;">
-          <button
-          class = "navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#sidebar"
-          aria-controls="sidebar"
-          aria-expanded="false"
-          aria-label="Toggle Navigation">
-    
-          <span class = "navbar-toggler-icon"></span>
-          </button>
-    
-          
-    
-          <div class = "collapse navbar-collapse sidebar" id="sidebar">
-            <ul class = "navbar-nav h-100 w-750 my-3 d-flex  flex-column text-center border-end">
-              <li class = "first"><a href="#" class = "nav-link" aria-current = "page">All</a></li>
-              <li><a href="#" class = "nav-link">To Pay</a></li>
-              <li><a href="#" class = "nav-link" >To Ship</a></li>
-            </ul>
-            
-          </div>
-    
-        </nav>
-    
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <nav class="navbar navbar-expand navbar-light flex-column" style="height:30vh;">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar"
+                        aria-controls="sidebar" aria-expanded="false" aria-label="Toggle Navigation">
+
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse sidebar" id="sidebar">
+                        <ul class="navbar-nav h-100 w-750 my-3 d-flex  flex-column text-center border-end">
+                            <li class="first"><a href="#" class="nav-link" aria-current="page">All</a></li>
+                            <li><a href="#" class="nav-link">To Pay</a></li>
+                            <li><a href="#" class="nav-link">To Ship</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="col-md-10">
+                <div class="fleetData-view-panel">
+                    <div class="flight-info-card">
+                        <div class="row">
+                            <div class="col-md-12 d-flex flex-row justify-content-center">
+                                <div class="fleet-data-wrapper">
+                                  <swiper
+                                style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff"
+                                [config]="thumbsGalleryConfig"
+                                [thumbs]="{ swiper: thumbsSwiper }"
+                                class="mySwiper2"
+                              >
+                                <ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-1.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-2.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-3.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-4.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-5.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-6.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-7.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-8.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-9.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img src="https://swiperjs.com/demos/images/nature-10.jpg"
+                                /></ng-template>
+                              </swiper>
+                              <swiper
+                                (swiper)="thumbsSwiper = $event"
+                                [spaceBetween]="10"
+                                [slidesPerView]="3"
+                                [freeMode]="true"
+                                [watchSlidesProgress]="true"
+                                class="mySwiper"
+                              >
+                                <ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-1.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-2.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-3.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-4.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-5.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-6.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-7.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-8.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img
+                                    src="https://swiperjs.com/demos/images/nature-9.jpg" /></ng-template
+                                ><ng-template swiperSlide
+                                  ><img src="https://swiperjs.com/demos/images/nature-10.jpg"
+                                /></ng-template>
+                              </swiper>
+                                </div>
+
+                            </div>
+                            <div class="col-md-12" [innerHTML]="fleetData[0].flightContent"></div>
+                            <div>
+                                <button mat-raised-button>Seat Map</button>
+                                <button mat-raised-button>View fleet info</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
     </div>
 
 </div>
