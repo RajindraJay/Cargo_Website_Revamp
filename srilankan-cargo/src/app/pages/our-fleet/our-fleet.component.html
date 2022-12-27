@@ -21,6 +21,7 @@
           </button>
           <div class="collapse navbar-collapse sidebar" id="sidebar">
             <ul class="navbar-nav h-100 w-750 my-3 d-flex  flex-column text-center border-end">
+              <!-- flight name list -->
               <li *ngFor="let flightName of fleetData;let i =index" ><a (click)="onClickFlightName($event)" class="nav-link" [attr.data-index]="i">{{flightName.flightName}}</a></li>
             </ul>
           </div>
@@ -28,6 +29,7 @@
       </div>
       <div class="col-md-10">
         <div class="fleetData-view-panel">
+          <!-- thumb gallery item -->
           <app-ourfleet-thumbs-gallery 
             [thumbGalleryData]="fleetData[currentFlightCard]"></app-ourfleet-thumbs-gallery>
         </div>
