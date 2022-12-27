@@ -13,6 +13,7 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
   encapsulation: ViewEncapsulation.None,
 })
 export class OurFleetComponent implements OnInit {
+  currentFlightCard=0
   thumbsSwiper: any;
   /*-----Main Banner-----------*/
   ourFleetBannerData = [
@@ -69,7 +70,9 @@ export class OurFleetComponent implements OnInit {
   }
 
   /*---------click event on flight list-----*/
-  
+  onClickFlightName(event:any){
+    this.currentFlightCard=event.target.attributes[1].value
+  }
 
   
 
