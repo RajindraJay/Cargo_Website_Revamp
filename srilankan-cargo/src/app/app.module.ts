@@ -36,6 +36,7 @@ import { PageBannerComponent } from './components/page-banner/page-banner.compon
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourfleet-thumbs-gallery/ourfleet-thumbs-gallery.component';
+import {MatTabsModule} from '@angular/material/tabs';
 
 @NgModule({
   declarations: [
@@ -77,7 +78,8 @@ import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourflee
     HttpClientModule,
     TextFieldModule,
     NgbDropdownModule,
-    NgDynamicBreadcrumbModule
+    NgDynamicBreadcrumbModule,
+    MatTabsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

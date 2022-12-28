@@ -49,7 +49,7 @@ export class OurNetworkComponent implements OnInit {
   onClickGetLocation(event:any){
       this.selectedItem=event.target.innerText
       /*-----location id-------------*/
-      console.log(event.target.childNodes[1].innerText)
+      console.log(event.target.innerText)
 
 
       for (let i in this.worldWideOffices) {

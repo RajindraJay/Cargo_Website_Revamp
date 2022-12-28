@@ -10,16 +10,11 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
   selector: 'app-our-fleet',
   templateUrl: './our-fleet.component.html',
   styleUrls: ['./our-fleet.component.scss'],
-  encapsulation: ViewEncapsulation.None,
+  
+
 })
 export class OurFleetComponent implements OnInit {
-  /*-----onclick change color control---*/
-  @ViewChild("flightList") elementView:any;
 
-  /*---current flight item card index-----*/
-  currentFlightCard=0
-  /*-----change gallery images event bind-------*/
-  thumbsSwiper: any;
   /*-----Main Banner-----------*/
   ourFleetBannerData = [
     {
@@ -74,22 +69,11 @@ export class OurFleetComponent implements OnInit {
     navigation:true,
   }
 
-  /*---------click event on flight list-----*/
-  onClickFlightName(event:any){
-    this.currentFlightCard=event.target.attributes[1].value
-  }
 
-  
 
-  constructor(private renderer: Renderer2) {}
+  constructor() {}
 
   ngOnInit(): void {}
 
-  ngAfterViewInit(){
-    //firstChild
-    //childNodes
-    //console.log(this.elementView.nativeElement.childNodes[0].firstChild)
-    this.renderer.setAttribute(this.elementView.nativeElement.firstChild,'style','border-right:2px solid #0088DD')
-    this.renderer.setAttribute(this.elementView.nativeElement.childNodes[0].firstChild,'style','color:#0088DD')
-  }
+  
 }

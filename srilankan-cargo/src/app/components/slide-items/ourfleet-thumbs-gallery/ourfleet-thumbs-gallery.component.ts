@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from "swiper/angular";
 
 // import Swiper core and required modules
@@ -9,7 +9,8 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
 @Component({
   selector: 'app-ourfleet-thumbs-gallery',
   templateUrl: './ourfleet-thumbs-gallery.component.html',
-  styleUrls: ['./ourfleet-thumbs-gallery.component.scss']
+  styleUrls: ['./ourfleet-thumbs-gallery.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class OurfleetThumbsGalleryComponent implements OnInit {
   @Input() thumbGalleryData:any
