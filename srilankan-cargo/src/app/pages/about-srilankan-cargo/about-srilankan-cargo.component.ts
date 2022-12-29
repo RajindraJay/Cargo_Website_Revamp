@@ -40,7 +40,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-1.png',
       news_btnTxt: 'Find Out More',
-      news_action: '#',
+      news_action: '/srilankan-cargo/about-us/our-story',
     },
     {
       news_id: '2',
@@ -50,7 +50,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-2.png',
       news_btnTxt: 'Find Out More',
-      news_action: '#',
+      news_action: '/srilankan-cargo/about-us/our-fleet',
     },
     {
       news_id: '3',
