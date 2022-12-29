@@ -11,6 +11,6 @@
   >
     <h5 class="card-title">{{ newsHighlightData.news_title }}</h5>
     <p class="card-text text-center">{{ newsHighlightData.news_desc }}</p>
-    <button [routerLink]="[newsHighlightData.news_action]" mat-raised-button>{{newsHighlightData.news_btnTxt}}</button>
+    <button routerLink="/srilankan-cargo/about-us/{{newsHighlightData.news_actionURL}}" mat-raised-button>{{newsHighlightData.news_btnTxt}}</button>
   </div>
 </div>
