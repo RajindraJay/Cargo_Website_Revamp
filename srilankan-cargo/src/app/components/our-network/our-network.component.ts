@@ -6,67 +6,43 @@ import { Component, Input, OnInit } from '@angular/core';
   styleUrls: ['./our-network.component.scss'],
 })
 export class OurNetworkComponent implements OnInit {
+  @Input() wolrdwideofficecountries: any;
+  @Input() wolrdwideofficeofficeBranches: any;
   @Input() ourNetworkImage: any;
   @Input() worldWideOffices: any;
 
-  selectedLocationName: any;
-  selectedLocationAddress: any;
-  selectedLocationExportExtension: any;
-  selectedLocationReservationExtension: any;
-  selectedLocationImportsExtension: any;
-  selectedLocationFax: any;
-  selectedLocationEmail: any;
-  selectedLocationImage: any;
-  splittedArray: any;
+  selectedItem = 'Sri Lanka';
+  selectedItemCountry = '';
+  officeBranches:any;
+  officeLocations:any;
+
   constructor() {}
 
   ngOnInit(): void {
-    /*--------On select Change the location address------*/
-    //onLoad Selected Location Details
-    this.selectedLocationName = this.worldWideOffices[0]['locationName'];
-    this.selectedLocationAddress = this.worldWideOffices[0]['locationAddress'];
-    this.selectedLocationExportExtension = this.worldWideOffices[0]['exportsExtension'];
-    this.selectedLocationReservationExtension = this.worldWideOffices[0]['reservationsExtension'];
-    this.selectedLocationImportsExtension = this.worldWideOffices[0]['importsExtension'];
-    this.selectedLocationFax = this.worldWideOffices[0]['fax'];
-    this.selectedLocationEmail = this.worldWideOffices[0]['email'];
-    this.selectedLocationImage = this.worldWideOffices[0]['locationImage'];
-    //onLoad Split Loacation address by comma
-    this.splittedArray = this.splitLocationAddressByComma(
-      this.selectedLocationAddress
-    );
-  }
 
-  //address splitting function
+    this.fillAddress('1064','Australia');
 
-  splitLocationAddressByComma(selectedProduct: any) {
-    return selectedProduct.split(',');
   }
 
 
-  /*----onclick get value------*/
-  selectedItem="Colombo"
-  onClickGetLocation(event:any){
-      this.selectedItem=event.target.innerText
 
-      for (let i in this.worldWideOffices) {
-        if (this.selectedItem == this.worldWideOffices[i]['locationName']) {
-          this.selectedLocationName = this.worldWideOffices[i]['locationName'];
-          this.selectedLocationAddress =
-            this.worldWideOffices[i]['locationAddress'];
-          /*get the location and split the location by comma*/
-          this.splittedArray = this.splitLocationAddressByComma(
-            this.selectedLocationAddress
-          );
-          this.selectedLocationExportExtension;
-          this.selectedLocationReservationExtension =
-            this.worldWideOffices[i]['reservationsExtension'];
-          this.selectedLocationImportsExtension =
-            this.worldWideOffices[i]['importsExtension'];
-          this.selectedLocationFax = this.worldWideOffices[i]['fax'];
-          this.selectedLocationEmail = this.worldWideOffices[i]['email'];
-          this.selectedLocationImage = this.worldWideOffices[i]['locationImage'];
-        }
+  onClickGetLocation(event: any) {
+    this.fillAddress(event.target.childNodes[1].innerText,event.target.innerText);
+  }
+
+    /*----Fill Address-----*/
+  fillAddress(code:any,name:any){
+    this.selectedItemCountry = code;
+    this.selectedItem=name;
+    this.officeBranches=[];
+    this.officeLocations=[];
+    console.log(this.wolrdwideofficeofficeBranches);
+    for (var i = 0; i < this.wolrdwideofficeofficeBranches.length; i++) {
+
+      if (this.wolrdwideofficeofficeBranches[i].country_code == this.selectedItemCountry) {
+        this.officeBranches.push(this.wolrdwideofficeofficeBranches[i])
+        this.officeLocations.push(this.wolrdwideofficeofficeBranches[i]['station_location'])
       }
+    }
   }
 }

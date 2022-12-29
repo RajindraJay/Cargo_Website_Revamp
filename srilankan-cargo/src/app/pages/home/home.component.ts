@@ -163,7 +163,6 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-
   /*------Product Categories---------*/
   product_category = [
     {
@@ -304,15 +303,45 @@ export class HomeComponent implements OnInit {
       id: '1',
       fullImageBtnTxt: 'Learn More O',
       fullImageURL: '/assets/images/our-network/Map.png',
-      fullImageBtnURL:'#'
+      fullImageBtnURL: '#',
     },
   ];
 
+  /*-----Worldwide office Section----*/
+  worldwide_office_countries = [
+    {
+      country_code: '1064',
+      country_name: 'Australia offline',
+    },
+    {
+      country_code: '1071',
+      country_name: 'Bahrains offline',
+    },
+  ];
+
+  worldwide_office_branches = [
+    {
+      "ComponentCode": "COM033",
+      "SequenceNo": 1,
+      "station_address": "SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia",
+      "station_email": "donna@gsacargo.com.au",
+      "country_name": "Australia",
+      "country_code": "1064",
+      "station_active": "1",
+      "station_fax": "00 617 3860 6755",
+      "station_telephone": "00 617 3860 6700",
+      "station_location": "/assets/images/worldwide-offices/map-colombo.png",
+      "station_title": " Brisbane ",
+      "station_mobile": "",
+      "station_sita": "",
+      "station_operationHours": ""
+  }
+  ];
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011', 'COM012'],
+    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011', 'COM012', 'COM032', 'COM033'],
     LanguageCode: 'CLG001',
   };
 
@@ -340,9 +369,11 @@ export class HomeComponent implements OnInit {
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
-      this.product_category= JSON.parse(result[3].subComponent);//Comment due to JSOM Size Isuue In API
+      this.product_category = JSON.parse(result[3].subComponent); //Comment due to JSOM Size Isuue In API
       this.special_services = JSON.parse(result[4].subComponent);
       this.our_network = JSON.parse(result[5].subComponent);
+      this.worldwide_office_countries= JSON.parse(result[6].subComponent);
+      this.worldwide_office_branches=JSON.parse(result[7].subComponent);
     });
   }
 }

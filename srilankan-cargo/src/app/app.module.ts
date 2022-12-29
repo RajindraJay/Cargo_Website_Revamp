@@ -34,6 +34,9 @@ import { RecentnewsHighlightItemComponent } from './components/slide-items/recen
 import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
 import { PageBannerComponent } from './components/page-banner/page-banner.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
+import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
+import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourfleet-thumbs-gallery/ourfleet-thumbs-gallery.component';
+import {MatTabsModule} from '@angular/material/tabs';
 
 @NgModule({
   declarations: [
@@ -56,6 +59,8 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
     RecentnewsHighlightItemComponent,
     PageBannerComponent,
     OurStoryComponent,
+    OurFleetComponent,
+    OurfleetThumbsGalleryComponent,
   ],
   imports: [
     BrowserModule,
@@ -73,7 +78,8 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
     HttpClientModule,
     TextFieldModule,
     NgbDropdownModule,
-    NgDynamicBreadcrumbModule
+    NgDynamicBreadcrumbModule,
+    MatTabsModule
   ],
   providers: [],
   bootstrap: [AppComponent]
