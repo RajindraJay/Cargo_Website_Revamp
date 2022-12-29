@@ -11,26 +11,34 @@ export class OurNetworkComponent implements OnInit {
   @Input() ourNetworkImage: any;
   @Input() worldWideOffices: any;
 
-  selectedLocationName: any;
-
-  constructor() {}
-
-  ngOnInit(): void {
-  }
-
-  /*----onclick get value------*/
   selectedItem = 'Sri Lanka';
   selectedItemCountry = '';
   officeBranches:any;
   officeLocations:any;
-  officeCountry='';
+
+  constructor() {}
+
+  ngOnInit(): void {
+
+    this.fillAddress('1064','Australia');
+
+  }
+
+
 
   onClickGetLocation(event: any) {
-    this.selectedItemCountry = event.target.childNodes[1].innerText;
-    this.selectedItem=event.target.innerText;
+    this.fillAddress(event.target.childNodes[1].innerText,event.target.innerText);
+  }
+
+    /*----Fill Address-----*/
+  fillAddress(code:any,name:any){
+    this.selectedItemCountry = code;
+    this.selectedItem=name;
     this.officeBranches=[];
     this.officeLocations=[];
+    console.log(this.wolrdwideofficeofficeBranches);
     for (var i = 0; i < this.wolrdwideofficeofficeBranches.length; i++) {
+
       if (this.wolrdwideofficeofficeBranches[i].country_code == this.selectedItemCountry) {
         this.officeBranches.push(this.wolrdwideofficeofficeBranches[i])
         this.officeLocations.push(this.wolrdwideofficeofficeBranches[i]['station_location'])

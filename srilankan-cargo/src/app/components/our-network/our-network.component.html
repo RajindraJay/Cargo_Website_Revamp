@@ -74,7 +74,6 @@
               <div class="row">
                 <div class="col-lg-12">
                   <div class="table-outer-frame">
-                    <!-- <p *ngFor="let branch of officeBranches">{{branch.station_title}}</p> -->
                     <table class="table table-borderless table-contact-details" *ngFor="let branch of officeBranches">
                       <tbody>
                         <tr>
@@ -85,7 +84,7 @@
                             <p class="mb-0">
                               <b>{{branch.station_title}}</b>
                             </p>
-                            <p [innerHTML]="branch.station_address">
+                            <p [innerHTML]="branch.station_address" >
                             </p>
                           </td>
                         </tr>
@@ -126,11 +125,12 @@
                 </div>
               </div>
             </div>
-            <div class="col-lg-5 col-md-5 col-sm-12 col-12" *ngFor="let branchLocations of officeLocations">
+            <div class="col-lg-5 col-md-5 col-sm-12 col-12"  *ngFor="let branchLocations of officeLocations">
               <div
-                style="height:100%;width:100%;background-image: url('{{branchLocations}}')"
+                style="height:100%;width:100%; background-image: url('{{branchLocations}}')"
                 class="worldwide-location-map"
               ></div>
+              <br>
             </div>
           </div>
         </div>
