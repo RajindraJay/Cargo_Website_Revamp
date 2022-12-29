@@ -14,11 +14,9 @@ $dark-blue:#153D8A;
   border-bottom: 2px solid $light-blue;
 }
 /* Styles for the active tab label */
-:host ::ng-deep.mat-tab-label {
-  //border-bottom: 3px solid gray;
- 
-  /* background-color: lightgray; */
-}
+// :host ::ng-deep.mat-tab-label {
+
+// }
 
 @media (min-width:768px) {
  
