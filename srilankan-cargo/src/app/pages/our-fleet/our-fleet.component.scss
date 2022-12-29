@@ -1,7 +1,11 @@
 $light-blue:#0088DD;
 $dark-blue:#153D8A;
 
-/*-------change the angular tab view into verticle-----*/
+
+ /*-------change the angular tab view into verticle-----*/
+
+@media (min-width:768px) {
+ 
 :host {
   display: flex;
   flex-direction: column;
@@ -51,3 +55,5 @@ mat-tab-body {
  
   /* background-color: lightgray; */
 }
+}
+

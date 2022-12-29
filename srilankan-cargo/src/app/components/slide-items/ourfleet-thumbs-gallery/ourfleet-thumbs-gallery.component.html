@@ -2,24 +2,24 @@
     <div class="row">
         <div class="col-md-12 d-flex flex-row justify-content-center">
             <div class="fleet-data-wrapper">
-                <swiper style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff" [config]="thumbsGalleryConfig"
-    [thumbs]="{ swiper: thumbsSwiper }" class="mySwiper2">
-    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img src="{{eachImage}}"
-            alt="each image" /></ng-template>
-</swiper>
-<swiper (swiper)="thumbsSwiper = $event" [spaceBetween]="10" [slidesPerView]="3" [freeMode]="true"
-    [watchSlidesProgress]="true" class="mySwiper">
-    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img src="{{eachImage}}"
-            alt="each image" /></ng-template>
-</swiper>
-              
+                <swiper style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff"
+                    [config]="thumbsGalleryConfig" [thumbs]="{ swiper: thumbsSwiper }" class="mySwiper2">
+                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img
+                            src="{{eachImage}}" alt="each image" /></ng-template>
+                </swiper>
+                <swiper (swiper)="thumbsSwiper = $event" [spaceBetween]="10" [slidesPerView]="3" [freeMode]="true"
+                    [watchSlidesProgress]="true" class="mySwiper">
+                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img
+                            src="{{eachImage}}" alt="each image" /></ng-template>
+                </swiper>
+
             </div>
         </div>
         <div class="col-md-12" [innerHTML]="thumbGalleryData.flightContent
         "></div>
         <div class="d-flex justify-content-end">
             <button class="me-4" mat-raised-button>Seat Map</button>
-            <button mat-raised-button>View fleet info</button>
+            <button mat-raised-button><i class="bi bi-info-circle"></i> View fleet info</button>
         </div>
     </div>
 </div>
