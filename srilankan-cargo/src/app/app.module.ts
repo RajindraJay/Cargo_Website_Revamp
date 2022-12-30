@@ -39,7 +39,8 @@ import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourflee
 import {MatTabsModule} from '@angular/material/tabs';
 import {MatAutocompleteModule} from '@angular/material/autocomplete';
 import {FormsModule, ReactiveFormsModule} from '@angular/forms';
-import { AngularCountriesFlagsModule } from 'angular-countries-flags'
+import { AngularCountriesFlagsModule } from 'angular-countries-flags';
+import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
 
 @NgModule({
   declarations: [
@@ -64,6 +65,7 @@ import { AngularCountriesFlagsModule } from 'angular-countries-flags'
     OurStoryComponent,
     OurFleetComponent,
     OurfleetThumbsGalleryComponent,
+    SeatMapModalComponent,
 
   ],
   imports: [
