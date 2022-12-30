@@ -26,6 +26,7 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
   //control the thumb events
   thumbsSwiper: any;
 
+
     /*---thumbs gallery config file-----*/
     thumbsGalleryConfig:SwiperOptions={
       spaceBetween:10,
@@ -42,7 +43,7 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
     const modalRef = this.modalService.open(SeatMapModalComponent, {
       size: 'lg',
       windowClass: 'seat-map-frame',
-      //centered: true,
+      centered: true,
     });
     modalRef.componentInstance.fleetSeatMap = item;
   }
@@ -54,5 +55,7 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
     console.log(this.thumbGalleryData)
     
   }
+
+ 
 
 }

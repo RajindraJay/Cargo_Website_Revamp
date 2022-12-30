@@ -9,6 +9,9 @@ import { NgbActiveModal, NgbModal } from '@ng-bootstrap/ng-bootstrap';
 })
 export class SeatMapModalComponent implements OnInit {
   @Input()fleetSeatMap:any;
+  
+  require: any
+  // FileSaver = require('file-saver');
   constructor(public activeModal: NgbActiveModal) {
     
   }
@@ -16,4 +19,9 @@ export class SeatMapModalComponent implements OnInit {
   
 
   ngOnInit(): void {}
+  downloadPdf() {
+    const pdfUrl ='/assets/pdf/our-fleet/Seatmap-A350.pdf';
+    const pdfName ='doc';
+    this.FileSaver.saveAs(pdfUrl, pdfName);
+  }
 }
