@@ -2,6 +2,7 @@ import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from "swiper/angular";
 
 import {
+  ModalDismissReasons,
   NgbActiveModal,
   NgbModal,
   NgbModalConfig,
@@ -33,18 +34,20 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
   
 
   constructor(config: NgbModalConfig, private modalService: NgbModal) {
-    config.backdrop = 'static';
-    config.keyboard = false;
+    // config.backdrop = 'static';
+    // config.keyboard = false;
    }
 
    openSeatMapModal(item: any) {
     const modalRef = this.modalService.open(SeatMapModalComponent, {
       size: 'lg',
       windowClass: 'seat-map-frame',
-      centered: true,
+      //centered: true,
     });
     modalRef.componentInstance.fleetSeatMap = item;
   }
+
+
 
 
   ngOnInit(): void {

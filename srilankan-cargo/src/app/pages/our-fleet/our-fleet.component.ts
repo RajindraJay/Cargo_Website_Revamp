@@ -1,11 +1,6 @@
 import { Component, OnInit, ViewEncapsulation,ElementRef,AfterViewInit,ViewChild,Renderer2 } from '@angular/core';
 
 import { SwiperComponent } from "swiper/angular";
-import {
-  NgbActiveModal,
-  NgbModal,
-  NgbModalConfig,
-} from '@ng-bootstrap/ng-bootstrap';
 
 // import Swiper core and required modules
 import SwiperCore, { FreeMode, Navigation, SwiperOptions, Thumbs } from "swiper";
