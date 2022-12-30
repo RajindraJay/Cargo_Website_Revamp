@@ -34,8 +34,8 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
   
 
   constructor(config: NgbModalConfig, private modalService: NgbModal) {
-    // config.backdrop = 'static';
-    // config.keyboard = false;
+    config.backdrop = 'static';
+    config.keyboard = false;
    }
 
    openSeatMapModal(item: any) {

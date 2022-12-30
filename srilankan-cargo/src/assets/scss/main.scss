@@ -20,6 +20,12 @@ $spi-boxshadow-hover:0px 4px 20px rgba(33, 33, 33, 0.5);
 .mat-tab-body-content{
   overflow: hidden !important;
 }
+/*-------use below css to disable scroll on modal seat view---*/
+.ng2-pdf-viewer-container{
+  overflow-x: hidden !important;
+}
+
+/////////////////////////////////////////////////////////////////////////
 html, body { height: 100%; }
 body { 
   margin: 0; 
