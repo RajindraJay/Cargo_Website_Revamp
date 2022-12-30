@@ -41,6 +41,7 @@ import {MatAutocompleteModule} from '@angular/material/autocomplete';
 import {FormsModule, ReactiveFormsModule} from '@angular/forms';
 import { AngularCountriesFlagsModule } from 'angular-countries-flags';
 import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
+import { PdfViewerModule } from 'ng2-pdf-viewer';
 
 @NgModule({
   declarations: [
@@ -89,7 +90,8 @@ import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-moda
     MatAutocompleteModule,
     FormsModule,
     ReactiveFormsModule,
-    AngularCountriesFlagsModule
+    AngularCountriesFlagsModule,
+    PdfViewerModule
   ],
   providers: [],
   bootstrap: [AppComponent]
