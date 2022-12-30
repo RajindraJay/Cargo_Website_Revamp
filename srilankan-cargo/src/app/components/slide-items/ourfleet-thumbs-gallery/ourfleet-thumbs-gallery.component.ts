@@ -1,8 +1,15 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from "swiper/angular";
 
+import {
+  NgbActiveModal,
+  NgbModal,
+  NgbModalConfig,
+} from '@ng-bootstrap/ng-bootstrap';
+
 // import Swiper core and required modules
 import SwiperCore, { FreeMode, Navigation, SwiperOptions, Thumbs } from "swiper";
+import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.component';
 // install Swiper modules
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
@@ -25,7 +32,20 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
     }
   
 
-  constructor() { }
+  constructor(config: NgbModalConfig, private modalService: NgbModal) {
+    config.backdrop = 'static';
+    config.keyboard = false;
+   }
+
+   openSeatMapModal(item: any) {
+    const modalRef = this.modalService.open(SeatMapModalComponent, {
+      size: 'lg',
+      windowClass: 'seat-map-frame',
+      centered: true,
+    });
+    modalRef.componentInstance.fleetSeatMap = item;
+  }
+
 
   ngOnInit(): void {
     console.log(this.thumbGalleryData)

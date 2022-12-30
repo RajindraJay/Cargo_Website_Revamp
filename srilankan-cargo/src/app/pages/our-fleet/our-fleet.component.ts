@@ -1,16 +1,21 @@
 import { Component, OnInit, ViewEncapsulation,ElementRef,AfterViewInit,ViewChild,Renderer2 } from '@angular/core';
 
 import { SwiperComponent } from "swiper/angular";
+import {
+  NgbActiveModal,
+  NgbModal,
+  NgbModalConfig,
+} from '@ng-bootstrap/ng-bootstrap';
 
 // import Swiper core and required modules
 import SwiperCore, { FreeMode, Navigation, SwiperOptions, Thumbs } from "swiper";
+import { SeatMapModalComponent } from 'src/app/components/seat-map-modal/seat-map-modal.component';
 // install Swiper modules
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 @Component({
   selector: 'app-our-fleet',
   templateUrl: './our-fleet.component.html',
   styleUrls: ['./our-fleet.component.scss'],
-  
 
 })
 export class OurFleetComponent implements OnInit {
@@ -71,8 +76,9 @@ export class OurFleetComponent implements OnInit {
 
 
 
-  constructor() {}
+ 
 
+  
   ngOnInit(): void {}
 
   

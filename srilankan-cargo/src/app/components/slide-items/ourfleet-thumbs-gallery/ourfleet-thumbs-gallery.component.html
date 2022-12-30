@@ -18,7 +18,7 @@
         <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.flightContent
         "></div>
         <div class="button-section">
-            <button class="me-4" mat-raised-button>Seat Map</button>
+            <button (click)="openSeatMapModal('pdfFileHere')" class="me-4" mat-raised-button>Seat Map</button>
             <button mat-raised-button><i class="bi bi-info-circle"></i> View fleet info</button>
         </div>
     </div>
