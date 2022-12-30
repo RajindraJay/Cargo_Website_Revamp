@@ -11,7 +11,7 @@ export class SeatMapModalComponent implements OnInit {
   @Input()fleetSeatMap:any;
   
   require: any
-  // FileSaver = require('file-saver');
+  FileSaver = require('file-saver');
   constructor(public activeModal: NgbActiveModal) {
     
   }

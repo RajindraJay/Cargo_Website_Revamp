@@ -23,6 +23,12 @@ $orange: #f26122;
 .modal-header{
     background-color: $light-blue;
 }
+.modal-footer{
+    button{
+        background-color: $light-blue;
+        color: white;
+    }
+}
 .btn-close{
     color: #ffffff;
     background: none !important;
