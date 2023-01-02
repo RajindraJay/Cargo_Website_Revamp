@@ -5,11 +5,10 @@
         class="bi bi-x-lg"></i></button>
   </div>
   <div class="modal-body">
-    <pdf-viewer [src]="'/assets/pdf/our-fleet/Seatmap-A350.pdf'" [render-text]="true" [original-size]="false"
+    <pdf-viewer [src]="fleetSeatMap" [render-text]="true" [original-size]="false"
       class="pdfViewer"></pdf-viewer>
   </div>
   <div class="modal-footer">
     <button type="button" class="btn btn-primary-dark" (click)="downloadPdf()">Download</button>
-
   </div>
 </div>

@@ -10,15 +10,19 @@ import { NgbActiveModal, NgbModal } from '@ng-bootstrap/ng-bootstrap';
 export class SeatMapModalComponent implements OnInit {
   @Input()fleetSeatMap:any;
   
+  /*-----below two lines requireed for open pdf on modal-------*/
   require: any
   FileSaver = require('file-saver');
+
+  ///////////////////////////////////////////////////////////
   constructor(public activeModal: NgbActiveModal) {
     
   }
 
-  
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+   
+  }
   downloadPdf() {
     const pdfUrl ='/assets/pdf/our-fleet/Seatmap-A350.pdf';
     const pdfName ='doc';

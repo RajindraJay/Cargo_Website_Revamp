@@ -48,7 +48,7 @@ export class OurFleetComponent implements OnInit {
         '/assets/images/our-fleet/fleet-images/flight-3.jpg',
       ],
       seatMap: '/assets/pdf/our-fleet/Seatmap-A350.pdf',
-      fleetInfo: '/assets/pdf/our-fleetaerlingus_seat_maps.pdf',
+      fleetInfo: '/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       flightContent:
         '<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
     },
@@ -61,7 +61,7 @@ export class OurFleetComponent implements OnInit {
         '/assets/images/our-fleet/fleet-images/flight-6.jpg',
       ],
       seatMap: '/assets/pdf/our-fleet/Seatmap-A350.pdf',
-      fleetInfo: '/assets/pdf/our-fleetaerlingus_seat_maps.pdf',
+      fleetInfo: '/assets/pdf/our-fleetaer/lingus_seat_maps.pdf',
       flightContent:
         '<p>Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</p><p><br data-mce-bogus="1"></p><p>Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</p><p><br data-mce-bogus="1"></p><p>Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</p>',
     },
@@ -74,7 +74,7 @@ export class OurFleetComponent implements OnInit {
         '/assets/images/our-fleet/fleet-images/flight-9.jpg',
       ],
       seatMap: '/assets/pdf/our-fleet/Seatmap-A350.pdf',
-      fleetInfo: '/assets/pdf/our-fleetaerlingus_seat_maps.pdf',
+      fleetInfo: '/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       flightContent:
         '<p>Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</p><p><br data-mce-bogus="1"></p><p>Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</p><p><br data-mce-bogus="1"></p>',
     },
