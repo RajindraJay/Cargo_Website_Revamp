@@ -42,6 +42,7 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
     config.keyboard = false;
   }
 
+  /*----Onclick seat map button-----*/
   openSeatMapModal(item: any) {
     const modalRef = this.modalService.open(SeatMapModalComponent, {
       size: 'lg',
