@@ -42,7 +42,7 @@ import {FormsModule, ReactiveFormsModule} from '@angular/forms';
 import { AngularCountriesFlagsModule } from 'angular-countries-flags';
 import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
 import { PdfViewerModule } from 'ng2-pdf-viewer';
-import { OurfleetThumbsGalleryItemComponent } from './components/slide-items/ourfleet-thumbs-gallery-item/ourfleet-thumbs-gallery-item.component';
+
 
 @NgModule({
   declarations: [
@@ -68,7 +68,6 @@ import { OurfleetThumbsGalleryItemComponent } from './components/slide-items/our
     OurFleetComponent,
     OurfleetThumbsGalleryComponent,
     SeatMapModalComponent,
-    OurfleetThumbsGalleryItemComponent,
 
   ],
   imports: [
