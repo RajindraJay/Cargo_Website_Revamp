@@ -2,11 +2,13 @@
     <div class="row">
         <div class="col-md-12 d-flex flex-row justify-content-center">
             <div class="fleet-data-wrapper">
+                <!-- large image slider -->
                 <swiper style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff"
                     [config]="thumbsGalleryConfig" [thumbs]="{ swiper: thumbsSwiper }" class="mySwiper2">
                     <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img
                             src="{{eachImage}}" alt="each image" /></ng-template>
                 </swiper>
+                <!-- small image slider -->
                 <swiper (swiper)="thumbsSwiper = $event" [spaceBetween]="10" [slidesPerView]="3" [freeMode]="true"
                     [watchSlidesProgress]="true" class="mySwiper">
                     <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flightImages"><img
