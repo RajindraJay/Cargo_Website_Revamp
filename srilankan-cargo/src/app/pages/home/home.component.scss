@@ -60,12 +60,31 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 
 .booking-widget-wrapper {
   position: relative;
-  top: -5%;
-  z-index: 1;
- 
+  // top: -5%;
+  // z-index: 1;
+  .flight-scadule-outerFrame {
+    position: absolute;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    width: 100%;
+    margin-top: 50px;
+  }
 }
+
+/*----booking widget wrapper media queries--*/
+@media (max-width:425px) {
+  .booking-widget-wrapper {
+    .flight-scadule-outerFrame {
+      margin-top: 135px;
+    }
+  }
+}
+
 /*---Product Categories Section----*/
 .product-category-section {
+  margin-top: 9rem;
   h2 {
     color: $light-blue;
   }
@@ -87,6 +106,13 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     font-size: small;
     color: white;
     font-weight: bold;
+  }
+}
+
+/*-----product categories media queries----*/
+@media (max-width:425px) {
+  .product-category-section {
+    margin-top:20rem;
   }
 }
 
@@ -116,6 +142,3 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     font-weight: bold;
   }
 }
-
-
-
