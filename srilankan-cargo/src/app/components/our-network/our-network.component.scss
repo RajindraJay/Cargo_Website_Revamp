@@ -35,16 +35,18 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         hr {
             color: white;
         }
-        // button,
-        // select {
-        //     width: 100%;
-        //     font-size: small;
-        // }
+       
+        .material-form-field-wrapper{
+            width: 100%;
+            color: white !important;
+        }
+        /*-----change border color for select country--- */
+        ::ng-deep .mat-form-field-appearance-outline .mat-form-field-outline {
+            color:white !important;
+            // opacity: 1!important;
+        }
         .btn-select-location{
-            // .btn-location-view{
-            //     width: 10rem;
-            //     text-align: start;
-            // }
+           
            button{
             color: white;
             border: 1px solid white;
