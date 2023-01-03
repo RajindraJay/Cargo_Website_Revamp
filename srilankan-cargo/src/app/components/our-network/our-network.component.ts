@@ -1252,6 +1252,7 @@ export class OurNetworkComponent implements OnInit {
 
   ngOnInit(): void {
     this.fillAddress('1064', 'Australia');
+    console.log(this.wolrdwideofficeofficeBranches)
   }
 
   private _filterCountries(value: string): CountryCodes[] {

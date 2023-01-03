@@ -5,26 +5,16 @@
     <!-- Our Network image starts here -->
     <div class="row">
       <div class="col-lg-12 col-md-12 position-relative">
-        <a
-          href="https://www.google.com/"
-          class="btn-learn-more position-absolute"
-          mat-flat-button
-          color="primary"
-          >{{ ourNetworkImage[0].fullImageBtnTxt }}</a
-        >
-        <img
-          class="img-fluid"
-          src="{{ ourNetworkImage[0].fullImageURL }}"
-          alt="{{ ourNetworkImage[0].fullImageBtnTxt }}"
-        />
+        <a href="https://www.google.com/" class="btn-learn-more position-absolute" mat-flat-button color="primary">{{
+          ourNetworkImage[0].fullImageBtnTxt }}</a>
+        <img class="img-fluid" src="{{ ourNetworkImage[0].fullImageURL }}"
+          alt="{{ ourNetworkImage[0].fullImageBtnTxt }}" />
       </div>
     </div>
     <!-- worldwide offices section starts here -->
     <div class="row mt-3">
       <div class="col-lg-5 col-md-5">
-        <div
-          class="worldwide-office-section d-flex flex-column justify-content-center h-100 p-3"
-        >
+        <div class="worldwide-office-section d-flex flex-column justify-content-center h-100 p-3">
           <h3>Worldwide Offices</h3>
           <hr class="m-0" />
           <p class="mt-1">
@@ -33,48 +23,24 @@
           </p>
           <div class="row">
             <div class="col-lg-12 col-md-12 col-sm-12 col-12 mt-2">
-              <mat-form-field class="col-md-12 material-form-field-wrapper" appearance="outline">
-                <mat-label style="color: white;">Select Country</mat-label>
-                <input matInput
-                       aria-label="State"
-                       [matAutocomplete]="auto"
-                       [formControl]="countryCodeCtrl" placeholder="Search Country">
-                <mat-autocomplete #auto="matAutocomplete">
-                  <mat-option (click)="onClickGetLocation($event)" *ngFor="let country of filteredCountryCodes | async" [value]="country.name" >
-                    <flag code="{{country.code}}" [size]="'lg'"  [effect]="'wave'"></flag>
-                    <span>&nbsp;&nbsp;</span>
-                    <small>{{country.name}}</small>
-                  </mat-option>
-                </mat-autocomplete>
-              </mat-form-field>
-              <div ngbDropdown class="d-inline-block btn-select-location w-100">
-                
-                <!-- <div class="row">
-                  <div class="col-md-12">
-                    <button
-                      #locationValue
-                      type="button"
-                      class="btn btn-location-view w-100 text-start"
-                      ngbDropdownToggle
-                    >
-                      {{ selectedItem }}
-                    </button>
-                  </div>
+              <form>
+                <mat-form-field class="col-md-12 material-form-field-wrapper" appearance="outline">
+                  <mat-label style="color: white;">Select Country</mat-label>
+                  <input matInput aria-label="State" [matAutocomplete]="auto" [formControl]="countryCodeCtrl"
+                    placeholder="Search Country">
+                  <mat-autocomplete #auto="matAutocomplete">
+                    <mat-option (click)="onClickGetLocation($event)"
+                      *ngFor="let country of filteredCountryCodes | async" [value]="country.name">
+                      <flag code="{{country.code}}" [size]="'lg'" [effect]="'wave'"></flag>
+                      <span>&nbsp;&nbsp;</span>
+                      <small>{{country.name}}</small>
+                    </mat-option>
+                  </mat-autocomplete>
+                </mat-form-field>
+                <div ngbDropdown class="d-inline-block btn-select-location w-100">
+
                 </div>
-                <div ngbDropdownMenu class="btn-select-option w-100">
-                  <button
-                    (click)="onClickGetLocation($event)"
-                    *ngFor="let country of wolrdwideofficecountries"
-                    style="color: black"
-                    ngbDropdownItem
-                  >
-                    {{ country.country_name
-                    }}<span class="location-id" style="display: none">{{
-                      country.country_code
-                    }}</span>
-                  </button>
-                </div> -->
-              </div>
+              </form>
             </div>
           </div>
         </div>
@@ -82,72 +48,51 @@
       <div class="col-lg-7 col-md-7">
         <!-- worldwide offices contct details view starts here -->
         <div class="contact-details-section">
-          <div class="row">
-            <div class="col-lg-7 col-md-12 col-sm-12 col-12">
-              <h3 class="m-3 mb-0">{{selectedItem}}</h3>
-              <hr />
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="table-outer-frame">
-                    <table class="table table-borderless table-contact-details" *ngFor="let branch of officeBranches">
-                      <tbody>
-                        <tr>
-                          <td class="pb-0 pt-0">
-                            <i class="bi bi-geo-alt"></i>
-                          </td>
-                          <td class="pb-0 pt-0">
-                            <p class="mb-0">
-                              <b>{{branch.station_title}}</b>
-                            </p>
-                            <p [innerHTML]="branch.station_address" >
-                            </p>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="pb-0 pt-0">
-                            <i class="bi bi-telephone"></i>
-                          </td>
-                          <td class="pb-0 pt-0">
-                            <p
-                              class="mb-0"
-                            >{{branch.station_telephone}}</p>
-                            <p
-                              class="mb-0"
-                            >{{branch.station_mobile}}</p>
-                            <p
-                              class="mb-0"
-                            ></p>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="pb-0 pt-0">
-                            <i class="bi bi-printer"></i>
-                          </td>
-                          <td                            class="pb-0 pt-0"
-                          >{{branch.station_fax}}</td>
-                        </tr>
-                        <tr>
-                          <td class="pb-0 pt-0">
-                            <i class="bi bi-envelope"></i>
-                          </td>
-                          <td
-                            class="pb-0 pt-0"
-                          >{{branch.station_email}}</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
+          <div class="container">
+            <div class="row">
+              <h3 class="mt-3">Selected Location</h3>
+              <hr>
+            </div>
+            <div class="row">
+              <div class="location-wrapper">
+                <table class="mb-3" *ngFor="let eachLocation of wolrdwideofficeofficeBranches">
+                  <tbody>
+                    <tr>
+                      <td><i class="bi bi-geo-alt"></i></td>
+                      <td>
+                        <p><b>{{eachLocation.station_title}}</b></p>
+                        <p [innerHTML]="eachLocation.station_address"></p>
+                      </td>
+                      <td rowspan="4">
+                        <div style="height:100%;width:100%; background-image: url('{{eachLocation.station_location}}')"
+                          class="worldwide-location-map"></div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-telephone"></i></td>
+                      <td>
+                        <p class="mb-0">{{eachLocation.station_telephone}}</p>
+                        <p class="mb-0">{{eachLocation.station_mobile}}</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-printer"></i></td>
+                      <td>{{eachLocation.station_fax}}</td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-envelope"></i></td>
+                      <td>{{eachLocation.station_email}}</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+
               </div>
             </div>
-            <div class="col-lg-5 col-md-5 col-sm-12 col-12"  *ngFor="let branchLocations of officeLocations">
-              <div
-                style="height:100%;width:100%; background-image: url('{{branchLocations}}')"
-                class="worldwide-location-map"
-              ></div>
-              <br>
-            </div>
           </div>
+
+
+
         </div>
       </div>
     </div>
