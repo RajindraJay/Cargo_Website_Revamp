@@ -37,6 +37,12 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourfleet-thumbs-gallery/ourfleet-thumbs-gallery.component';
 import {MatTabsModule} from '@angular/material/tabs';
+import {MatAutocompleteModule} from '@angular/material/autocomplete';
+import {FormsModule, ReactiveFormsModule} from '@angular/forms';
+import { AngularCountriesFlagsModule } from 'angular-countries-flags';
+import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
+import { PdfViewerModule } from 'ng2-pdf-viewer';
+
 
 @NgModule({
   declarations: [
@@ -61,6 +67,8 @@ import {MatTabsModule} from '@angular/material/tabs';
     OurStoryComponent,
     OurFleetComponent,
     OurfleetThumbsGalleryComponent,
+    SeatMapModalComponent,
+
   ],
   imports: [
     BrowserModule,
@@ -79,7 +87,12 @@ import {MatTabsModule} from '@angular/material/tabs';
     TextFieldModule,
     NgbDropdownModule,
     NgDynamicBreadcrumbModule,
-    MatTabsModule
+    MatTabsModule,
+    MatAutocompleteModule,
+    FormsModule,
+    ReactiveFormsModule,
+    AngularCountriesFlagsModule,
+    PdfViewerModule
   ],
   providers: [],
   bootstrap: [AppComponent]

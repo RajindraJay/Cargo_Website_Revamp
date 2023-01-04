@@ -92,7 +92,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 1 Offline',
       content:
         'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      image: '/assets/images/main-carousel/img-1.jpg',
+      image: '/assets/images/main-carousel/img-3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
     },
@@ -110,7 +110,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 3',
       content:
         'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      image: '/assets/images/main-carousel/img-3.jpg',
+      image: '/assets/images/main-carousel/img-1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
@@ -335,7 +335,23 @@ export class HomeComponent implements OnInit {
       "station_mobile": "",
       "station_sita": "",
       "station_operationHours": ""
-  }
+  },
+  {
+    "ComponentCode": "COM033",
+    "SequenceNo": 1,
+    "station_address": "SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia",
+    "station_email": "donna@gsacargo.com.au",
+    "country_name": "Australia",
+    "country_code": "1064",
+    "station_active": "1",
+    "station_fax": "00 617 3860 6755",
+    "station_telephone": "00 617 3860 6700",
+    "station_location": "/assets/images/worldwide-offices/map-colombo.png",
+    "station_title": " Brisbane ",
+    "station_mobile": "6556465",
+    "station_sita": "",
+    "station_operationHours": ""
+}
   ];
   /*------API Page Data----*/
   data: any = {

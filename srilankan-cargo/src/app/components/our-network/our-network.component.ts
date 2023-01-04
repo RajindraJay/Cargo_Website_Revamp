@@ -1,4 +1,14 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { FormControl } from '@angular/forms';
+import { trim } from 'jquery';
+import { Observable } from 'rxjs';
+import { map, startWith } from 'rxjs/operators';
+
+interface CountryCodes {
+  name: string;
+  dial_code: string;
+  code: string;
+}
 
 @Component({
   selector: 'app-our-network',
@@ -10,39 +20,51 @@ export class OurNetworkComponent implements OnInit {
   @Input() wolrdwideofficeofficeBranches: any;
   @Input() ourNetworkImage: any;
   @Input() worldWideOffices: any;
-
-  selectedItem = 'Sri Lanka';
+  
+  selectedItem = 'Australia';
   selectedItemCountry = '';
   officeBranches:any;
   officeLocations:any;
+  countries:any;
+  test:any
 
-  constructor() {}
+  countryCodeCtrl = new FormControl('');
+ 
 
-  ngOnInit(): void {
-
-    this.fillAddress('1064','Australia');
-
+  constructor() {
   }
 
-
+  ngOnInit(): void {
+    this.countries=this.wolrdwideofficecountries;
+    this.countryCodeCtrl.setValue("Australia")
+    this.fillAddress('Australia');
+  }
 
   onClickGetLocation(event: any) {
-    this.fillAddress(event.target.childNodes[1].innerText,event.target.innerText);
+    // console.log(event.target.innerText);
+    this.fillAddress(event.target.innerText);
+  }
+
+  onKeyUpTxtCountrySearch(event: any){
+    this.countries=this.wolrdwideofficecountries.filter((x: { country_name:any; })=> x.country_name.toLocaleLowerCase().includes(event))
+  }
+
+  onClickTxtCountrySearch(){
+    this.countries=this.wolrdwideofficecountries;
   }
 
     /*----Fill Address-----*/
-  fillAddress(code:any,name:any){
-    this.selectedItemCountry = code;
-    this.selectedItem=name;
+  fillAddress(code:any){
+    this.selectedItemCountry = trim(code) ;
     this.officeBranches=[];
     this.officeLocations=[];
-    console.log(this.wolrdwideofficeofficeBranches);
+   
     for (var i = 0; i < this.wolrdwideofficeofficeBranches.length; i++) {
-
-      if (this.wolrdwideofficeofficeBranches[i].country_code == this.selectedItemCountry) {
+      if (this.wolrdwideofficeofficeBranches[i].country_name == this.selectedItemCountry) { 
         this.officeBranches.push(this.wolrdwideofficeofficeBranches[i])
-        this.officeLocations.push(this.wolrdwideofficeofficeBranches[i]['station_location'])
+        this.officeLocations.push(this.wolrdwideofficeofficeBranches[i]['station_location'])        
       }
     }
+    // console.log
   }
 }

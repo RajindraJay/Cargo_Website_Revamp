@@ -3,6 +3,20 @@ $dark-blue:#153D8A;
 
 
  /*-------change the angular tab view into verticle-----*/
+ :host ::ng-deep mat-ink-bar {
+  display: none;
+}
+
+/* Styles for the active tab label */
+:host ::ng-deep.mat-tab-label.mat-tab-label-active {
+  background-color: transparent;
+  color:$light-blue;
+  border-bottom: 2px solid $light-blue;
+}
+/* Styles for the active tab label */
+// :host ::ng-deep.mat-tab-label {
+
+// }
 
 @media (min-width:768px) {
  
@@ -38,22 +52,19 @@ mat-tab-body {
   flex-direction: column;
 }
 
-
-:host ::ng-deep mat-ink-bar {
-  display: none;
-}
-
-/* Styles for the active tab label */
 :host ::ng-deep.mat-tab-label.mat-tab-label-active {
   background-color: transparent;
   color:$light-blue;
-  border-right: 3px solid $light-blue;
+  border-right: 2px solid $light-blue;
+  border-bottom:none;
 }
-/* Styles for the active tab label */
+
 :host ::ng-deep.mat-tab-label {
-  border-right: 3px solid gray;
+  border-right: 1px solid gray;
  
   /* background-color: lightgray; */
 }
+
+
 }
 
