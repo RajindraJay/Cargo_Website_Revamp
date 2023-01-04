@@ -42,6 +42,7 @@ import {FormsModule, ReactiveFormsModule} from '@angular/forms';
 import { AngularCountriesFlagsModule } from 'angular-countries-flags';
 import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
 import { PdfViewerModule } from 'ng2-pdf-viewer';
+import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
 
 
 @NgModule({
@@ -68,6 +69,7 @@ import { PdfViewerModule } from 'ng2-pdf-viewer';
     OurFleetComponent,
     OurfleetThumbsGalleryComponent,
     SeatMapModalComponent,
+    OurNetworkPgComponent,
 
   ],
   imports: [
