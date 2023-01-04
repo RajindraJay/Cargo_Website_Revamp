@@ -21,7 +21,32 @@
             Our global teams are standing by to assist. Get in touch with your
             nearest SriLankan Cargo office below.
           </p>
+
           <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-12 mt-2">
+              <mat-form-field class="col-md-12" appearance="outline">
+                <mat-label>Select Country</mat-label>
+                <input matInput
+                       aria-label="State"
+                       #txtcountry
+                       oninput="this.value = this.value.toLowerCase()"
+                       [matAutocomplete]="auto"
+                       [value]=""
+                       [formControl]="countryCodeCtrl" placeholder="Search Country" (click)="onClickTxtCountrySearch()" (keyup)="onKeyUpTxtCountrySearch(txtcountry.value)">
+                <mat-autocomplete #auto="matAutocomplete">
+                  <mat-option (click)="onClickGetLocation($event)" *ngFor="let country of countries" value="{{country.country_name}}" >
+                    <flag code="{{country.country_code}}" [size]="'lg'"  [effect]="'wave'"></flag>
+                    <span>&nbsp;&nbsp;</span>
+                    <small>{{country.country_name}}</small>
+                  </mat-option>
+                </mat-autocomplete>
+              </mat-form-field>
+              <div ngbDropdown class="d-inline-block btn-select-location w-100">
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="row">
             <div class="col-lg-12 col-md-12 col-sm-12 col-12 mt-2">
               <form>
                 <mat-form-field class="col-md-12 material-form-field-wrapper" appearance="outline">
@@ -42,7 +67,7 @@
                 </div>
               </form>
             </div>
-          </div>
+          </div> -->
         </div>
       </div>
       <div class="col-lg-7 col-md-7">
@@ -55,7 +80,7 @@
             </div>
             <div class="row">
               <div class="location-wrapper">
-                <table class="mb-3" *ngFor="let eachLocation of wolrdwideofficeofficeBranches">
+                <table class="mb-3" *ngFor="let eachLocation of officeBranches">
                   <tbody>
                     <tr>
                       <td style="width:60px;"><i class="bi bi-geo-alt"></i></td>
