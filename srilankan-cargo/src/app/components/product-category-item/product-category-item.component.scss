@@ -5,6 +5,7 @@ $widget-boxshadow-hover: 0px 4px 20px rgba(0, 136, 221, 0.5);
 .product-item-frame {
     border-radius: 15px;
     .card {
+        height:190px;
         border-radius: 15px;
         --bs-card-border-color: none;
         box-shadow: $widget-box-shadow;
