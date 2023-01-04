@@ -11,16 +11,22 @@
 <div class="our-network-content">
     <div class="container">
         <div class="row">
-            <div class="col-md-6">
+            <div class="col-md-4">
                 <h3>{{contentDataset[0].title}}</h3>
                 <hr>
                 <div [innerHTML]="contentDataset[0].content"></div>
             </div>
-            <div class="col-md-6">
-                
+            <div class="col-md-8">
+                <div class="our-network-slider-section">
+                    <swiper [config]="specialServiceConfig" class="mySwiper">
+                        <ng-template *ngFor="let eachImage of contentDataset[0].images" swiperSlide>
+                            <app-our-network-item style="min-height:100px;cursor: pointer;"
+                                [sliderImages]="eachImage"></app-our-network-item>
+                        </ng-template>
+                    </swiper>
+                </div>
             </div>
         </div>
     </div>
 
 </div>
-

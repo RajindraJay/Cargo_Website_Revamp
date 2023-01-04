@@ -43,6 +43,7 @@ import { AngularCountriesFlagsModule } from 'angular-countries-flags';
 import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-modal.component'
 import { PdfViewerModule } from 'ng2-pdf-viewer';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
+import { OurNetworkItemComponent } from './components/slide-items/our-network-item/our-network-item.component';
 
 
 @NgModule({
@@ -70,6 +71,7 @@ import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.com
     OurfleetThumbsGalleryComponent,
     SeatMapModalComponent,
     OurNetworkPgComponent,
+    OurNetworkItemComponent,
 
   ],
   imports: [
