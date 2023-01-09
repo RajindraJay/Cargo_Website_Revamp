@@ -3,6 +3,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { MasterPageComponent } from './master-page/master-page.component';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
+import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { HomeComponent } from './pages/home/home.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
@@ -101,6 +102,23 @@ const routes: Routes = [
                 },
                 {
                   label:'Our Network',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:FlightScheduleComponent,
+            path:'flight-schedule',
+            data:{
+              title:'Flight Schedule',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/srilankan-cargo/home'
+                },
+                {
+                  label:'Flight Schedule',
                   url:''
                 }
               ]

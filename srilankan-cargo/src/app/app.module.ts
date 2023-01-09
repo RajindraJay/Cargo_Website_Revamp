@@ -44,6 +44,7 @@ import { SeatMapModalComponent } from './components/seat-map-modal/seat-map-moda
 import { PdfViewerModule } from 'ng2-pdf-viewer';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
 import { OurNetworkItemComponent } from './components/slide-items/our-network-item/our-network-item.component';
+import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 
 
 @NgModule({
@@ -72,6 +73,7 @@ import { OurNetworkItemComponent } from './components/slide-items/our-network-it
     SeatMapModalComponent,
     OurNetworkPgComponent,
     OurNetworkItemComponent,
+    FlightScheduleComponent,
 
   ],
   imports: [
