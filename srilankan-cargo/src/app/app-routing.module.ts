@@ -5,6 +5,7 @@ import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/abou
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { HomeComponent } from './pages/home/home.component';
+import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
@@ -119,6 +120,23 @@ const routes: Routes = [
                 },
                 {
                   label:'Flight Schedule',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:NewsHighlightsComponent,
+            path:'news-highlights',
+            data:{
+              title:'News Hightlight',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/srilankan-cargo/home'
+                },
+                {
+                  label:'News Hightlights',
                   url:''
                 }
               ]

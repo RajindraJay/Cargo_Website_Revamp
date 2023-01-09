@@ -45,6 +45,7 @@ import { PdfViewerModule } from 'ng2-pdf-viewer';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
 import { OurNetworkItemComponent } from './components/slide-items/our-network-item/our-network-item.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
+import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 
 
 @NgModule({
@@ -74,6 +75,7 @@ import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule
     OurNetworkPgComponent,
     OurNetworkItemComponent,
     FlightScheduleComponent,
+    NewsHighlightsComponent,
 
   ],
   imports: [
