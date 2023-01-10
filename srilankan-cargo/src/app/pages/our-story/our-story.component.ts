@@ -68,7 +68,6 @@ export class OurStoryComponent implements OnInit {
       this.ourStoryContent = JSON.parse(result[1].subComponent);
       this.ourVision = JSON.parse(result[2].subComponent);
       this.ourMission = JSON.parse(result[3].subComponent);
-      console.log(this.ourStoryBannerData);
     });
   }
 }
