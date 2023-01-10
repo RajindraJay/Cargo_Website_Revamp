@@ -1,6 +1,7 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
 .recent-news-highlight-section {
+    
     h1 {
         position: relative;
         color: $light-blue;
@@ -17,6 +18,7 @@ $dark-blue: #153d8a;
     }
 
     .pinned-news-card{
+        --bs-card-border-color: none !important;
         .card-body{
             p{
                 font-size: smaller;

@@ -6,7 +6,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./news-highlights.component.scss']
 })
 export class NewsHighlightsComponent implements OnInit {
-
+ 
   /*----recent news highlight data----*/
   recentNewsData=[
     {
