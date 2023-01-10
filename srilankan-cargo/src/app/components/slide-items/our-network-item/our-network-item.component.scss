@@ -1,0 +1,139 @@
+$light-blue: #0088dd;
+.our-networksection-card{
+    .card{
+        height:300px;
+        margin: 5px 10px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+        --bs-card-border-color: none;
+        overflow: hidden;
+        .image-wrapper{
+            transition: all 0.7s;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(33, 33, 33, 0) 56.56%, rgba(33, 33, 33, 0.560417) 73.23%, rgba(33, 33, 33, 0.671595) 85.21%, #212121 94.06%),var(--background-image);
+            background-repeat: no-repeat;
+            background-size: cover;
+            transform:scale(1);
+        }
+        
+        .network-name{
+            transition: all 0.7s;
+            background-color: transparent;
+            width: 90vw;
+            p{
+                color: white;
+                text-transform: uppercase;
+            }
+        }
+    
+    }
+}
+
+.our-networksection-card:hover{
+    .image-wrapper{
+        transform:scale(1.1);
+        background:var(--background-image);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .network-name{
+        background-color: $light-blue;
+        p{
+            color: white;
+            text-transform: uppercase;
+        }
+    }
+}
+
+// .card{
+//     background-color: transparent;
+//     --bs-card-border-color: none;
+//     height: 220px;
+//     overflow:hidden;
+//     .our-network-image-frame{
+//         overflow: hidden;
+//         transform: scale(1);
+//         height: 280px;
+//         border-radius: 10px;
+//             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+//             overflow: hidden;
+//             margin: 5px 10px;
+//             background: linear-gradient(180deg, rgba(33, 33, 33, 0) 56.56%, rgba(33, 33, 33, 0.560417) 73.23%, rgba(33, 33, 33, 0.671595) 85.21%, #212121 94.06%),
+//             var(--background-image);
+//         background-repeat: no-repeat;
+//         background-size: cover;
+//         .network-name{
+//             width: 90vw;
+//             p{
+//                 color: white;
+//                 text-transform: uppercase;
+//             }
+//         }
+//     }
+//     .our-network-image-frame:hover{
+//         transform: scale(1.1);
+//     }
+    
+// }
+
+
+
+
+
+
+
+// .outnetwork-img-frame {
+//     transition: all 0.5s;
+//     border-radius: 15px;
+//     border: 4px solid rgba(255, 255, 255, 0);
+//     .card {
+//         border-radius: 10px;
+//         background-color: transparent;
+//         --bs-card-border-color: none;
+//         box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+//         overflow: hidden;
+//         .our-network-image {
+//             background: linear-gradient(
+//                     90deg,
+//                     rgba(0, 0, 0, 0.753) 0%,
+//                     rgba(0, 0, 0, 0.54) 50.52%,
+//                     rgba(0, 0, 0, 0.18) 100%
+//                 ),
+//                 var(--background-image);
+//             background-repeat: no-repeat;
+//             background-size: cover;
+//         }
+//         .image-wrapper {
+//             color: white;
+//         }
+//         p {
+//             text-transform: uppercase;
+//             text-align: center;
+//         }
+//         .network-name {
+//             width: 100%;
+//             transition: all 0.5s;
+//         }
+//     }
+// }
+
+
+
+// .outnetwork-img-frame:hover {
+//     border: 4px solid rgb(255, 255, 255);
+//     box-shadow: 0px 4px 20px rgba(0, 136, 221, 0.336);
+//     .card {
+//         .image-wrapper {
+//             img {
+//                 transform: scale(1.2);
+//             }
+//             .network-name {
+//                 background-color: $light-blue;
+//                 width: 100%;
+//             }
+//         }
+//     }
+// }
+
+

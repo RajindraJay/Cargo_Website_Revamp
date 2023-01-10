@@ -53,6 +53,6 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    
+    console.log(this.thumbGalleryData);
   }
 }

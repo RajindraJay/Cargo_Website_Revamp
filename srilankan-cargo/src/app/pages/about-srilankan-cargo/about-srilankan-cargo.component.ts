@@ -60,7 +60,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_image:
         '/assets/images/about-srilankan-cargo/find-out-more/img-3.png',
       news_btnTxt: 'Find Out More',
-      news_actionURL: '#',
+      news_actionURL: 'our-network',
     },
   ];
 

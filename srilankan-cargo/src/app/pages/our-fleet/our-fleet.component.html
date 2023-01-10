@@ -8,11 +8,12 @@
       [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
   </div>
 </div>
+<!-- scroll section -->
 <div class="container">
   <mat-tab-group [@.disabled]="true">
     <mat-tab *ngFor="let feetItem of fleetData">
       <ng-template mat-tab-label>
-        {{feetItem.flightName}}
+        {{feetItem.flight_Name}}
       </ng-template>
       <!-- our fleet thumb gallery section -->
       <app-ourfleet-thumbs-gallery [thumbGalleryData]="feetItem"></app-ourfleet-thumbs-gallery>
