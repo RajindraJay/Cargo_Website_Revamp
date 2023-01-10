@@ -9,6 +9,7 @@ import SwiperCore, {
   Navigation,
   SwiperOptions,
 } from 'swiper';
+import { ContentServices } from 'src/content.service';
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
@@ -23,7 +24,7 @@ export class OurNetworkPgComponent implements OnInit {
    ourNetworkBannerData = [
     {
       id: '1',
-      banner_heading: 'Our Network',
+      banner_heading: 'Our Network offline',
       banner_desc:
         '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.&nbsp;</p><p>Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellu</p>',
       banner_image: '/assets/images/our-network/net-3.jpg',
@@ -73,9 +74,19 @@ export class OurNetworkPgComponent implements OnInit {
     },
   };
 
-  constructor() { }
+   /*------API Page Data----*/
+   data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP016',
+    CompoentList: ['COM042'],
+    LanguageCode: 'CLG001',
+  };
+  constructor(private contentService: ContentServices) { }
 
   ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe((result) => {
+      this.ourNetworkBannerData = JSON.parse(result[0].subComponent);
+    });
   }
 
 }
