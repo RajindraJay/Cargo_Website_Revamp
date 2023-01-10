@@ -1,0 +1,32 @@
+<!-- Main Banner -->
+<app-page-banner [banner_data]="ourNetworkBannerData[0]"></app-page-banner>
+<!-- bread crumb section -->
+<div class="breadcrumb-section">
+    <div class="container ps-0">
+        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+    </div>
+</div>
+<!-- our network scrollable content -->
+<div class="our-network-content">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-12">
+                <h3 class="about-heading">{{contentDataset[0].title}}</h3>
+                <hr class="m-0">
+                <div [innerHTML]="contentDataset[0].content"></div>
+            </div>
+            <div class="col-lg-8 col-sm-12">
+                <div class="our-network-slider-section">
+                    <swiper [config]="specialServiceConfig" class="mySwiper">
+                        <ng-template *ngFor="let eachImage of contentDataset[0].images" swiperSlide>
+                            <app-our-network-item style="min-height:100px;cursor: pointer;"
+                                [sliderImages]="eachImage"></app-our-network-item>
+                        </ng-template>
+                    </swiper>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

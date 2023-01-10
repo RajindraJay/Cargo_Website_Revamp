@@ -1,0 +1,28 @@
+$light-blue: #0088dd;
+$dark-blue: #153d8a;
+.recent-news-highlight-section {
+    
+    h1 {
+        position: relative;
+        color: $light-blue;
+        &::after {
+            content: "";
+            display: inline;
+            width: 30%;
+            height: 2px;
+            background: $light-blue;
+            top: 100%;
+            left: 0%;
+            position: absolute;
+        }
+    }
+
+    .pinned-news-card{
+        --bs-card-border-color: none !important;
+        .card-body{
+            p{
+                font-size: smaller;
+            }
+        }
+    }
+}
