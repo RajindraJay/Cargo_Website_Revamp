@@ -27,7 +27,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       banner_heading: 'About SriLankan Airlines Offline',
       banner_desc:
         'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
-      banner_image: '/assets/images/about-srilankan-cargo/intro-image.jpg',
+      banner_image: 'assets/images/about-srilankan-cargo/intro-image.jpg',
     },
   ];
   /*---news hightligt banner data---*/
@@ -38,7 +38,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
-        '/assets/images/about-srilankan-cargo/find-out-more/img-1.png',
+        'assets/images/about-srilankan-cargo/find-out-more/img-1.png',
       news_btnTxt: 'Find Out More',
       news_actionURL: 'our-story',
     },
@@ -48,7 +48,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
-        '/assets/images/about-srilankan-cargo/find-out-more/img-2.png',
+        'assets/images/about-srilankan-cargo/find-out-more/img-2.png',
       news_btnTxt: 'Find Out More',
       news_actionURL: 'our-fleet',
     },
@@ -58,7 +58,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
-        '/assets/images/about-srilankan-cargo/find-out-more/img-3.png',
+        'assets/images/about-srilankan-cargo/find-out-more/img-3.png',
       news_btnTxt: 'Find Out More',
       news_actionURL: 'our-network',
     },
@@ -102,7 +102,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
     {
       recent_news_id: '1',
       recent_news_image:
-        '/assets/images/about-srilankan-cargo/view-more/img-1.png',
+        'assets/images/about-srilankan-cargo/view-more/img-1.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
       recent_news_btnTxt: 'Find out more',
@@ -111,7 +111,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
     {
       recent_news_id: '2',
       recent_news_image:
-        '/assets/images/about-srilankan-cargo/view-more/img-2.png',
+        'assets/images/about-srilankan-cargo/view-more/img-2.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
       recent_news_btnTxt: 'Find out more',
@@ -120,7 +120,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
     {
       recent_news_id: '3',
       recent_news_image:
-        '/assets/images/about-srilankan-cargo/view-more/img-3.png',
+        'assets/images/about-srilankan-cargo/view-more/img-3.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
       recent_news_btnTxt: 'Find out more',
@@ -129,7 +129,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
     {
       recent_news_id: '4',
       recent_news_image:
-        '/assets/images/about-srilankan-cargo/view-more/img-4.png',
+        'assets/images/about-srilankan-cargo/view-more/img-4.png',
       recent_news_desc:
         'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
       recent_news_btnTxt: 'Find out more',
@@ -164,7 +164,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       bottom_banner_header: 'Planet Friendly Srilankan of',
       bottom_banner_desc:
         'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
-      bottom_banner_image: '/assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
+      bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
       bottom_banner_btnTxt:'Find out more o',
       bottom_banner_btnURL:''
     },

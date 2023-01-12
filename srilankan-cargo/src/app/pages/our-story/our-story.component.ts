@@ -15,7 +15,7 @@ export class OurStoryComponent implements OnInit {
       banner_heading: 'SriLankan Cargo offline',
       banner_desc:
         'SriLankan Cargo, the cargo arm of SriLankan Airlines, the National Carrier Sri Lanka, is rapidly expanding its modern Airbus fleet and currently operates with 27 aircrafts, comprising 7 A330-300, 7 A330-200, 7 A320-321 and 6 A320-321 Neo aircrafts.SriLankan Cargo, the ‘Hub in the Ocean” provides convenient connections to its global route network of 111 destinations in 48 countries in Europe, the Middle East, South Asia, Southeast Asia, the Far East, North America and Australia and is a vital link in the supply chain of leading brand named product manufacturers who depend on speedy and reliable delivery in a world of ‘just in time’ manufacturing. ',
-      banner_image: '/assets/images/our-story/our-story.jpg',
+      banner_image: 'assets/images/our-story/our-story.jpg',
     },
   ];
 
@@ -33,7 +33,7 @@ export class OurStoryComponent implements OnInit {
       id: "1",
       vision_title: "our vision offline",
       vision_content: 'To be the most preferred airline in Asia',
-      vision_ImgURL: '/assets/images/our-story/our-vision.jpg'
+      vision_ImgURL: 'assets/images/our-story/our-vision.jpg'
     }
   ]
 
@@ -43,7 +43,7 @@ export class OurStoryComponent implements OnInit {
       id: "1",
       mission_title: "our mission offline",
       mission_content: 'We are in the air transportation business. We provide our customers with a reliable and pleasant travel experience. We provide our business partners with a variety of innovative, professional and mutually profitable services. We meet Shareholder expectations of profitably marketing Sri Lanka and contributing towards the well-being of Society. We are a competent, proactive and diligent team. Our contribution is recognized and rewarded.',
-      mission_ImgURL: '/assets/images/our-story/our-mission.jpg'
+      mission_ImgURL: 'assets/images/our-story/our-mission.jpg'
     }
   ]
 
@@ -68,7 +68,6 @@ export class OurStoryComponent implements OnInit {
       this.ourStoryContent = JSON.parse(result[1].subComponent);
       this.ourVision = JSON.parse(result[2].subComponent);
       this.ourMission = JSON.parse(result[3].subComponent);
-      console.log(this.ourStoryBannerData);
     });
   }
 }
