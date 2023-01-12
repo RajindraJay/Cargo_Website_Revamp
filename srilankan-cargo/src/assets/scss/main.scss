@@ -1,6 +1,16 @@
 @use './abstract/colors';
 //cargo website selected colors & hover effects
 
+@font-face {
+  font-family: Roboto;
+  src: url(../fonts/Roboto-Regular.ttf);
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../fonts/Poppins-Regular.ttf);
+}
+
 $gray:#4D4D4D;
 $light-blue:#0088DD;
 $dark-blue:#153D8A;

@@ -1,4 +1,4 @@
-import { Component, OnInit,ViewEncapsulation } from '@angular/core';
+import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 
 import { SwiperComponent } from 'swiper/angular';
 // import Swiper core and required modules
@@ -20,8 +20,8 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class OurNetworkPgComponent implements OnInit {
-   /*-----Main Banner-----------*/
-   ourNetworkBannerData = [
+  /*-----Main Banner-----------*/
+  ourNetworkBannerData = [
     {
       id: '1',
       banner_heading: 'Our Network offline',
@@ -31,31 +31,34 @@ export class OurNetworkPgComponent implements OnInit {
     },
   ];
 
-  /*-----content dataset---with images---*/
-  contentDataset=[
+  /*-----content dataset---*/
+  contentDataset = [
     {
-      id:'1',
-      title:'Connecting your cargo with the world',
-      content:'<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>',
-      images:[
-        {
-          image_title:'Air Network',
-          image_url:'/assets/images/our-network/net-1.jpg'
-        },
-        {
-          image_title:'Road Network',
-          image_url:'/assets/images/our-network/net-2.jpg'
-        },
-        {
-          image_title:'Partner Network',
-          image_url:'/assets/images/our-network/net-3.jpg'
-        }
-      ]
+      id: '1',
+      networkcontent_title: 'Connecting your cargo with the world offline',
+      networkcontent_desc: '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>',
     }
   ]
+
+  /*-----content dataset images---*/
+  contentImages = [
+    {
+      image_title: 'Air Network',
+      image_url: '/assets/images/our-network/net-1.jpg'
+    },
+    {
+      image_title: 'Road Network',
+      image_url: '/assets/images/our-network/net-2.jpg'
+    },
+    {
+      image_title: 'Partner Network',
+      image_url: '/assets/images/our-network/net-3.jpg'
+    }
+  ]
+
   /*----ournetwork page slider config------*/
-   specialServiceConfig: SwiperOptions = {
-    spaceBetween:1,
+  specialServiceConfig: SwiperOptions = {
+    spaceBetween: 1,
     pagination: false,
     navigation: true,
     breakpoints: {
@@ -74,11 +77,11 @@ export class OurNetworkPgComponent implements OnInit {
     },
   };
 
-   /*------API Page Data----*/
-   data: any = {
+  /*------API Page Data----*/
+  data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP016',
-    CompoentList: ['COM042'],
+    CompoentList: ['COM042', 'COM043'],
     LanguageCode: 'CLG001',
   };
   constructor(private contentService: ContentServices) { }
@@ -86,6 +89,7 @@ export class OurNetworkPgComponent implements OnInit {
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       this.ourNetworkBannerData = JSON.parse(result[0].subComponent);
+      this.contentDataset = JSON.parse(result[1].subComponent);
     });
   }
 
