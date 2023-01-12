@@ -28,7 +28,10 @@ $dark-blue: #153d8a;
 
     .recent-news-list{
         .card{
-            // --bs-card-border-color: none;
+            cursor: pointer;
+            transition: all 0.5s;
+            box-shadow: none;
+            --bs-card-border-color: none;
             .news-card-image-wrapper{
                 width: 200px;
                 .news-image{
@@ -47,6 +50,10 @@ $dark-blue: #153d8a;
                 }
             }
 
+        }
+
+        .card:hover{
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         }
         
     }

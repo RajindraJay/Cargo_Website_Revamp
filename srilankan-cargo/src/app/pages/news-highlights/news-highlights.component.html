@@ -26,106 +26,41 @@
                                 <span><i class="bi bi-share"></i> Share</span>
                             </div>
                         </div>
-
-
-
                     </div>
                 </div>
             </div>
             <div class="col-md-6">
                 <div class="recent-news-header d-flex justify-content-between">
                     <h2 class="m-0 pt-2">Recent News</h2>
-                    <mat-paginator [length]="recentNewsData.length" pageSize=3 (page)="getPaginatorData($event)"
+                    <!-- <mat-paginator [length]="recentNewsData.length" pageSize=3 (page)="getPaginatorData($event)"
                         showFirstLastButtons="false" showPageSizeOptions="false">
-                    </mat-paginator>
+                    </mat-paginator> -->
+                    <mat-paginator [length]="recentNewsData.length" pageSize=2
+                    (page)="getPaginatorData($event)"
+                    showFirstLastButtons="false" showPageSizeOptions="false">
+                     </mat-paginator>
                 </div>
 
                 <div class="recent-news-list">
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
+                    <div>
+                        <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
+                    </div>
+                    <div *ngFor="let newsItem of (recentNewsData|slice: lowValue : highValue)">
+                        <div  class="card d-flex flex-row mb-3" style="width:100%;">
+                            <div class="news-card-image-wrapper">
+                                <img src={{newsItem.image_url}} class="card-img-top news-image"
+                                    alt="...">
+                            </div>
+    
+                            <div class="card-body p-0">
+                                <h5 class="card-title m-0"> {{ (newsItem.news_uploader.length>40)? (newsItem.news_uploader | slice:0:40)+'...':(newsItem.news_uploader) }}
+                                </h5>
+                                <p class="card-text"> {{ (newsItem.news_content.length>140)? (newsItem.news_content | slice:0:140)+'...Read More':(newsItem.news_content)
+                                    }}</p>
+    
+                            </div>
                         </div>
                     </div>
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
-                        </div>
-                    </div>
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
-                        </div>
-                    </div>
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
-                        </div>
-                    </div>
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
-                        </div>
-                    </div>
-                    <div class="card d-flex flex-row mb-2" style="width:100%;">
-                        <div class="news-card-image-wrapper">
-                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
-                                alt="...">
-                        </div>
-
-                        <div class="card-body p-0">
-                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
-                            </h5>
-                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
-                                }}</p>
-
-                        </div>
-                    </div>
-
                 </div>
                 <div>
                     <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
