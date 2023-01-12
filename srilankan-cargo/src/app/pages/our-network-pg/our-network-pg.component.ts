@@ -27,7 +27,7 @@ export class OurNetworkPgComponent implements OnInit {
       banner_heading: 'Our Network offline',
       banner_desc:
         '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.&nbsp;</p><p>Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellu</p>',
-      banner_image: '/assets/images/our-network/net-3.jpg',
+      banner_image: 'assets/images/our-network/net-3.jpg',
     },
   ];
 
@@ -44,15 +44,15 @@ export class OurNetworkPgComponent implements OnInit {
   contentImages = [
     {
       image_title: 'Air Network',
-      image_url: '/assets/images/our-network/net-1.jpg'
+      image_url: 'assets/images/our-network/net-1.jpg'
     },
     {
       image_title: 'Road Network',
-      image_url: '/assets/images/our-network/net-2.jpg'
+      image_url: 'assets/images/our-network/net-2.jpg'
     },
     {
       image_title: 'Partner Network',
-      image_url: '/assets/images/our-network/net-3.jpg'
+      image_url: 'assets/images/our-network/net-3.jpg'
     }
   ]
 

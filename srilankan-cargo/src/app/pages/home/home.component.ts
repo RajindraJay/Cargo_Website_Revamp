@@ -49,7 +49,7 @@ export class HomeComponent implements OnInit {
       importsExtension: '<b>Imports</b> - 3281 , 3280',
       fax: '<b>Fax</b> - 00 941 9733 5313',
       email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
-      locationImage: '/assets/images/worldwide-offices/map-colombo.png',
+      locationImage: 'assets/images/worldwide-offices/map-colombo.png',
     },
     {
       id: '2',
@@ -60,7 +60,7 @@ export class HomeComponent implements OnInit {
       importsExtension: '<b>Imports</b> - Imports London',
       fax: '<b>Fax</b> - 123456',
       email: '<b>E-mail</b> - testing.1@srilankan.com',
-      locationImage: '/assets/images/worldwide-offices/map-london.jpg',
+      locationImage: 'assets/images/worldwide-offices/map-london.jpg',
     },
   ];
 
@@ -92,7 +92,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 1 Offline',
       content:
         'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      image: '/assets/images/main-carousel/img-3.jpg',
+      image: 'assets/images/main-carousel/img-3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
     },
@@ -101,7 +101,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 2',
       content:
         'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      image: '/assets/images/main-carousel/img-2.jpg',
+      image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
@@ -110,7 +110,7 @@ export class HomeComponent implements OnInit {
       title: 'Title 3',
       content:
         'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
-      image: '/assets/images/main-carousel/img-1.jpg',
+      image: 'assets/images/main-carousel/img-1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
@@ -170,7 +170,7 @@ export class HomeComponent implements OnInit {
       category_name: 'General Cargo o',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-1.png',
+      category_image: 'assets/images/product-categories/product-1.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -181,7 +181,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Dangerous Goods o',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-2.png',
+      category_image: 'assets/images/product-categories/product-2.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -192,7 +192,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Live Animals',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-3.png',
+      category_image: 'assets/images/product-categories/product-3.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -203,7 +203,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Perishables',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-4.png',
+      category_image: 'assets/images/product-categories/product-4.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -214,7 +214,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Valuables',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-5.png',
+      category_image: 'assets/images/product-categories/product-5.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -225,7 +225,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Vulnerables',
       category_desc:
         'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
-      category_image: '/assets/images/product-categories/product-6.png',
+      category_image: 'assets/images/product-categories/product-6.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
       category_btn2txt: 'Request Quote',
@@ -259,19 +259,19 @@ export class HomeComponent implements OnInit {
     {
       service_id: '1',
       lgcardText: 'Bag It services o',
-      lgcardImage: '/assets/images/special-services/service-1.png',
+      lgcardImage: 'assets/images/special-services/service-1.png',
       lgcardURL: '#',
     },
     {
       service_id: '2',
       lgcardText: 'UL-Express (ULX) o',
-      lgcardImage: '/assets/images/special-services/service-2.png',
+      lgcardImage: 'assets/images/special-services/service-2.png',
       lgcardURL: '#',
     },
     {
       service_id: '3',
       lgcardText: 'Charter Flights o',
-      lgcardImage: '/assets/images/special-services/service-3.png',
+      lgcardImage: 'assets/images/special-services/service-3.png',
       lgcardURL: '#',
     },
   ];
@@ -302,7 +302,7 @@ export class HomeComponent implements OnInit {
     {
       id: '1',
       fullImageBtnTxt: 'Learn More O',
-      fullImageURL: '/assets/images/our-network/Map.png',
+      fullImageURL: 'assets/images/our-network/Map.png',
       fullImageBtnURL: '#',
     },
   ];
@@ -330,7 +330,7 @@ export class HomeComponent implements OnInit {
       "station_active": "1",
       "station_fax": "00 617 3860 6755",
       "station_telephone": "00 617 3860 6700",
-      "station_location": "/assets/images/worldwide-offices/map-colombo.png",
+      "station_location": "assets/images/worldwide-offices/map-colombo.png",
       "station_title": " Brisbane ",
       "station_mobile": "",
       "station_sita": "",
@@ -346,7 +346,7 @@ export class HomeComponent implements OnInit {
     "station_active": "1",
     "station_fax": "00 617 3860 6755",
     "station_telephone": "00 617 3860 6700",
-    "station_location": "/assets/images/worldwide-offices/map-colombo.png",
+    "station_location": "assets/images/worldwide-offices/map-colombo.png",
     "station_title": " Brisbane ",
     "station_mobile": "6556465",
     "station_sita": "",

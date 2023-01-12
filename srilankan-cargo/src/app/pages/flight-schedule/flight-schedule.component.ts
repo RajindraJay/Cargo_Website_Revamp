@@ -13,7 +13,7 @@ export class FlightScheduleComponent implements OnInit {
         banner_heading: 'Cargo Flight Schedule',
         banner_desc:
           '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.<br></p>',
-        banner_image: '/assets/images/flight-schedule/net-3.jpg',
+        banner_image: 'assets/images/flight-schedule/net-3.jpg',
       },
     ];
 
