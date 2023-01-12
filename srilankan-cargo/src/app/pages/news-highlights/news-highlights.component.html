@@ -11,27 +11,126 @@
         <h1>News Highlights</h1>
         <div class="row">
             <div class="col-md-6">
-                <div class="card pinned-news-card" >
+                <div class="card pinned-news-card">
                     <img src="assets/images/news-highlights/news-1.jpg" class="card-img-top" alt="headnews">
                     <div class="card-body">
                         <p><i class="bi bi-clock"></i><span> 20/02/2023</span></p>
                         <h3 class="card-title">SriLankan Cargo launch a new mobile application</h3>
-                     
-                      <p class="card-text">As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative ... Read More</p>
-                      <div class="row">
-                        <div class="col-md-5 d-flex justify-content-between">
-                            <span><i class="bi bi-person"></i> Theruni Alles</span>
-                            <span><i class="bi bi-share"></i> Share</span>
+
+                        <p class="card-text">As an Airline SriLankan is continuously seeking ways to innovate and stay
+                            on par with industry trends with the objective of offering a superior service to its
+                            customers. Marking yet another initiative ... Read More</p>
+                        <div class="row">
+                            <div class="col-md-5 d-flex justify-content-between">
+                                <span><i class="bi bi-person"></i> Theruni Alles</span>
+                                <span><i class="bi bi-share"></i> Share</span>
+                            </div>
                         </div>
-                      </div>
-                     
-                    
-                     
+
+
+
                     </div>
-                  </div>
+                </div>
             </div>
             <div class="col-md-6">
-                
+                <div class="recent-news-header d-flex justify-content-between">
+                    <h2 class="m-0 pt-2">Recent News</h2>
+                    <mat-paginator [length]="recentNewsData.length" pageSize=3 (page)="getPaginatorData($event)"
+                        showFirstLastButtons="false" showPageSizeOptions="false">
+                    </mat-paginator>
+                </div>
+
+                <div class="recent-news-list">
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+                    <div class="card d-flex flex-row mb-2" style="width:100%;">
+                        <div class="news-card-image-wrapper">
+                            <img src="assets/images/news-highlights/news-2.jpg" class="card-img-top news-image"
+                                alt="...">
+                        </div>
+
+                        <div class="card-body p-0">
+                            <h5 class="card-title m-0"> {{ (conten.length>40)? (conten | slice:0:40)+'...':(conten) }}
+                            </h5>
+                            <p class="card-text"> {{ (cont_2.length>140)? (cont_2 | slice:0:140)+'...Read More':(cont_2)
+                                }}</p>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div>
+                    <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
+                </div>
+
             </div>
         </div>
     </div>

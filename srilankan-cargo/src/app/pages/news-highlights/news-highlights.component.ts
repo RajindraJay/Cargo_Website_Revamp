@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import {PageEvent} from '@angular/material/paginator';
 
 @Component({
   selector: 'app-news-highlights',
@@ -8,6 +9,8 @@ import { Component, OnInit } from '@angular/core';
 export class NewsHighlightsComponent implements OnInit {
  
   /*----recent news highlight data----*/
+  conten='SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.'
+  cont_2='SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] '
   recentNewsData=[
     {
       id:"1",
@@ -42,6 +45,21 @@ export class NewsHighlightsComponent implements OnInit {
       news_pin:"on"
     },
   ];
+
+  /*-------pagination config----------- */
+  lowValue: number = 0;
+  highValue: number =2;
+
+  hidePageSize = false;
+  showPageSizeOptions = true;
+  showFirstLastButtons = true;
+  disabled = false;
+
+ public getPaginatorData(event: PageEvent): PageEvent {
+  this.lowValue = event.pageIndex * event.pageSize;
+  this.highValue = this.lowValue + event.pageSize;
+  return event;
+}
 
   constructor() { }
 

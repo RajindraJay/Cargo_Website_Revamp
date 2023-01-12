@@ -46,6 +46,7 @@ import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.com
 import { OurNetworkItemComponent } from './components/slide-items/our-network-item/our-network-item.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
+import {MatPaginatorModule} from '@angular/material/paginator';
 
 
 @NgModule({
@@ -100,7 +101,8 @@ import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights
     FormsModule,
     ReactiveFormsModule,
     AngularCountriesFlagsModule,
-    PdfViewerModule
+    PdfViewerModule,
+    MatPaginatorModule
   ],
   providers: [],
   bootstrap: [AppComponent]

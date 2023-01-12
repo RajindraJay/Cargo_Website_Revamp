@@ -1,7 +1,7 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
 .recent-news-highlight-section {
-    
+  
     h1 {
         position: relative;
         color: $light-blue;
@@ -25,4 +25,31 @@ $dark-blue: #153d8a;
             }
         }
     }
+
+    .recent-news-list{
+        .card{
+            // --bs-card-border-color: none;
+            .news-card-image-wrapper{
+                width: 200px;
+                .news-image{
+                    border-radius: 5px;
+                }
+               
+            }
+            .card-body{
+                padding-left: 1rem !important;
+                .card-title{
+                    font-size:small;
+                    font-weight: bold;
+                }
+                .card-text{
+                    font-size: smaller;
+                }
+            }
+
+        }
+        
+    }
+
+  
 }
