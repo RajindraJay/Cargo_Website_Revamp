@@ -35,7 +35,7 @@
                     <!-- <mat-paginator [length]="recentNewsData.length" pageSize=3 (page)="getPaginatorData($event)"
                         showFirstLastButtons="false" showPageSizeOptions="false">
                     </mat-paginator> -->
-                    <mat-paginator [length]="recentNewsData.length" pageSize=2
+                    <mat-paginator [length]="recentNewsData.length" pageSize=4
                     (page)="getPaginatorData($event)"
                     showFirstLastButtons="false" showPageSizeOptions="false">
                      </mat-paginator>
@@ -46,7 +46,7 @@
                         <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
                     </div>
                     <div *ngFor="let newsItem of (recentNewsData|slice: lowValue : highValue)">
-                        <div  class="card d-flex flex-row mb-3" style="width:100%;">
+                        <div  class="card d-flex flex-row mb-3 p-3" style="width:100%;">
                             <div class="news-card-image-wrapper">
                                 <img src={{newsItem.image_url}} class="card-img-top news-image"
                                     alt="...">
@@ -71,3 +71,26 @@
     </div>
 
 </div>
+
+<!--Download mobile application section------->
+<div class="mobile-app-banner mb-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7 d-flex flex-column align-items-left justify-content-center">
+                <h1>Download Srilankan Cargo <br>Mobile Application</h1>
+                <div class="download-image-wrapper">
+                    <img class="img-fluid" src="assets/images/news-highlights/download-icon.png" alt="downlpad-icon">
+                </div>
+                
+            </div>
+            <div class="col-md-5 d-flex align-items-right justify-content-center">
+                <div class="mobile-banner-wrapper">
+                    <img class="img-fluid" src="assets/images/news-highlights/mobile-vector.png" alt="mobile banner">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- All News Section -->

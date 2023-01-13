@@ -72,7 +72,7 @@ export class NewsHighlightsComponent implements OnInit {
 
   /*-------pagination config----------- */
   lowValue: number = 0;
-  highValue: number =2;
+  highValue: number =4;
 
   hidePageSize = false;
   showPageSizeOptions = true;
