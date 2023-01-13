@@ -92,3 +92,20 @@ $dark-blue: #153d8a;
     }
 }
 
+.all-our-news-section{
+    h1{
+        position: relative;
+        color: $light-blue;
+        &::after {
+            content: "";
+            display: inline;
+            width: 20%;
+            height: 2px;
+            background: $light-blue;
+            top: 100%;
+            left: 0%;
+            position: absolute;
+        } 
+    }
+}
+
