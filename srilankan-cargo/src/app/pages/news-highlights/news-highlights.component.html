@@ -32,9 +32,6 @@
             <div class="col-md-6">
                 <div class="recent-news-header d-flex justify-content-between">
                     <h2 class="m-0 pt-2">Recent News</h2>
-                    <!-- <mat-paginator [length]="recentNewsData.length" pageSize=3 (page)="getPaginatorData($event)"
-                        showFirstLastButtons="false" showPageSizeOptions="false">
-                    </mat-paginator> -->
                     <mat-paginator [length]="recentNewsData.length" pageSize=4
                     (page)="getPaginatorData($event)"
                     showFirstLastButtons="false" showPageSizeOptions="false">
@@ -42,30 +39,10 @@
                 </div>
 
                 <div class="recent-news-list">
-                    <div>
-                        <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
-                    </div>
-                    <div *ngFor="let newsItem of (recentNewsData|slice: lowValue : highValue)">
-                        <div  class="card d-flex flex-row mb-3 p-3" style="width:100%;">
-                            <div class="news-card-image-wrapper">
-                                <img src={{newsItem.image_url}} class="card-img-top news-image"
-                                    alt="...">
-                            </div>
-    
-                            <div class="card-body p-0">
-                                <h5 class="card-title m-0"> {{ (newsItem.news_uploader.length>40)? (newsItem.news_uploader | slice:0:40)+'...':(newsItem.news_uploader) }}
-                                </h5>
-                                <p class="card-text"> {{ (newsItem.news_content.length>140)? (newsItem.news_content | slice:0:140)+'...Read More':(newsItem.news_content)
-                                    }}</p>
-    
-                            </div>
-                        </div>
+                    <div *ngFor="let newsItems of (recentNewsData|slice: lowValue : highValue)">
+                        <app-news-highlight-card [newsItem]="newsItems"></app-news-highlight-card>
                     </div>
                 </div>
-                <div>
-                    <!-- <p *ngFor="let item of (recentNewsData|slice: lowValue : highValue)">{{item.news_uploader}}</p> -->
-                </div>
-
             </div>
         </div>
     </div>
@@ -97,6 +74,12 @@
 <div class="all-our-news-section">
     <div class="container">
         <h1>All Our News</h1>
+        <div class="all-news-list">
+
+            <div  class="row">
+                <div *ngFor="let item of recentNewsData" style="background-color:green;height: 250px;" class="col-md-7 m-2"></div>
+            </div>
+        </div>
 
     </div>
 </div>

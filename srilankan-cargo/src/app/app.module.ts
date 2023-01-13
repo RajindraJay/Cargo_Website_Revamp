@@ -47,6 +47,7 @@ import { OurNetworkItemComponent } from './components/slide-items/our-network-it
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import {MatPaginatorModule} from '@angular/material/paginator';
+import { NewsHighlightCardComponent } from './components/news-highlight-card/news-highlight-card.component';
 
 
 @NgModule({
@@ -77,6 +78,7 @@ import {MatPaginatorModule} from '@angular/material/paginator';
     OurNetworkItemComponent,
     FlightScheduleComponent,
     NewsHighlightsComponent,
+    NewsHighlightCardComponent,
 
   ],
   imports: [
