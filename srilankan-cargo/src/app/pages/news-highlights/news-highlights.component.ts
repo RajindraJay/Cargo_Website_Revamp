@@ -8,7 +8,7 @@ import {PageEvent} from '@angular/material/paginator';
   encapsulation: ViewEncapsulation.None,
 })
 export class NewsHighlightsComponent implements OnInit {
- 
+
   /*----recent news highlight data----*/
   recentNewsData=[
     {
@@ -132,6 +132,22 @@ allNewsData=[
   },
 ]
 
+/*---all news pagination config---*/
+allNews_lowValue: number = 0;
+allNews_highValue: number =7;
+
+allNews_hidePageSize = false;
+allNews_showPageSizeOptions = true;
+allNews_showFirstLastButtons = true;
+allNews_disabled = false;
+
+  /*----change the paginations in the pagination---*/
+
+  public getPaginatorDataAllNews(event: PageEvent): PageEvent {
+    this.allNews_lowValue = event.pageIndex * event.pageSize;
+    this.allNews_highValue = this.allNews_lowValue + event.pageSize;
+    return event;
+  }
   constructor() { }
 
   ngOnInit(): void {

@@ -1,7 +1,7 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
 .recent-news-highlight-section {
-  
+
     h1 {
         position: relative;
         color: $light-blue;
@@ -37,7 +37,7 @@ $dark-blue: #153d8a;
                 .news-image{
                     border-radius: 5px;
                 }
-               
+
             }
             .card-body{
                 padding-left: 1rem !important;
@@ -67,14 +67,14 @@ $dark-blue: #153d8a;
         .card:hover{
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         }
-        
+
     }
 
-  
+
 }
 
 .mobile-app-banner{
-    
+
     .container{
         min-height:20vh;
     background: radial-gradient(11.58% 22% at 12.84% 81.8%, rgba(255, 255, 255, 0.23) 0%, rgba(0, 136, 221, 0.23) 100%) , radial-gradient(100% 3504.64% at 100% 50%, #002D6A 0%, #005D98 49.48%, #0088DD 100%);
@@ -88,14 +88,14 @@ $dark-blue: #153d8a;
         line-height:1.2;
         margin-left: 5rem;
         text-transform: uppercase;
-       
+
     }
     .download-image-wrapper{
         margin-left: 5rem;
         width:250px;
     }
     .mobile-banner-wrapper{
-        
+
         width:230px;
         img{
             transform: scale(1.4);
@@ -118,7 +118,51 @@ $dark-blue: #153d8a;
             top: 100%;
             left: 0%;
             position: absolute;
-        } 
+        }
     }
+
+  .all-news-list{
+    .card{
+      cursor: pointer;
+      transition: all 0.5s;
+      box-shadow: none;
+      --bs-card-border-color: none;
+      .news-card-image-wrapper{
+        width: 200px;
+        .news-image{
+          border-radius: 5px;
+        }
+
+      }
+      .card-body{
+        padding-left: 1rem !important;
+        .card-title{
+          font-size:small;
+          font-weight: bold;
+        }
+        .card-text{
+          font-size: smaller;
+          margin: 0;
+          p{
+            color: $light-blue !important;
+            display: inline-block;
+            margin: 0;
+            span{
+              visibility: hidden;
+            }
+          }
+        }
+        .card-sub-details{
+          font-size:x-small;
+        }
+      }
+
+    }
+
+    .card:hover{
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+  }
 }
 
