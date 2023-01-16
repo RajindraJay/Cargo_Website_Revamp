@@ -2,8 +2,69 @@
 <app-page-banner [banner_data]="flightScheduleBannerData[0]"></app-page-banner>
 <!-- bread crumb section -->
 <div class="breadcrumb-section">
-    <div class="container ps-0">
-        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
-            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+  <div class="container ps-0">
+    <app-ng-dynamic-breadcrumb
+      [bgColor]="'#ffffff'"
+      [fontSize]="'13px'"
+      [fontColor]="'#0088dd'"
+      [lastLinkColor]="'#0088dd'"
+    ></app-ng-dynamic-breadcrumb>
+  </div>
+</div>
+<!-- Fleet Schedule section -->
+<div class="flight-schedule-table-section">
+  <div class="container mb-4">
+    <div class="row">
+      <div class="col-md-9 d-flex schedule-search-bar">
+        <div>
+          <input
+            id="typeahead-focus"
+            type="text"
+            class="form-control"
+            [(ngModel)]="modelOrigin"
+            [ngbTypeahead]="searchOrigin"
+            (focus)="originFocus$.next($any($event).target.value)"
+            (click)="originClick$.next($any($event).target.value)"
+            #instance="ngbTypeahead"
+            placeholder="Select Origin"
+          />
+
+          <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
+        </div>
+        <div>
+          <input
+            id="typeahead-focus"
+            type="text"
+            class="form-control"
+            [(ngModel)]="modelDestination"
+            [ngbTypeahead]="searchDestination"
+            (focus)="destinationFocus$.next($any($event).target.value)"
+            (click)="destinationClick$.next($any($event).target.value)"
+            #instance="ngbTypeahead"
+            placeholder="Select Destination"
+          />
+
+          <!-- <pre>Model: {{ modelDestination | json }}</pre> -->
+        </div>
+        <div style="height: 40px" class="d-flex">
+          <input
+            class="form-control"
+            placeholder="yyyy-mm-dd"
+            name="dp"
+            [(ngModel)]="modelDatePicker"
+            ngbDatepicker
+            #d="ngbDatepicker"
+          />
+          <button
+            class="btn btn-outline-secondary bi bi-calendar3"
+            (click)="d.toggle()"
+            type="button"
+          ></button>
+        </div>
+      </div>
+      <div class="col-md-3 d-flex justify-content-end">
+        <button class="form-control find-schedule-btn" mat-raised-button>Find Schedule</button>
+      </div>
     </div>
+  </div>
 </div>

@@ -48,7 +48,8 @@ import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import {MatPaginatorModule} from '@angular/material/paginator';
 import { NewsHighlightCardComponent } from './components/news-highlight-card/news-highlight-card.component';
-
+import { JsonPipe } from '@angular/common';
+import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 
 @NgModule({
   declarations: [
@@ -104,7 +105,11 @@ import { NewsHighlightCardComponent } from './components/news-highlight-card/new
     ReactiveFormsModule,
     AngularCountriesFlagsModule,
     PdfViewerModule,
-    MatPaginatorModule
+    MatPaginatorModule,
+    JsonPipe,
+    NgbTypeaheadModule,
+    NgbDatepickerModule,
+    NgbAlertModule
   ],
   providers: [],
   bootstrap: [AppComponent]
