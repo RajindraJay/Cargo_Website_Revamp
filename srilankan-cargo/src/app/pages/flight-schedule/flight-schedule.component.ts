@@ -1,11 +1,16 @@
-import { Component, OnInit, ViewChild } from '@angular/core';
+import { DecimalPipe } from '@angular/common';
+import { Component, OnInit, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { NgbTypeahead } from '@ng-bootstrap/ng-bootstrap';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
+import { Country } from './country';
+import { CountryService } from './country.service';
+import { NgbdSortableHeader, SortEvent } from './sortable.directive';
 
 @Component({
   selector: 'app-flight-schedule',
   templateUrl: './flight-schedule.component.html',
-  styleUrls: ['./flight-schedule.component.scss']
+  styleUrls: ['./flight-schedule.component.scss'],
+  providers:[CountryService,DecimalPipe]
 })
 export class FlightScheduleComponent implements OnInit {
      /*-----Main Banner-----------*/
@@ -120,9 +125,32 @@ searchDestination: OperatorFunction<string, readonly string[]> = (text$: Observa
 modelDatePicker:any
 
 
-  constructor() { }
+/*----Flight Schedule table-----*/
+countries$: Observable<Country[]>;
+	total$: Observable<number>;
+
+  @ViewChildren(NgbdSortableHeader) headers!: QueryList<NgbdSortableHeader>;
+
+  constructor(public service: CountryService) { 
+    this.countries$ = service.countries$;
+		this.total$ = service.total$;
+  }
+
+
+  onSort({ column, direction }: SortEvent) {
+		// resetting other headers
+		this.headers.forEach((header) => {
+			if (header.sortable !== column) {
+				header.direction = '';
+			}
+		});
+
+		this.service.sortColumn = column;
+		this.service.sortDirection = direction;
+	}
 
   ngOnInit(): void {
+
   }
 
 }
