@@ -67,76 +67,163 @@ $dark-blue: #153d8a;
   }
 }
 
-.mobile-app-banner {
-  .container {
-    min-height: 20vh;
+
+
+/*----media query for mobile banner section----*/
+.mobile-app-banner{
+  .container{
     background: radial-gradient(11.58% 22% at 12.84% 81.8%, rgba(255, 255, 255, 0.23) 0%, rgba(0, 136, 221, 0.23) 100%),
       radial-gradient(100% 3504.64% at 100% 50%, #002d6a 0%, #005d98 49.48%, #0088dd 100%);
     border-radius: 15px;
-    .mobile-banner-left {
-      h1 {
-        color: white;
-        //font-size: 2rem;
+    .mobile-banner-left{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      h1{
         font-size: xx-large;
         font-weight: bold;
         letter-spacing: 2px;
         line-height: 1.2;
+        color: white;
         margin-left: 5rem;
         text-transform: uppercase;
       }
-      .download-image-wrapper {
+      .download-btn-images{
         margin-left: 5rem;
-        width: 250px;
+        width: 330px;
+        img{
+          width: 100%;
+          
+        }
+      }
+      
+
+    }
+    .mobile-banner-right{
+      display: flex;
+      justify-content: center;
+      .mobile-banner-wrapper{
+        width: 230px;
+        img{
+          transform: scale(1.4);
+        }
       }
     }
+    
+  }
+}
 
-    .mobile-banner-right {
-      .mobile-banner-wrapper {
-        width: 230px;
-        img {
-          transform: scale(1.4);
+
+/*----media queries related to banner---*/
+@media (max-width: 1024px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        h1 {
+          // font-size:1.7rem !important;
+          font-size: x-large;
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:768px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        h1 {
+          // font-size:1.7rem !important;
+          font-size:larger;
+        }
+        .download-btn-images{
+          margin-left: 5rem;
+          width: 250px;
+          img{
+            width: 100%;
+            
+          }
+        }
+      }
+      .mobile-banner-right{
+       
+        .mobile-banner-wrapper{
+         
+          img{
+            transform: scale(1.2);
+          }
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:425px) {
+  .mobile-app-banner {
+    .container {
+      border-radius:0px;
+      .mobile-banner-left {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        h1 {
+          // font-size:1.7rem !important;
+          font-size:larger;
+          margin-left: 0rem;
+          text-align: center;
+        }
+        .download-btn-images{
+          margin-left: 5rem;
+          width: 250px;
+          img{
+            width: 100%;
+            
+          }
+        }
+      }
+      .mobile-banner-right{
+       
+        .mobile-banner-wrapper{
+         
+          img{
+            transform: scale(1.0);
+          }
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:375px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        .download-btn-images{
+         
+          width: 200px;
+          
         }
       }
     }
   }
 }
 
-/*----media query for mobile banner section----*/
-@media (max-width: 1024px) {
+
+@media (max-width:320px) {
   .mobile-app-banner {
     .container {
-      h1 {
-        // font-size:1.7rem !important;
-        font-size: x-large;
+      .mobile-banner-left {
+        .download-btn-images{
+         
+          width:180px;
+          
+        }
       }
     }
   }
 }
-
-@media (max-width: 768px) {
-  .mobile-app-banner {
-    .container {
-      h1 {
-        // font-size:1.7rem !important;
-        font-size: large;
-      }
-    }
-  }
-}
-
-@media (max-width: 425px) {
-  .mobile-app-banner {
-    .container {
-      min-height: 80vh;
-      border-radius: 0px;
-      h1 {
-        // font-size:1.7rem !important;
-        font-size: large;
-      }
-    }
-  }
-}
-
 .all-our-news-section {
   min-height: 50vh;
   h1 {
