@@ -50,6 +50,8 @@ import {MatPaginatorModule} from '@angular/material/paginator';
 import { NewsHighlightCardComponent } from './components/news-highlight-card/news-highlight-card.component';
 import { JsonPipe } from '@angular/common';
 import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
+import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
+import { ProductsComponent } from './pages/products/products.component';
 
 @NgModule({
   declarations: [
@@ -80,6 +82,8 @@ import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, N
     FlightScheduleComponent,
     NewsHighlightsComponent,
     NewsHighlightCardComponent,
+    ProductCategoriesPgComponent,
+    ProductsComponent,
 
   ],
   imports: [
