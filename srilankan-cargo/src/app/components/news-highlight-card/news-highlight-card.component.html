@@ -1,0 +1,20 @@
+<div class="col-md-12">
+    <div  class="card d-flex flex-row mb-3 p-2" style="width:100%;">
+        <div class="news-card-image-wrapper">
+            <img src={{newsItem.image_url}} class="card-img-top news-image"
+                alt="...">
+        </div>
+    
+        <div class="card-body p-0">
+            <h5 class="card-title m-0"> {{ (newsItem.news_uploader.length>40)? (newsItem.news_uploader | slice:0:40)+'...':(newsItem.news_uploader) }}
+            </h5>
+            <p class="card-text" [innerHTML]="(newsItem.news_content.length>120)? (newsItem.news_content | slice:0:120)+'<p>...Read more <span>'+newsItem.id+'</span></p>':(newsItem.news_content)"></p>
+            <div class="col-md-10 d-flex justify-content-between card-sub-details">
+                <span><i class="bi bi-clock"></i> 20/02/2023</span>
+                <span><i class="bi bi-person"></i> Theruni Alles</span>
+                <span><i class="bi bi-share"></i> Share</span>
+            </div>
+    
+        </div>
+    </div>
+</div>

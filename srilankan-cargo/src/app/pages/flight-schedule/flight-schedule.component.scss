@@ -1,0 +1,14 @@
+$light-blue:#0088DD;
+$dark-blue:#153D8A;
+.flight-schedule-table-section{
+    .schedule-search-bar{
+        div{
+            margin-right: 1rem;
+        }
+    }
+    .find-schedule-btn{
+        background-color: $light-blue;
+        color: white;
+    }
+
+}

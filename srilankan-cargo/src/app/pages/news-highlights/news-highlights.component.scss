@@ -1,28 +1,284 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
 .recent-news-highlight-section {
-    
-    h1 {
-        position: relative;
-        color: $light-blue;
-        &::after {
-            content: "";
-            display: inline;
-            width: 30%;
-            height: 2px;
-            background: $light-blue;
-            top: 100%;
-            left: 0%;
-            position: absolute;
+  h1 {
+    position: relative;
+    color: $light-blue;
+    &::after {
+      content: "";
+      display: inline;
+      width: 30%;
+      height: 2px;
+      background: $light-blue;
+      top: 100%;
+      left: 0%;
+      position: absolute;
+    }
+  }
+
+  .pinned-news-card {
+    --bs-card-border-color: none !important;
+    .card-body {
+      p {
+        font-size: smaller;
+      }
+    }
+  }
+
+  .recent-news-list {
+    .card {
+      cursor: pointer;
+      transition: all 0.5s;
+      box-shadow: none;
+      --bs-card-border-color: none;
+      .news-card-image-wrapper {
+        width: 200px;
+        .news-image {
+          border-radius: 5px;
         }
+      }
+      .card-body {
+        padding-left: 1rem !important;
+        .card-title {
+          font-size: small;
+          font-weight: bold;
+        }
+        .card-text {
+          font-size: smaller;
+          margin: 0;
+          p {
+            color: $light-blue !important;
+            display: inline-block;
+            margin: 0;
+            span {
+              visibility: hidden;
+            }
+          }
+        }
+        .card-sub-details {
+          font-size: x-small;
+        }
+      }
     }
 
-    .pinned-news-card{
-        --bs-card-border-color: none !important;
-        .card-body{
-            p{
-                font-size: smaller;
-            }
-        }
+    .card:hover {
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     }
+  }
+}
+
+
+
+/*----media query for mobile banner section----*/
+.mobile-app-banner{
+  .container{
+    background: radial-gradient(11.58% 22% at 12.84% 81.8%, rgba(255, 255, 255, 0.23) 0%, rgba(0, 136, 221, 0.23) 100%),
+      radial-gradient(100% 3504.64% at 100% 50%, #002d6a 0%, #005d98 49.48%, #0088dd 100%);
+    border-radius: 15px;
+    .mobile-banner-left{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      h1{
+        font-size: xx-large;
+        font-weight: bold;
+        letter-spacing: 2px;
+        line-height: 1.2;
+        color: white;
+        margin-left: 5rem;
+        text-transform: uppercase;
+      }
+      .download-btn-images{
+        margin-left: 5rem;
+        width: 330px;
+        img{
+          width: 100%;
+          
+        }
+      }
+      
+
+    }
+    .mobile-banner-right{
+      display: flex;
+      justify-content: center;
+      .mobile-banner-wrapper{
+        width: 230px;
+        img{
+          transform: scale(1.4);
+        }
+      }
+    }
+    
+  }
+}
+
+
+/*----media queries related to banner---*/
+@media (max-width: 1024px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        h1 {
+          // font-size:1.7rem !important;
+          font-size: x-large;
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:768px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        h1 {
+          // font-size:1.7rem !important;
+          font-size:larger;
+        }
+        .download-btn-images{
+          margin-left: 5rem;
+          width: 250px;
+          img{
+            width: 100%;
+            
+          }
+        }
+      }
+      .mobile-banner-right{
+       
+        .mobile-banner-wrapper{
+         
+          img{
+            transform: scale(1.2);
+          }
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:425px) {
+  .mobile-app-banner {
+    .container {
+      border-radius:0px;
+      .mobile-banner-left {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        h1 {
+          // font-size:1.7rem !important;
+          font-size:larger;
+          margin-left: 0rem;
+          text-align: center;
+        }
+        .download-btn-images{
+          margin-left: 5rem;
+          width: 250px;
+          img{
+            width: 100%;
+            
+          }
+        }
+      }
+      .mobile-banner-right{
+       
+        .mobile-banner-wrapper{
+         
+          img{
+            transform: scale(1.0);
+          }
+        }
+      }
+      
+    }
+  }
+}
+
+@media (max-width:375px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        .download-btn-images{
+         
+          width: 200px;
+          
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:320px) {
+  .mobile-app-banner {
+    .container {
+      .mobile-banner-left {
+        .download-btn-images{
+         
+          width:180px;
+          
+        } 
+      }
+    }
+  }
+}
+.all-our-news-section {
+  min-height: 50vh;
+  h1 {
+    position: relative;
+    color: $light-blue;
+    &::after {
+      content: "";
+      display: inline;
+      width: 20%;
+      height: 2px;
+      background: $light-blue;
+      top: 100%;
+      left: 0%;
+      position: absolute;
+    }
+  }
+
+  .all-news-list {
+    .card {
+      cursor: pointer;
+      transition: all 0.5s;
+      box-shadow: none;
+      --bs-card-border-color: none;
+      .news-card-image-wrapper {
+        width: 200px;
+        .news-image {
+          border-radius: 5px;
+        }
+      }
+      .card-body {
+        padding-left: 1rem !important;
+        .card-title {
+          font-size: small;
+          font-weight: bold;
+        }
+        .card-text {
+          font-size: smaller;
+          margin: 0;
+          p {
+            color: $light-blue !important;
+            display: inline-block;
+            margin: 0;
+            span {
+              visibility: hidden;
+            }
+          }
+        }
+        .card-sub-details {
+          font-size: x-small;
+        }
+      }
+    }
+
+    .card:hover {
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    }
+  }
 }

@@ -1,6 +1,7 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 
+
 // import Swiper core and required modules
 import SwiperCore, {
   EffectFade,

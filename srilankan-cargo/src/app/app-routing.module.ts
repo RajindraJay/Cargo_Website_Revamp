@@ -9,6 +9,8 @@ import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
 import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
+import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
+import { ProductsComponent } from './pages/products/products.component';
 
 const routes: Routes = [
   {
@@ -141,6 +143,29 @@ const routes: Routes = [
                 }
               ]
             }
+          }
+        ]
+      },
+      {
+        component:ProductsComponent,
+        path:'products',
+        children:[
+          {
+            component:ProductCategoriesPgComponent,
+            path: 'product-categories',
+            data: {
+              title: 'product categories',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/srilankan-cargo/home'
+                },
+                {
+                  label: 'Products / Product Categories',
+                  url: ''
+                }
+              ]
+            },
           }
         ]
       }
