@@ -74,14 +74,14 @@
         <div class="col-md-12">
             <form>
                 <div class="mb-3 row">
-                    <label for="table-complete-search" class="col-xs-3 col-sm-auto col-form-label">Full text search:</label>
-                    <div class="col-xs-3 col-sm-auto">
+                    <div class="col-xs-5 col-sm-12">
                         <input
                             id="table-complete-search"
                             type="text"
                             class="form-control"
                             name="searchTerm"
                             [(ngModel)]="service.searchTerm"
+                            placeholder="Search By Flights"
                         />
                     </div>
                     <span class="col col-form-label" *ngIf="service.loading$ | async">Loading...</span>
