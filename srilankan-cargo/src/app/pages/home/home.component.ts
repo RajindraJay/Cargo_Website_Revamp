@@ -36,6 +36,10 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
+  
+
+  dataFromAPI: {title: any, content:any}[]=[];
+
   /*-----Worldwide office Section----*/
   sla_locations = [
     {
@@ -390,6 +394,9 @@ export class HomeComponent implements OnInit {
       this.our_network = JSON.parse(result[5].subComponent);
       this.worldwide_office_countries= JSON.parse(result[6].subComponent);
       this.worldwide_office_branches=JSON.parse(result[7].subComponent);
+      // this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
+      // console.log( this.dataFromAPI);
     });
   }
 }
+//data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);

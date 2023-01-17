@@ -46,7 +46,12 @@ import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.com
 import { OurNetworkItemComponent } from './components/slide-items/our-network-item/our-network-item.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
-
+import {MatPaginatorModule} from '@angular/material/paginator';
+import { NewsHighlightCardComponent } from './components/news-highlight-card/news-highlight-card.component';
+import { JsonPipe } from '@angular/common';
+import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
+import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
+import { ProductsComponent } from './pages/products/products.component';
 
 @NgModule({
   declarations: [
@@ -76,6 +81,9 @@ import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights
     OurNetworkItemComponent,
     FlightScheduleComponent,
     NewsHighlightsComponent,
+    NewsHighlightCardComponent,
+    ProductCategoriesPgComponent,
+    ProductsComponent,
 
   ],
   imports: [
@@ -100,7 +108,12 @@ import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights
     FormsModule,
     ReactiveFormsModule,
     AngularCountriesFlagsModule,
-    PdfViewerModule
+    PdfViewerModule,
+    MatPaginatorModule,
+    JsonPipe,
+    NgbTypeaheadModule,
+    NgbDatepickerModule,
+    NgbAlertModule
   ],
   providers: [],
   bootstrap: [AppComponent]
