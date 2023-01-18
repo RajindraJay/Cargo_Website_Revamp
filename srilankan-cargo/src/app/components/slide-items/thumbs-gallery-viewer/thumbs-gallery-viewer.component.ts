@@ -20,12 +20,12 @@ import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.compo
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
 @Component({
-  selector: 'app-ourfleet-thumbs-gallery',
-  templateUrl: './ourfleet-thumbs-gallery.component.html',
-  styleUrls: ['./ourfleet-thumbs-gallery.component.scss'],
+  selector: 'app-thumbs-gallery-viewer',
+  templateUrl: './thumbs-gallery-viewer.component.html',
+  styleUrls: ['./thumbs-gallery-viewer.component.scss'],
   encapsulation: ViewEncapsulation.None,
 })
-export class OurfleetThumbsGalleryComponent implements OnInit {
+export class ThumbsGalleryViewerComponent implements OnInit {
   @Input() thumbGalleryData: any;
 
   //control the thumb events
@@ -53,5 +53,6 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
   }
 
   ngOnInit(): void {
+    console.log(this.thumbGalleryData)
   }
 }

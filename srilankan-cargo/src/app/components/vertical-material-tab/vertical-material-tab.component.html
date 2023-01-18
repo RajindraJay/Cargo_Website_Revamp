@@ -5,8 +5,8 @@
           {{feetItem.thumb_title}}
         </ng-template>
        <!-- Thumbs gallery data--------------- -->
-       <p *ngFor="let item of verticalTabData['thumb_images']">45</p>
-        <!-- <app-ourfleet-thumbs-gallery [thumbGalleryData]="feetItem"></app-ourfleet-thumbs-gallery> -->
+      
+        <app-thumbs-gallery-viewer [thumbGalleryData]="feetItem"></app-thumbs-gallery-viewer>
       </mat-tab>
     </mat-tab-group>
   </div>
