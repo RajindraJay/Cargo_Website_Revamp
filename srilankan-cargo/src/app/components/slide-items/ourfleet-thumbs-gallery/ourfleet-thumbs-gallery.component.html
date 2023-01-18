@@ -5,24 +5,24 @@
                 <!-- large image slider -->
                 <swiper style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff"
                     [config]="thumbsGalleryConfig" [thumbs]="{ swiper: thumbsSwiper }" class="mySwiper2">
-                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flight_Images"><img
+                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.thumb_images"><img
                             src="{{eachImage}}" alt="each image" /></ng-template>
                 </swiper>
                 <!-- small image slider -->
                 <swiper (swiper)="thumbsSwiper = $event" [spaceBetween]="10" [slidesPerView]="3" [freeMode]="true"
                     [watchSlidesProgress]="true" class="mySwiper">
-                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.flight_Images"><img
+                    <ng-template swiperSlide *ngFor="let eachImage of thumbGalleryData.thumb_images"><img
                             src="{{eachImage}}" alt="each image" /></ng-template>
                 </swiper>
 
             </div>
         </div>
-        <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.flight_Content
+        <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
         <!-- seat map and fleat info butons for modals -->
         <div class="button-section">
-            <button (click)="openSeatMapModal(thumbGalleryData.seat_Map)" class="me-4" mat-raised-button>{{thumbGalleryData.seatmapbtn_Text}}</button>
-            <button (click)="openSeatMapModal(thumbGalleryData.fleet_Info)" mat-raised-button><i class="{{thumbGalleryData.viewfleetbtn_Icon}}"></i>&nbsp;{{thumbGalleryData.viewfleetbtn_Text}}</button>
+            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4" mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</button>
+            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
     </div>
 </div>

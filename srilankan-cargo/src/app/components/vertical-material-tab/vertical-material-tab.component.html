@@ -2,10 +2,11 @@
     <mat-tab-group [@.disabled]="true">
       <mat-tab *ngFor="let feetItem of verticalTabData">
         <ng-template mat-tab-label>
-          {{feetItem.flight_Name}}
+          {{feetItem.thumb_title}}
         </ng-template>
        <!-- Thumbs gallery data--------------- -->
-        <app-ourfleet-thumbs-gallery [thumbGalleryData]="feetItem"></app-ourfleet-thumbs-gallery>
+       <p *ngFor="let item of verticalTabData['thumb_images']">45</p>
+        <!-- <app-ourfleet-thumbs-gallery [thumbGalleryData]="feetItem"></app-ourfleet-thumbs-gallery> -->
       </mat-tab>
     </mat-tab-group>
   </div>
