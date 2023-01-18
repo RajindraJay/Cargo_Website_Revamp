@@ -52,6 +52,7 @@ import { JsonPipe } from '@angular/common';
 import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
+import { VerticalMaterialTabComponent } from './components/vertical-material-tab/vertical-material-tab.component';
 
 @NgModule({
   declarations: [
@@ -84,6 +85,7 @@ import { ProductsComponent } from './pages/products/products.component';
     NewsHighlightCardComponent,
     ProductCategoriesPgComponent,
     ProductsComponent,
+    VerticalMaterialTabComponent,
 
   ],
   imports: [

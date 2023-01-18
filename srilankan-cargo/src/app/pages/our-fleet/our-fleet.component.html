@@ -9,14 +9,4 @@
   </div>
 </div>
 <!-- scroll section -->
-<div class="container">
-  <mat-tab-group [@.disabled]="true">
-    <mat-tab *ngFor="let feetItem of fleetData">
-      <ng-template mat-tab-label>
-        {{feetItem.flight_Name}}
-      </ng-template>
-      <!-- our fleet thumb gallery section -->
-      <app-ourfleet-thumbs-gallery [thumbGalleryData]="feetItem"></app-ourfleet-thumbs-gallery>
-    </mat-tab>
-  </mat-tab-group>
-</div>
+<app-vertical-material-tab [verticalTabData]="fleetData"></app-vertical-material-tab>
