@@ -53,6 +53,7 @@ import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, N
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
 import { VerticalMaterialTabComponent } from './components/vertical-material-tab/vertical-material-tab.component';
+import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 
 
 @NgModule({
@@ -87,6 +88,7 @@ import { VerticalMaterialTabComponent } from './components/vertical-material-tab
         ProductCategoriesPgComponent,
         ProductsComponent,
         VerticalMaterialTabComponent,
+        SpecialServicesComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
