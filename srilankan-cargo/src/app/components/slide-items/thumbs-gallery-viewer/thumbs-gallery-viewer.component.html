@@ -1,7 +1,9 @@
 <div class="flight-info-card">
     <div class="row">
         <div class="col-md-12 d-flex flex-row justify-content-center">
-            <div class="fleet-data-wrapper">
+        
+            <!-- Responsible for thumb gallery swiper slider -->
+            <div *ngIf="imageSilerView==true" class="fleet-data-wrapper {{thumbImagesStatus}}">
                 <!-- large image slider -->
                 <swiper style="--swiper-navigation-color: #fff;--swiper-pagination-color: #fff"
                     [config]="thumbsGalleryConfig" [thumbs]="{ swiper: thumbsSwiper }" class="mySwiper2">
@@ -16,13 +18,19 @@
                 </swiper>
 
             </div>
+            <!-- responsible for single image sections -->
+            <div class="single-image-section {{thumbImagesStatus}}" *ngIf="imageSilerView==false"><img class="img-fluid" *ngFor="let eachImage of thumbGalleryData.thumb_images" src="{{eachImage}}" alt="each image" /></div>
         </div>
         <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
-        <!-- seat map and fleat info butons for modals -->
-        <div class="button-section">
+        <!-- Buttons Handlers -->
+        <div *ngIf="thumbRedirectType==false" class="button-section">
             <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4" mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</button>
             <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
+        <div *ngIf="thumbRedirectType==true" class="button-section">
+            <a  class="me-4" mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</a>
+            <a  mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
+        </div>   
     </div>
 </div>

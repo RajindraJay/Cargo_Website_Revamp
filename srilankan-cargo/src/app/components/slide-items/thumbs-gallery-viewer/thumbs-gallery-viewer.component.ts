@@ -52,7 +52,28 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     modalRef.componentInstance.fleetSeatMap = item;
   }
 
-  ngOnInit(): void {
-    console.log(this.thumbGalleryData)
+
+  /**-----------tabs view controller------*/
+  
+  imageSilerView:any //check current array is slider type or not
+  thumbRedirectType=false;//check whether buttons contains links or not
+  thumbImagesStatus='';
+
+  ngOnInit(): void { 
+    console.log(this.thumbGalleryData.thumb_images.length)
+    if(this.thumbGalleryData.thumb_images.length==0){
+      this.thumbImagesStatus='d-none';
+    }else{
+      if(this.thumbGalleryData.thumb_view_type!='slider'){
+        this.imageSilerView=false;
+      }else{
+        this.imageSilerView=true;
+      }
+    }
+    
+    if(this.thumbGalleryData.thumb_btn_redirect=='on'){
+      this.thumbRedirectType=true;
+    }
+    
   }
 }
