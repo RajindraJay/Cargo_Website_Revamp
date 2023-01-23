@@ -54,6 +54,7 @@ import { ProductCategoriesPgComponent } from './pages/product-categories-pg/prod
 import { ProductsComponent } from './pages/products/products.component';
 import { VerticalMaterialTabComponent } from './components/vertical-material-tab/vertical-material-tab.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
+import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 
 
 @NgModule({
@@ -89,6 +90,7 @@ import { SpecialServicesComponent } from './pages/special-services/special-servi
         ProductsComponent,
         VerticalMaterialTabComponent,
         SpecialServicesComponent,
+        RequestQuoteComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],

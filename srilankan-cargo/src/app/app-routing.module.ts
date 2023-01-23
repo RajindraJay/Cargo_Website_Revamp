@@ -11,6 +11,7 @@ import { OurNetworkPgComponent } from './pages/our-network-pg/our-network-pg.com
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
+import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 
 const routes: Routes = [
@@ -180,6 +181,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Products / Special Services',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:RequestQuoteComponent,
+            path: 'request-quote',
+            data: {
+              title: 'request-quote',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/srilankan-cargo/home'
+                },
+                {
+                  label: 'Products / Request Quote',
                   url: ''
                 }
               ]
