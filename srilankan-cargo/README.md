@@ -30,3 +30,5 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 [Angular Countries Flags](https://www.npmjs.com/package/angular-countries-flags) used on worldwide offices select country section.
 
 [Swiper](https://swiperjs.com/demos) has been used for image sliders.
+
+[SummerNote](https://summernote.org/) use to convert a block of content into html tags.
