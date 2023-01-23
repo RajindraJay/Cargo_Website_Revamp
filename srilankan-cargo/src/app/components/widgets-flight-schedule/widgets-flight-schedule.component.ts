@@ -120,15 +120,28 @@ export class WidgetsFlightScheduleComponent implements OnInit {
    /*---------Date picker handlers----*/
    modelDatePicker:any
 
+   /*------flight schedule button label-----*/
+   findScheduleBtn:any
 
   constructor() {
     this.departure_airports = gettdepartureairports();
   }
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.findScheduleBtn=this.flightScheduleChangeBtnLabel();
+   
+  }
 
   get_arrivalairports(depcode: any) {
     this.arival_airports = getarrivalairports(depcode);
+  }
+
+  flightScheduleChangeBtnLabel(){
+    if(window.innerWidth<1000){
+      return "Find"
+    }else{
+      return "Find Schedule"
+    }
   }
   
 }
