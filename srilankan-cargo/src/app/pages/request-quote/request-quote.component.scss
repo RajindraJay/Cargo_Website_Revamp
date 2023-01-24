@@ -6,7 +6,7 @@ h1{
 }
 .bg{
     background:linear-gradient(0deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), var(--ftbackground-image);
-   
+    //object-fit:contain;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center bottom;
