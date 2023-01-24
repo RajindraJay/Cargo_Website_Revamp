@@ -35,10 +35,11 @@ interface CountryCodes {
   styleUrls: ['./request-quote.component.scss'],
 })
 export class RequestQuoteComponent implements OnInit {
-  bg: string = 'assets/images/header-images/inquiry-bg.jpeg';
-  inqData!: FormGroup;
+  bg: string = 'assets/images/request-quote/request-img.jpg';
+  requestQuoteData!: FormGroup;
   //inqType = new FormControl('');
-  inquiry = new FormControl('', [Validators.required]);
+  requestType = new FormControl('', [Validators.required]);
+  requestBrief=new FormControl('', [Validators.required]);
   organization = new FormControl('', [Validators.required]);
   contactPerson = new FormControl('', [Validators.required]);
   phoneno = new FormControl('', [Validators.required]);
@@ -1300,9 +1301,10 @@ export class RequestQuoteComponent implements OnInit {
   checkedGen: any = '';
 
   ngOnInit(): void {
-    this.inqData = new FormGroup({
+    this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
-      inquiry: this.inquiry,
+      requestType: this.requestType,
+      requestBrief:this.requestBrief,
       organization: this.organization,
       contactPerson: this.contactPerson,
       phoneno: this.phoneno,
