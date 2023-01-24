@@ -1314,7 +1314,6 @@ export class RequestQuoteComponent implements OnInit {
       //'agree' : this.agree
     });
 
-    console.log(this.requestQuoteData)
   }
 
 
