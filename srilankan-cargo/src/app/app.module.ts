@@ -55,6 +55,7 @@ import { ProductsComponent } from './pages/products/products.component';
 import { VerticalMaterialTabComponent } from './components/vertical-material-tab/vertical-material-tab.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
+import {MatCheckboxModule} from '@angular/material/checkbox';
 
 
 @NgModule({
@@ -122,6 +123,7 @@ import { RequestQuoteComponent } from './pages/request-quote/request-quote.compo
         NgbTypeaheadModule,
         NgbDatepickerModule,
         NgbAlertModule,
+        MatCheckboxModule
        
     ]
 })

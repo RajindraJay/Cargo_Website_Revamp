@@ -1310,7 +1310,17 @@ export class RequestQuoteComponent implements OnInit {
       phoneno: this.phoneno,
       countycode: this.countycode,
       email: this.email,
+      terms:new FormControl(false,[Validators.requiredTrue])
       //'agree' : this.agree
     });
+
+    console.log(this.requestQuoteData)
+  }
+
+
+  onSubmit() {
+    if (this.requestQuoteData.valid) {
+      //submit form
+    }
   }
 }
