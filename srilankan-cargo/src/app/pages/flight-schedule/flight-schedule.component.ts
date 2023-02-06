@@ -1,7 +1,10 @@
 import { DecimalPipe } from '@angular/common';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Component, OnInit, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { NgbTypeahead } from '@ng-bootstrap/ng-bootstrap';
+import { valHooks } from 'jquery';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
+import { ContentServices } from 'src/content.service';
 import { Country } from './country';
 import { CountryService } from './country.service';
 import { NgbdSortableHeader, SortEvent } from './sortable.directive';
@@ -86,7 +89,8 @@ export class FlightScheduleComponent implements OnInit {
       'Wisconsin',
       'Wyoming',
     ];
-
+    
+    countries: {dateOfOperation:any;flightNumber:any,flightType:any,flightRegistration:any,depatureAirportCode:any,arrivalAirportCode:any,scheduleTimeOfDepature:any,scheduleTimeOfArrival:any}[]=[];
     /*-----origin dropdown handler-----*/
     modelOrigin:any
     @ViewChild('instance', { static: true }) instanceOrigin:any;
@@ -126,31 +130,91 @@ modelDatePicker:any
 
 
 /*----Flight Schedule table-----*/
-countries$: Observable<Country[]>;
+// countries$: Observable<Country[]>;
+  countries$: Observable<Country[]>;
 	total$: Observable<number>;
 
   @ViewChildren(NgbdSortableHeader) headers!: QueryList<NgbdSortableHeader>;
 
-  constructor(public service: CountryService) { 
+    /*------API Flight Data----*/
+    flightdata: any = {
+      depatureAiport: 'CMB',
+      arrivalAirport: 'MEL',
+      date: '2023-01-30'
+    };
+    
+  constructor(public service: CountryService,private contentService: ContentServices,private http: HttpClient) { 
     this.countries$ = service.countries$;
 		this.total$ = service.total$;
   }
 
+  // ngOnInit(): void {
+  //   let tkn: any;
+  
+  //   this.contentService.getAPIToken().subscribe(res => {
+  //     tkn = res;
+  //   });
+  //   console.log(tkn);
+  // }
 
-  onSort({ column, direction }: SortEvent) {
-		// resetting other headers
-		this.headers.forEach((header) => {
-			if (header.sortable !== column) {
-				header.direction = '';
-			}
-		});
+  
 
-		this.service.sortColumn = column;
-		this.service.sortDirection = direction;
-	}
-
-  ngOnInit(): void {
-
+  async ngOnInit(): Promise<void> {
+    let tkn: string;
+  
+    tkn = await this.contentService.getAPIToken().toPromise().then(res => res['token']);
+    
+    this.contentService.testToken(this.flightdata,tkn).subscribe((result)=>{
+          this.countries=result.map((val: { dateOfOperation:any;flightNumber:any;flightType:any;flightRegistration:any;depatureAirportCode:any;arrivalAirportCode:any;scheduleTimeOfDepature:any;scheduleTimeOfArrival:any;}) => ({dateOfOperation:val.dateOfOperation,flightNumber:val.flightNumber,flightType:val.flightType,flightRegistration:val.flightRegistration,depatureAirportCode:val.depatureAirportCode,arrivalAirportCode:val.arrivalAirportCode,scheduleTimeOfDepature:val.scheduleTimeOfDepature,scheduleTimeOfArrival:val.scheduleTimeOfArrival}));
+          console.log(result);
+          console.log(this.countries);
+        })
+    console.log(tkn);
   }
 
+
+  // onSort({ column, direction }: SortEvent) {
+	// 	// resetting other headers
+	// 	this.headers.forEach((header) => {
+	// 		if (header.sortable !== column) {
+	// 			header.direction = '';
+	// 		}
+	// 	});
+
+	// 	this.service.sortColumn = column;
+	// 	this.service.sortDirection = direction;
+	// }
+
+  // async  ngOnInit(): void {
+  //   // this.contentService.getFlightShedule(this.flightdata).subscribe((result)=>{
+  //   //   this.countries=result.map((val: { dateOfOperation:any;flightNumber:any;flightType:any;flightRegistration:any;depatureAirportCode:any;arrivalAirportCode:any;scheduleTimeOfDepature:any;scheduleTimeOfArrival:any;}) => ({dateOfOperation:val.dateOfOperation,flightNumber:val.flightNumber,flightType:val.flightType,flightRegistration:val.flightRegistration,depatureAirportCode:val.depatureAirportCode,arrivalAirportCode:val.arrivalAirportCode,scheduleTimeOfDepature:val.scheduleTimeOfDepature,scheduleTimeOfArrival:val.scheduleTimeOfArrival}));
+  //   //   console.log(result);
+  //   //   console.log(this.countries);
+  //   // })
+
+  //   // this.contentService.getAPIToken.sub
+  //   // this.contentService.testToken(this.flightdata).subscribe((res)=>{     
+
+  //   //   console.log(res);
+  //   // })
+  //   let tkn: string;
+  //   tkn = await this.contentService.getAPIToken().toPromise().then(res => res['token']);
+
+  //   console.log(tkn);
+  // }
+
+  
+
 }
+//countries: {FLTID:any,ACTYP:any,AC:any,DEPSTN:any,ARRSTN:any,STD:any,STA:any}[]=[];
+// this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
+//data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);
+//Date, Flight No, Aircraft Type, Aircraft Registration No, Departure, Arrival, STD, STA
+// this.countries=result.map((val: { FLTID:any;ACTYP:any;AC:any;DEPSTN:any;ARRSTN:any;STD:any;STA:any;}) => ({FLTID:val.FLTID,ACTYP:val.ACTYP,AC:val.AC,DEPSTN:val.DEPSTN,ARRSTN:val.ARRSTN,STD:val.STD,STA:val.STA}));
+
+
+ // this.contentService.getFlightShedule(this.flightdata).subscribe((result)=>{
+    //   this.countries=result.map((val: { dateOfOperation:any;flightNumber:any;flightType:any;flightRegistration:any;depatureAirportCode:any;arrivalAirportCode:any;scheduleTimeOfDepature:any;scheduleTimeOfArrival:any;}) => ({dateOfOperation:val.dateOfOperation,flightNumber:val.flightNumber,flightType:val.flightType,flightRegistration:val.flightRegistration,depatureAirportCode:val.depatureAirportCode,arrivalAirportCode:val.arrivalAirportCode,scheduleTimeOfDepature:val.scheduleTimeOfDepature,scheduleTimeOfArrival:val.scheduleTimeOfArrival}));
+    //   console.log(result);
+    //   console.log(this.countries);
+    // })
