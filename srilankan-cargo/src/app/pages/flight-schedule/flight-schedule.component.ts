@@ -145,7 +145,7 @@ export class FlightScheduleComponent implements OnInit {
     date: '2023-01-30'
   };
 
-  constructor(public service: CountryService, private contentService: ContentServices, private http: HttpClient, private jwtHelper: JwtHelperService) {
+  constructor(public service: CountryService, private contentService: ContentServices, private http: HttpClient) {
     this.countries$ = service.countries$;
     this.total$ = service.total$;
   }
