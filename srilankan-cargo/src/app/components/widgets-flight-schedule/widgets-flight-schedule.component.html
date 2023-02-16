@@ -1,4 +1,4 @@
-<div  class="flight-scadule-outerFrame">
+<div class="flight-scadule-outerFrame">
   <div class="booking-widget-schedule-section">
     <div class="container">
       <div class="row">
@@ -23,9 +23,57 @@
     <div class="row p-2">
       <div class="col-md-12">
         <div class="row d-flex align-items-center flight-schedule-section">
-          <div class="col-md-2"><h3 class="m-0">{{data[0].shedule_title}}</h3></div>
-           <div class="col-md-10 p-3">
-            <div class="row d-flex justify-content-evenly align-items-center">
+          <div class="col-md-2">
+            <h3 class="m-0">{{data[0].shedule_title}}</h3>
+          </div>
+          <div class="col-md-10 p-3">
+            <!-- Find schedule -->
+            <div class="container">
+              <div class="row">
+                <div class="col-md-10 schedule-search-bar">
+                  <div class="row">
+                    <div class="col-md-4 col-12">
+                      <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelOrigin"
+                        [ngbTypeahead]="searchOrigin" (focus)="originFocus$.next($any($event).target.value)"
+                        (click)="originClick$.next($any($event).target.value)" #instance="ngbTypeahead"
+                        placeholder="Select Origin" />
+  
+                      <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
+                    </div>
+                    <div class="col-md-4 col-12">
+                      <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelDestination"
+                        [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
+                        (click)="destinationClick$.next($any($event).target.value)" #instance="ngbTypeahead"
+                        placeholder="Select Destination" />
+  
+                      <!-- <pre>Model: {{ modelDestination | json }}</pre> -->
+                    </div>
+                    <div style="height: 33px;" class="col-md-4 col-12">
+                      <div class="d-flex">
+                        <input
+                        class="form-control date-input-field"
+                        placeholder="yyyy-mm-dd"
+                        name="dp"
+                        [(ngModel)]="modelDatePicker"
+                        ngbDatepicker
+                        #d="ngbDatepicker"
+                        (click)="d.toggle()"
+                      />
+                      <!-- <button
+                        class="btn btn-outline-secondary bi bi-calendar3 ms-2"
+                        (click)="d.toggle()"
+                        type="button"
+                      ></button> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-2 d-flex justify-content-end">
+                  <button  class="form-control find-schedule-btn mt-0" mat-raised-button>{{findScheduleBtn}}</button>
+                </div>
+              </div>
+            </div>
+            <!-- <div class="row d-flex justify-content-evenly align-items-center">
               <div class="col-md-3">
                 <select
                   class="form-select"
@@ -55,7 +103,7 @@
               <div class="col-md-3 d-flex justify-content-end">
                 <button mat-raised-button>{{data[0].shedule_btnTxt}}</button>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
       </div>

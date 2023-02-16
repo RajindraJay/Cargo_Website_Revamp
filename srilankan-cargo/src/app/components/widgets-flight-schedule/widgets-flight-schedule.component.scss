@@ -70,10 +70,14 @@ $dark-blue: #153d8a;
     color: $dark-blue;
   }
 
-  button {
+  .find-schedule-btn {
     background-color: $light-blue;
     color: white;
     width: 100%;
+  }
+
+  .date-input-field{
+    margin-bottom: 0 !important;
   }
 
   /*----Change the appearance Of placeholder of DATE Selector----*/
@@ -96,6 +100,16 @@ $dark-blue: #153d8a;
   
 }
 
+
+@media (max-width:768px) {
+ .flight-schedule-section{
+  h3{
+    margin-top: 0.2rem;
+  }
+  
+ }
+}
+
 @media (min-width: 426px) {
   .widget-body-mobile {
     display: none;
@@ -112,6 +126,9 @@ $dark-blue: #153d8a;
   .form-select,
   .form-control {
     margin-bottom: 1rem !important;
+  }
+  .find-schedule-btn{
+    margin-top: 0.5rem !important;
   }
 }
 
