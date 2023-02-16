@@ -394,7 +394,7 @@ export class HomeComponent implements OnInit {
       this.our_network = JSON.parse(result[5].subComponent);
       this.worldwide_office_countries= JSON.parse(result[6].subComponent);
       this.worldwide_office_branches=JSON.parse(result[7].subComponent);
-      // this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
+      this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
       // console.log( this.dataFromAPI);
     });
   }
