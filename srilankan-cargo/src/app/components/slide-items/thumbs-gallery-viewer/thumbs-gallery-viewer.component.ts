@@ -20,12 +20,12 @@ import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.compo
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
 @Component({
-  selector: 'app-ourfleet-thumbs-gallery',
-  templateUrl: './ourfleet-thumbs-gallery.component.html',
-  styleUrls: ['./ourfleet-thumbs-gallery.component.scss'],
+  selector: 'app-thumbs-gallery-viewer',
+  templateUrl: './thumbs-gallery-viewer.component.html',
+  styleUrls: ['./thumbs-gallery-viewer.component.scss'],
   encapsulation: ViewEncapsulation.None,
 })
-export class OurfleetThumbsGalleryComponent implements OnInit {
+export class ThumbsGalleryViewerComponent implements OnInit {
   @Input() thumbGalleryData: any;
 
   //control the thumb events
@@ -52,6 +52,28 @@ export class OurfleetThumbsGalleryComponent implements OnInit {
     modalRef.componentInstance.fleetSeatMap = item;
   }
 
-  ngOnInit(): void {
+
+  /**-----------tabs view controller------*/
+  
+  imageSilerView:any //check current array is slider type or not
+  thumbRedirectType=false;//check whether buttons contains links or not
+  thumbImagesStatus='';
+
+  ngOnInit(): void { 
+    console.log(this.thumbGalleryData.thumb_images.length)
+    if(this.thumbGalleryData.thumb_images.length==0){
+      this.thumbImagesStatus='d-none';
+    }else{
+      if(this.thumbGalleryData.thumb_view_type!='slider'){
+        this.imageSilerView=false;
+      }else{
+        this.imageSilerView=true;
+      }
+    }
+    
+    if(this.thumbGalleryData.thumb_btn_redirect=='on'){
+      this.thumbRedirectType=true;
+    }
+    
   }
 }

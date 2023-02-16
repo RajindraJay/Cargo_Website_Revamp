@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { OurfleetThumbsGalleryComponent } from './ourfleet-thumbs-gallery.component';
+import { OurfleetThumbsGalleryComponent } from './thumbs-gallery-viewer.component';
 
 describe('OurfleetThumbsGalleryComponent', () => {
   let component: OurfleetThumbsGalleryComponent;
