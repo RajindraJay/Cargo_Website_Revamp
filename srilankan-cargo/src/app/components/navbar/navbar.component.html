@@ -21,17 +21,17 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li>
-                              <a [routerLink]="['/srilankan-cargo/home']">Home</a>
+                              <a [routerLink]="['/home']">Home</a>
                            </li>
                            <li>
                               <a>About Us</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/our-network']">Our network</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/flight-schedule']">Flight schedule</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/our-fleet']">Fleet</a></li>
+                                 <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
+                                 <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
+                                 <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
+                                 <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
                                  <li><a [routerLink]="['#']">ULDs</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/news-highlights']">News highlights</a></li>
+                                 <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
                                  <li><a [routerLink]="['#']">GSA advertisements</a></li>
                               </ul>
                            </li>
@@ -39,9 +39,9 @@
                               <!-- request-quote -->
                               <a>Products</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/srilankan-cargo/products/product-categories']">Product categories</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/products/special-services']">Special Services</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/products/request-quote']">Request a quote</a></li>
+                                 <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
+                                 <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
+                                 <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
                               </ul>
                            </li>
                            <li>
@@ -116,14 +116,14 @@
 
             <ul>
                <li [class.active]="showHomeDropdown">
-                  <a [routerLink]="['/srilankan-cargo/home']" (click)="homeDropdown()">Home</a>
+                  <a [routerLink]="['/home']" (click)="homeDropdown()">Home</a>
 
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
-                     <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
                      <li><a [routerLink]="['/courses-list']">Our network</a></li>
                      <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
                      <li><a [routerLink]="['/course-details']">Fleet</a></li>

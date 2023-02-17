@@ -17,12 +17,12 @@ import { SpecialServicesComponent } from './pages/special-services/special-servi
 const routes: Routes = [
   {
     path:'',
-    redirectTo:'/srilankan-cargo/home',
+    redirectTo:'/home',
     pathMatch:'full'
   },
   {
     component:MasterPageComponent,
-    path:'srilankan-cargo',
+    path:'',
     children:[
       {
         component:HomeComponent,
@@ -40,7 +40,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: 'home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
@@ -57,11 +57,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'our story',
@@ -78,11 +78,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'Our Fleet',
@@ -99,11 +99,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'Our Network',
@@ -120,7 +120,7 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label:'Flight Schedule',
@@ -137,7 +137,7 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label:'News Hightlights',
@@ -160,7 +160,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Product Categories',
@@ -177,7 +177,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Special Services',
@@ -194,7 +194,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Request Quote',
