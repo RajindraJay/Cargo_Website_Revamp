@@ -56,6 +56,7 @@ import { VerticalMaterialTabComponent } from './components/vertical-material-tab
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import {MatCheckboxModule} from '@angular/material/checkbox';
+import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 
 
 @NgModule({
@@ -92,6 +93,7 @@ import {MatCheckboxModule} from '@angular/material/checkbox';
         VerticalMaterialTabComponent,
         SpecialServicesComponent,
         RequestQuoteComponent,
+        CargoCenterComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
