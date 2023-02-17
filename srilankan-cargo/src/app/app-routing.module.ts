@@ -3,7 +3,9 @@ import { RouterModule, Routes } from '@angular/router';
 import { MasterPageComponent } from './master-page/master-page.component';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
+import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
+import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 import { HomeComponent } from './pages/home/home.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
@@ -198,6 +200,29 @@ const routes: Routes = [
                 },
                 {
                   label: 'Products / Request Quote',
+                  url: ''
+                }
+              ]
+            },
+          }
+        ]
+      },
+      {
+        component:GroundHandlingComponent,
+        path:'ground-handling',
+        children:[
+          {
+            component:CargoCenterComponent,
+            path: 'cargo-center',
+            data: {
+              title: 'Cargo Center',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Cargo Center',
                   url: ''
                 }
               ]
