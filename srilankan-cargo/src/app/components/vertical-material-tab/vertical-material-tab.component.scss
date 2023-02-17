@@ -2,7 +2,7 @@ $light-blue:#0088DD;
 $dark-blue:#153D8A;
 
 
- /*-------change the angular tab view into verticle-----*/
+ /*-------change the angular tab view into vertical-----*/
  :host ::ng-deep mat-ink-bar {
   display: none;
 }
@@ -19,7 +19,7 @@ $dark-blue:#153D8A;
 // }
 
 @media (min-width:768px) {
- 
+
 :host {
   display: flex;
   flex-direction: column;
@@ -28,6 +28,7 @@ $dark-blue:#153D8A;
 
 :host ::ng-deep .mat-tab-labels {
   flex-direction: column;
+
 }
 
 :host ::ng-deep .mat-tab-body-content{
@@ -61,7 +62,8 @@ mat-tab-body {
 
 :host ::ng-deep.mat-tab-label {
   border-right: 1px solid gray;
- 
+  justify-content: left;
+
   /* background-color: lightgray; */
 }
 
