@@ -24,11 +24,11 @@
         <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
         <!-- Buttons Handlers -->
-        <div *ngIf="thumbRedirectType==false" class="button-section">
+        <div *ngIf="thumbRedirectType==false" class="button-section {{thumbGalleryData.button_visibility}}">
             <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4" mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</button>
             <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
-        <div *ngIf="thumbRedirectType==true" class="button-section">
+        <div *ngIf="thumbRedirectType==true" class="button-section {{thumbGalleryData.button_visibility}}">
             <a  class="me-4" mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</a>
             <a  mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
         </div>   
