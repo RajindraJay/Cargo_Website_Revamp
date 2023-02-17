@@ -57,6 +57,7 @@ import { SpecialServicesComponent } from './pages/special-services/special-servi
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import {MatCheckboxModule} from '@angular/material/checkbox';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
+import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 
 
 @NgModule({
@@ -94,6 +95,7 @@ import { CargoCenterComponent } from './pages/cargo-center/cargo-center.componen
         SpecialServicesComponent,
         RequestQuoteComponent,
         CargoCenterComponent,
+        GroundHandlingComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
