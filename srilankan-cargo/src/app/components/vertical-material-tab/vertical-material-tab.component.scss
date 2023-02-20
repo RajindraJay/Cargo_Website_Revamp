@@ -73,6 +73,7 @@ mat-tab-body {
 :host ::ng-deep.mat-tab-label {
   border-right: 1px solid gray;
   justify-content: left;
+  min-width: 200px !important;
 
   /* background-color: lightgray; */
 }
