@@ -58,6 +58,7 @@ import { RequestQuoteComponent } from './pages/request-quote/request-quote.compo
 import {MatCheckboxModule} from '@angular/material/checkbox';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
 
 
 @NgModule({
@@ -96,6 +97,7 @@ import { GroundHandlingComponent } from './pages/ground-handling/ground-handling
         RequestQuoteComponent,
         CargoCenterComponent,
         GroundHandlingComponent,
+        HandlingReliabilityComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
