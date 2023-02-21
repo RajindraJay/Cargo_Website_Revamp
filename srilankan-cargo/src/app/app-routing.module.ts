@@ -6,6 +6,7 @@ import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
 import { HomeComponent } from './pages/home/home.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
@@ -223,6 +224,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Ground Handling / Cargo Center',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:HandlingReliabilityComponent,
+            path: 'handling-reliability',
+            data: {
+              title: 'Handling Reliability',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Handling Reliability',
                   url: ''
                 }
               ]

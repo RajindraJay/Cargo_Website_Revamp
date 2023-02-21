@@ -6,7 +6,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./ground-handling.component.scss']
 })
 export class GroundHandlingComponent implements OnInit {
-
+ 
   constructor() { }
 
   ngOnInit(): void {
