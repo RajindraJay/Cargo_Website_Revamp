@@ -1,0 +1,29 @@
+.table-frame{
+    .shipment-table{
+        .shipment-header{
+            background-color: #CCE7F8;
+            border-bottom: 1px solid lightgray; 
+            
+            tbody{
+                border-radius: 15px; 
+                .left-col{
+                    border-top: 1px solid lightgray;
+                    border-bottom: 1px solid lightgray;
+                    border-right: 1px solid lightgray;
+                }
+                .common-col{
+                    border: 1px solid lightgray;
+                }
+            
+                .right-col{
+                    border-top: 1px solid lightgray;
+                    border-bottom: 1px solid lightgray;
+                    border-left: 1px solid lightgray;
+                }
+             }
+            
+        }
+        border-radius: 15px;
+    }
+}
+
