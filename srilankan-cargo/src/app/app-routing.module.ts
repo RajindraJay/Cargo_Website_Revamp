@@ -4,6 +4,7 @@ import { MasterPageComponent } from './master-page/master-page.component';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
+import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
@@ -241,6 +242,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Ground Handling / Handling Reliability',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:FacilitiesComponent,
+            path: 'facilities',
+            data: {
+              title: 'Facilities',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Facilities',
                   url: ''
                 }
               ]
