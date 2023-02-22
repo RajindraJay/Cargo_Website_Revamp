@@ -59,6 +59,7 @@ import {MatCheckboxModule} from '@angular/material/checkbox';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
+import { HandlingReliabilityTableComponent } from './pages/handling-reliability/handling-reliability-table/handling-reliability-table.component';
 
 
 @NgModule({
@@ -98,6 +99,7 @@ import { HandlingReliabilityComponent } from './pages/handling-reliability/handl
         CargoCenterComponent,
         GroundHandlingComponent,
         HandlingReliabilityComponent,
+        HandlingReliabilityTableComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
