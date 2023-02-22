@@ -17,6 +17,8 @@ export class HandlingReliabilityComponent implements OnInit {
         banner_image: 'assets/images/cargo-center/product-banner.jpg',
       },
     ];
+
+   
   
 
   constructor() { }
