@@ -1,0 +1,15 @@
+$light-blue:#0088DD;
+$dark-blue:#153D8A;
+.information-details-facilities-section{
+    .information-details{
+        h3{
+            color: $dark-blue;
+            font-weight: 600;
+        }
+        .left-col{
+            p{
+                font-weight: 700;
+            }
+        }
+    }
+}
