@@ -11,7 +11,9 @@
 
 <!-- Information and facilities section -->
 <div class="container">
+
     <div class="information-details-facilities-section">
+         <!-- Airport Information Section -->
         <div class="information-details">
             <h3>Bandaranaike International Airport Information & Facilities</h3>
             <div class="row col-md-4 col-sm-5 col-6">
@@ -31,7 +33,20 @@
                 </div>
             </div>
         </div>
+        <!-- Airport Facilities Section -->
+        <div class="facilities-section mt-4 p-2">
+            <h3>Airport Facilities</h3> 
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+            <div class="container">
+                <div class="row d-flex justify-content-around">
+                    <div *ngFor="let facility of airportFacilities" class="col-md-3 facility-frame p-1 m-3">
+                        <div class="logo-section d-flex justify-content-center m-2"><i class="{{facility.icon_type}}"></i></div>
+                        <h4>{{facility.facilitiy_title}}</h4>
+                        <p [innerHTML]="facility.facility_desc"></p>
+                    </div>
+                </div>
+            </div>
 
-
+        </div>      
     </div>
 </div>
