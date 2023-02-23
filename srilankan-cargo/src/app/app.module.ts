@@ -62,6 +62,7 @@ import { HandlingReliabilityComponent } from './pages/handling-reliability/handl
 import { HandlingReliabilityTableComponent } from './pages/handling-reliability/handling-reliability-table/handling-reliability-table.component';
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
+import { ChargesComponent } from './pages/charges/charges.component';
 
 
 @NgModule({
@@ -104,6 +105,7 @@ import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facili
         HandlingReliabilityTableComponent,
         FacilitiesComponent,
         FacilitiesTabComponent,
+        ChargesComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],
