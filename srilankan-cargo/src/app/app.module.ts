@@ -61,6 +61,7 @@ import { GroundHandlingComponent } from './pages/ground-handling/ground-handling
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
 import { HandlingReliabilityTableComponent } from './pages/handling-reliability/handling-reliability-table/handling-reliability-table.component';
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
+import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
 
 
 @NgModule({
@@ -102,6 +103,7 @@ import { FacilitiesComponent } from './pages/facilities/facilities.component';
         HandlingReliabilityComponent,
         HandlingReliabilityTableComponent,
         FacilitiesComponent,
+        FacilitiesTabComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],

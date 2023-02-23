@@ -1,0 +1,78 @@
+$light-blue: #0088dd;
+$dark-blue: #153d8a;
+
+/*-------change the angular tab view into vertical-----*/
+:host ::ng-deep mat-ink-bar {
+    display: none;
+}
+
+/* Styles for the active tab label */
+:host ::ng-deep mat-tab-label.mat-tab-label-active {
+    background-color: transparent;
+    color: $light-blue;
+    border-bottom: 2px solid $light-blue;
+}
+
+/*----Airport contact details--------*/
+.contact-box {
+    background-color: #f8f8f8;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+    min-height: 100px;
+    .contact-type{
+        font-weight: 700;
+    }
+    p{
+        color: grey;
+        font-weight: 500;
+    }
+}
+
+@media (min-width: 768px) {
+    :host {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    :host ::ng-deep .mat-tab-labels {
+        flex-direction: column;
+    }
+
+    :host ::ng-deep .mat-tab-body-content {
+        overflow-x: hidden !important;
+    }
+
+    mat-tab-group {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: row;
+    }
+
+    :host ::ng-deep .mat-tab-body-wrapper {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    mat-tab-body {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    :host ::ng-deep.mat-tab-label.mat-tab-label-active {
+        background-color: transparent;
+        color: $light-blue;
+        border-right: 2px solid $light-blue;
+        border-bottom: none;
+    }
+
+    :host ::ng-deep.mat-tab-label {
+        border-right: 1px solid gray;
+        justify-content: left;
+        min-width: 200px !important;
+
+        /* background-color: lightgray; */
+    }
+}

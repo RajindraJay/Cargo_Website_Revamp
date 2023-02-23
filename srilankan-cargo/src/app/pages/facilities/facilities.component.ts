@@ -57,6 +57,42 @@ export class FacilitiesComponent implements OnInit {
       }
     ]
 
+    /**--------facilities related contact nubers----- */
+    facilitiesContact=[
+      {
+        id:"1",
+        label:"Customer Support Unit ( 24 Hrs Operation)",
+        tel:['019733 3222'],
+        fax:['+94(0) 112252812','+94(0) 112253150'],
+        email:['slcdgc@slt.lk'],
+        web:['www.daph.gov.lk']
+      },
+      {
+        id:"2",
+        label:"Dangerous Goods Handling Unit",
+        tel:['019733 3222'],
+        fax:['+94(0) 112252812','+94(0) 112253150'],
+        email:['slcdgc@slt.lk'],
+        web:['www.daph.gov.lk']
+      },
+      {
+        id:"3",
+        label:"Department of Agriculture of Srilanka",
+        tel:['019733 3222'],
+        fax:['+94(0) 112252812','+94(0) 112253150'],
+        email:['slcdgc@slt.lk'],
+        web:['www.daph.gov.lk']
+      },
+      {
+        id:"4",
+        label:"Department of Animal production & Health Of Srilanka",
+        tel:['019733 3222'],
+        fax:['+94(0) 112252812','+94(0) 112253150'],
+        email:['slcdgc@slt.lk'],
+        web:['www.daph.gov.lk']
+      }
+    ]
+
 
   constructor() { }
 

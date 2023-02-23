@@ -99,7 +99,7 @@ export class OurFleetComponent implements OnInit {
         'assets/images/our-fleet/fleet-images/flight-9.jpg',
       ],
       thumb_btn_one_label:'Seat Map',
-      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf',
+      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf', 
       thumb_btn_one_redirectLink:'',
       thumb_btn_two_label:'Fleat info',
       thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
