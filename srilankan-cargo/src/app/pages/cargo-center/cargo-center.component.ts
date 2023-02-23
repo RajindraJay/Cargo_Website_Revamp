@@ -25,7 +25,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Exports',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -44,7 +43,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Regular Approvals',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -63,7 +61,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Special Handling Cargo',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -82,7 +79,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'e-AWB',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -101,7 +97,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Packing',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -120,7 +115,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -139,7 +133,6 @@ export class CargoCenterComponent implements OnInit {
         thumb_view_type:"",
         thumb_btn_redirect:"on",
         thumb_title: 'Charges',
-        thumb_images_visibility:'',
         thumb_images: [
 
         ],
@@ -163,7 +156,6 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Imports',
-      thumb_images_visibility:'',
       thumb_images: [
 
       ],
@@ -182,7 +174,6 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Required Documents',
-      thumb_images_visibility:'',
       thumb_images: [
 
       ],
@@ -201,7 +192,6 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Contact Details',
-      thumb_images_visibility:'',
       thumb_images: [
 
       ],
@@ -220,7 +210,6 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Exports',
-      thumb_images_visibility:'',
       thumb_images: [
 
       ],
