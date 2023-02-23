@@ -21,38 +21,38 @@ export class FacilitiesComponent implements OnInit {
     airportFacilities=[
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
+        icon_type:'fas fa-warehouse fa-2x',
         facilitiy_title:'Warehouse Space',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        icon_type:'fas fa-snowflake fa-2x',
+        facilitiy_title:'Cold Storage',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        icon_type:'fas fa-paw fa-2x',
+        facilitiy_title:'Animal Holding Room',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        icon_type:'fas fa-radiation fa-2x',
+        facilitiy_title:'Radio Active Room',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        icon_type:'far fa-gem fa-2x',
+        facilitiy_title:'Valuable Cargo Storage',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
         id:'1',
-        icon_type:'fa-solid fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        icon_type:'far fa-lightbulb fa-2x',
+        facilitiy_title:'Vulnerable Cargo Storage',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       }
     ]
