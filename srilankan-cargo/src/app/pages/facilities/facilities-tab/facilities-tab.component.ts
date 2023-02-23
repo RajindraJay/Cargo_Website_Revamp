@@ -6,11 +6,15 @@ import { Component, Input, OnInit } from '@angular/core';
   styleUrls: ['./facilities-tab.component.scss']
 })
 export class FacilitiesTabComponent implements OnInit {
+  //facility contact details
   @Input() facilityContacts:any;
+
+  
 
   constructor() { }
 
   ngOnInit(): void {
+    
   }
 
 }

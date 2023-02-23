@@ -9,10 +9,10 @@
                 <div class="col-md-5 m-1 p-3 contact-box col-tele d-flex flex-column align-items-center">
                     <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
                     <h3 class="contact-type small">Telephone</h3>
-                    <div class="d-flex flex-column align-items-center">
-                        <p style="font-size:x-small;">+94(0) 112252812 ( DC CARGO 0800-1700HRS)</p>
-                        <p style="font-size:x-small;">+94(0) 112253150 ( 24HRS OPERATION)</p>
-                    </div>
+                    <div *ngFor="let teleNum of facility.tel" class="d-flex flex-column align-items-center">
+                        <p  style="font-size:x-small;">{{facility.tel.length}}</p>
+                        
+                    </div>l
                 </div>
                 <div class="col-md-5 m-1 p-3 contact-box col-email d-flex flex-column align-items-center">
                     <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>

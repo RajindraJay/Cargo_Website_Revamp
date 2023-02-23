@@ -70,7 +70,7 @@ export class FacilitiesComponent implements OnInit {
       {
         id:"2",
         label:"Dangerous Goods Handling Unit",
-        tel:['019733 3222'],
+        tel:['019733 3222','019733 3222'],
         fax:['+94(0) 112252812','+94(0) 112253150'],
         email:['slcdgc@slt.lk'],
         web:['www.daph.gov.lk']
