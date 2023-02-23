@@ -63,34 +63,51 @@ export class FacilitiesComponent implements OnInit {
         id:"1",
         label:"Customer Support Unit ( 24 Hrs Operation)",
         tel:['019733 3222'],
-        fax:['+94(0) 112252812','+94(0) 112253150'],
-        email:['slcdgc@slt.lk'],
-        web:['www.daph.gov.lk']
+        tel_visibility:'',
+        fax:['019733 5268'],
+        fax_visibility:'',
+        email:['customersupportunit@srilankan.com'],
+        email_visibility:'',
+        web:[''],
+        web_visibility:'d-none',
       },
       {
-        id:"2",
+        id:"1",
         label:"Dangerous Goods Handling Unit",
-        tel:['019733 3222','019733 3222'],
-        fax:['+94(0) 112252812','+94(0) 112253150'],
-        email:['slcdgc@slt.lk'],
-        web:['www.daph.gov.lk']
+        tel:['019733 2455'],
+        tel_visibility:'',
+        fax:['019733 5268'],
+        fax_visibility:'',
+        email:['cargodg@srilankan.com'],
+        email_visibility:'',
+        web:[''],
+        web_visibility:'d-none',
       },
       {
-        id:"3",
-        label:"Department of Agriculture of Srilanka",
+        id:"1",
+        label:"Dept. of Agriculture of Srilanka",
         tel:['019733 3222'],
+        tel_visibility:'',
         fax:['+94(0) 112252812','+94(0) 112253150'],
+        fax_visibility:'',
         email:['slcdgc@slt.lk'],
-        web:['www.daph.gov.lk']
+        email_visibility:'',
+        web:['www.daph.gov.lk'],
+        web_visibility:'',
       },
       {
-        id:"4",
-        label:"Department of Animal production & Health Of Srilanka",
+        id:"1",
+        label:"Dept. of Animal production & Health Of Srilanka",
         tel:['019733 3222'],
+        tel_visibility:'',
         fax:['+94(0) 112252812','+94(0) 112253150'],
+        fax_visibility:'',
         email:['slcdgc@slt.lk'],
-        web:['www.daph.gov.lk']
-      }
+        email_visibility:'',
+        web:['www.daph.gov.lk'],
+        web_visibility:'',
+      },
+      
     ]
 
 
