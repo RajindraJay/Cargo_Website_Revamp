@@ -9,5 +9,22 @@
     </div>
 </div>
 <!-- Cargo Charges Tab section -->
+<div class="container mb-4">
+    <mat-tab-group [@.disabled]="true">
+      <mat-tab *ngFor="let item of cargoCharges_Tab">
+        <ng-template mat-tab-label>
+          {{item.tab_label}}
+        </ng-template>
+       <!-- PDF Gallery------------------>
+        <div class="container">
+            <pdf-viewer [src]="item.pdf_url" [render-text]="true" [original-size]="false"
+            class="pdfViewer {{item.pdf_visibility}}"></pdf-viewer>
+
+            <div class="mt-2" [innerHTML]="item.content"></div>
+           
+        </div>
+      </mat-tab>
+    </mat-tab-group>   
+  </div>
 
 
