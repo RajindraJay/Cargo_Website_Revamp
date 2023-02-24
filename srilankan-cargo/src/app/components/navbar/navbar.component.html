@@ -128,11 +128,11 @@
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
                      <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
-                     <li><a [routerLink]="['/courses-list']">Our network</a></li>
-                     <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
-                     <li><a [routerLink]="['/course-details']">Fleet</a></li>
+                     <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
+                     <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
+                     <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
                      <li><a [routerLink]="['/course-details']">ULDs</a></li>
-                     <li><a [routerLink]="['/course-details']">News highlights</a></li>
+                     <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
                      <li><a [routerLink]="['/course-details']">GSA advertisements</a></li>
                   </ul>
                </li>
@@ -141,18 +141,18 @@
 
                   <a (click)="blogDropdown()">Products</a>
                   <ul class="sub-menu" [class.active]="showBlogDropdown">
-                     <li><a [routerLink]="['/blog']">Product categories</a></li>
-                     <li><a [routerLink]="['/blog-details']">Special Services</a></li>
-                     <li><a [routerLink]="['/blog']">Request a quote</a></li>
+                     <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
+                     <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
+                     <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
                   </ul>
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showPagesDropdown">
                   <a (click)="pagesDropDown()">Ground Handling</a>
                   <ul class="sub-menu" [class.active]="showPagesDropdown">
-                     <li><a [routerLink]="['/about']">cargo center</a></li>
-                     <li><a [routerLink]="['/instructor']">cargo center</a></li>
-                     <li><a [routerLink]="['/instructor-details']">handling reliability</a></li>
+                     <li><a [routerLink]="['/ground-handling/cargo-center']">cargo center</a></li>
+                     <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
+                     <li><a [routerLink]="['/ground-handling/handling-reliability']">handling reliability</a></li>
                      <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
                      <li><a [routerLink]="['/cart']">statistics</a></li>
                   </ul>
