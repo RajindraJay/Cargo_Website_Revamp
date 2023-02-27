@@ -106,11 +106,24 @@ $dark-blue: #153d8a;
       opacity: 1;
     }
   }
+
+  .single-image-section{
+    width: 500px;
+    img{
+      border-radius: 15px;
+    }
+  }
+
+  .flight-context{
+    padding: 0 2rem;
+  }
+
+
   .button-section {
     display: flex;
     justify-content: end;
     margin-bottom: 2rem;
-    button {
+    button,a {
       background-color: $light-blue;
       color: white;
       font-weight: 400;

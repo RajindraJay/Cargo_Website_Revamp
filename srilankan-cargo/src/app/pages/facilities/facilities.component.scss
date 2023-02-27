@@ -1,0 +1,46 @@
+$light-blue: #0088dd;
+$dark-blue: #153d8a;
+.information-details-facilities-section {
+    .information-details {
+        h3 {
+            color: $dark-blue;
+            font-weight: 600;
+        }
+        .left-col {
+            p {
+                font-weight: 700;
+            }
+        }
+    }
+
+    .facilities-section {
+        background-color: #FAFAFA;
+        border-radius: 15px;
+        h3 {
+            color: $dark-blue;
+            font-weight: 600;
+        }
+        .facility-frame{
+            background-color: #F2F2F2;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+            border-radius: 15px;
+            h4 {
+                color:black;
+                font-weight: 600;
+                text-align: center;
+            }
+            p{
+                text-align: center;
+            }
+            
+        }
+       
+    }
+    .cargo-contact-section{
+        background-color: #fafafa;
+        border-radius: 15px;
+       
+    }
+
+
+}

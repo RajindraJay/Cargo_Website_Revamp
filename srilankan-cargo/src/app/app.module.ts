@@ -35,7 +35,7 @@ import {NgDynamicBreadcrumbModule} from 'ng-dynamic-breadcrumb';
 import { PageBannerComponent } from './components/page-banner/page-banner.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
-import { OurfleetThumbsGalleryComponent } from './components/slide-items/ourfleet-thumbs-gallery/ourfleet-thumbs-gallery.component';
+import { ThumbsGalleryViewerComponent } from './components/slide-items/thumbs-gallery-viewer/thumbs-gallery-viewer.component';
 import {MatTabsModule} from '@angular/material/tabs';
 import {MatAutocompleteModule} from '@angular/material/autocomplete';
 import {FormsModule, ReactiveFormsModule} from '@angular/forms';
@@ -52,70 +52,93 @@ import { JsonPipe } from '@angular/common';
 import { NgbTypeahead, NgbTypeaheadModule,NgbAlertModule, NgbDatepickerModule, NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
+import { VerticalMaterialTabComponent } from './components/vertical-material-tab/vertical-material-tab.component';
+import { SpecialServicesComponent } from './pages/special-services/special-services.component';
+import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
+import {MatCheckboxModule} from '@angular/material/checkbox';
+import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
+import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
+import { HandlingReliabilityTableComponent } from './pages/handling-reliability/handling-reliability-table/handling-reliability-table.component';
+import { FacilitiesComponent } from './pages/facilities/facilities.component';
+import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
+import { ChargesComponent } from './pages/charges/charges.component';
+
 
 @NgModule({
-  declarations: [
-    AppComponent,
-    MasterPageComponent,
-    NavbarComponent,
-    LatestNewsbarComponent,
-    FooterComponent,
-    FloatingButtonComponent,
-    HomeComponent,
-    MainCaroselItemComponent,
-    WidgetsFlightScheduleComponent,
-    ProductCategoryItemComponent,
-    ProductCategoryModalComponent,
-    SpecialServiceItemComponent,
-    OurNetworkComponent,
-    AboutSrilankanCargoComponent,
-    AboutUsComponent,
-    NewshightlightBannerItemComponent,
-    RecentnewsHighlightItemComponent,
-    PageBannerComponent,
-    OurStoryComponent,
-    OurFleetComponent,
-    OurfleetThumbsGalleryComponent,
-    SeatMapModalComponent,
-    OurNetworkPgComponent,
-    OurNetworkItemComponent,
-    FlightScheduleComponent,
-    NewsHighlightsComponent,
-    NewsHighlightCardComponent,
-    ProductCategoriesPgComponent,
-    ProductsComponent,
-
-  ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    NgbModule,
-    BrowserAnimationsModule,
-    MatButtonModule,
-    MatIconModule,
-    SwiperModule,
-    MatFormFieldModule,
-    MatInputModule,
-    MatSelectModule,
-    MatDatepickerModule,
-    MatNativeDateModule,
-    HttpClientModule,
-    TextFieldModule,
-    NgbDropdownModule,
-    NgDynamicBreadcrumbModule,
-    MatTabsModule,
-    MatAutocompleteModule,
-    FormsModule,
-    ReactiveFormsModule,
-    AngularCountriesFlagsModule,
-    PdfViewerModule,
-    MatPaginatorModule,
-    JsonPipe,
-    NgbTypeaheadModule,
-    NgbDatepickerModule,
-    NgbAlertModule
-  ],
-  providers: [],
-  bootstrap: [AppComponent]
+    declarations: [
+        AppComponent,
+        MasterPageComponent,
+        NavbarComponent,
+        LatestNewsbarComponent,
+        FooterComponent,
+        FloatingButtonComponent,
+        HomeComponent,
+        MainCaroselItemComponent,
+        WidgetsFlightScheduleComponent,
+        ProductCategoryItemComponent,
+        ProductCategoryModalComponent,
+        SpecialServiceItemComponent,
+        OurNetworkComponent,
+        AboutSrilankanCargoComponent,
+        AboutUsComponent,
+        NewshightlightBannerItemComponent,
+        RecentnewsHighlightItemComponent,
+        PageBannerComponent,
+        OurStoryComponent,
+        OurFleetComponent,
+        ThumbsGalleryViewerComponent,
+        SeatMapModalComponent,
+        OurNetworkPgComponent,
+        OurNetworkItemComponent,
+        FlightScheduleComponent,
+        NewsHighlightsComponent,
+        NewsHighlightCardComponent,
+        ProductCategoriesPgComponent,
+        ProductsComponent,
+        VerticalMaterialTabComponent,
+        SpecialServicesComponent,
+        RequestQuoteComponent,
+        CargoCenterComponent,
+        GroundHandlingComponent,
+        HandlingReliabilityComponent,
+        HandlingReliabilityTableComponent,
+        FacilitiesComponent,
+        FacilitiesTabComponent,
+        ChargesComponent,
+    ],
+    providers: [],
+    bootstrap: [AppComponent],
+    imports: [
+        BrowserModule,
+        AppRoutingModule,
+        NgbModule,
+        BrowserAnimationsModule,
+        MatButtonModule,
+        MatIconModule,
+        SwiperModule,
+        MatFormFieldModule,
+        MatInputModule,
+        MatSelectModule,
+        MatDatepickerModule,
+        MatNativeDateModule,
+        HttpClientModule,
+        TextFieldModule,
+        NgbDropdownModule,
+        NgDynamicBreadcrumbModule,
+        MatTabsModule,
+        MatAutocompleteModule,
+        FormsModule,
+        ReactiveFormsModule,
+        AngularCountriesFlagsModule,
+        PdfViewerModule,
+        MatPaginatorModule,
+        JsonPipe,
+        NgbTypeaheadModule,
+        NgbDatepickerModule,
+        NgbAlertModule,
+        MatCheckboxModule
+       
+    ]
 })
 export class AppModule { }

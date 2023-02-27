@@ -1,0 +1,46 @@
+<div class="container">
+    <mat-tab-group [@.disabled]="true">
+        <mat-tab *ngFor="let facility of facilityContacts">
+            <ng-template mat-tab-label>
+                {{facility.label}}
+            </ng-template>
+            <div class="container">
+                <div class="row m-1 d-flex justify-content-around">
+                    <div class="col-md-5 m-1 p-3 contact-box col-tele d-flex flex-column align-items-center {{facility.tel_visibility}}">
+                        <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
+                        <h3 class="contact-type small">Telephone</h3>
+                        <div  class="d-flex flex-column align-items-center">
+                            <p *ngFor="let teleNum of facility.tel">{{teleNum}}</p>
+
+                        </div>
+                    </div>
+                    <div class="col-md-5 m-1 p-3 contact-box col-email d-flex flex-column align-items-center {{facility.email_visibility}}">
+                        <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>
+                        <h3 class="contact-type small">Email</h3>
+                        <div class="d-flex flex-column align-items-center">
+                            <p *ngFor="let emailAdd of facility.email">{{emailAdd}}</p>
+                           
+                        </div>
+                    </div>
+                </div>
+                <div class="row m-1 d-flex justify-content-around">
+                    <div class="col-md-5 m-1 p-3 contact-box col-fax d-flex flex-column align-items-center {{facility.fax_visibility}}">
+                        <div class="p-2"><i class="fas fa-fax fa-2x"></i></div>
+                        <h3 class="contact-type small">Fax</h3>
+                        <div class="d-flex flex-column align-items-center">
+                            <p *ngFor="let faxNum of facility.fax">{{faxNum}}</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5 m-1 p-3 contact-box col-website d-flex flex-column align-items-center {{facility.web_visibility}}">
+                        <div class="p-2"><i class="fas fa-globe-asia fa-2x"></i></div>
+                        <h3 class="contact-type small">Website</h3>
+                        <div class="d-flex flex-column align-items-center">
+                            <p *ngFor="let webAdd of facility.web">{{webAdd}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </mat-tab>
+    </mat-tab-group>
+</div>
