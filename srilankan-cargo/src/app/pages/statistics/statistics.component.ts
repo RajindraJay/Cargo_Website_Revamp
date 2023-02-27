@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-
+import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 @Component({
   selector: 'app-statistics',
   templateUrl: './statistics.component.html',
@@ -22,7 +22,9 @@ export class StatisticsComponent implements OnInit {
   /**------test pdf location------ */
   pdf_location="../../assets/pdf/our-fleet/Seatmap-A350.pdf"
 
-  constructor() { }
+  constructor() {
+    pdfDefaultOptions.assetsFolder = 'bleeding-edge';
+   }
 
   ngOnInit(): void {
   }
