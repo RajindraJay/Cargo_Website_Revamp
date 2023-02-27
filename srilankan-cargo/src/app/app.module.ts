@@ -56,6 +56,13 @@ import { VerticalMaterialTabComponent } from './components/vertical-material-tab
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import {MatCheckboxModule} from '@angular/material/checkbox';
+import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
+import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
+import { HandlingReliabilityTableComponent } from './pages/handling-reliability/handling-reliability-table/handling-reliability-table.component';
+import { FacilitiesComponent } from './pages/facilities/facilities.component';
+import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
+import { ChargesComponent } from './pages/charges/charges.component';
 
 
 @NgModule({
@@ -92,6 +99,13 @@ import {MatCheckboxModule} from '@angular/material/checkbox';
         VerticalMaterialTabComponent,
         SpecialServicesComponent,
         RequestQuoteComponent,
+        CargoCenterComponent,
+        GroundHandlingComponent,
+        HandlingReliabilityComponent,
+        HandlingReliabilityTableComponent,
+        FacilitiesComponent,
+        FacilitiesTabComponent,
+        ChargesComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],

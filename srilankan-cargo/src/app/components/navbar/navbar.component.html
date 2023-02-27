@@ -21,36 +21,37 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li>
-                              <a [routerLink]="['/srilankan-cargo/home']">Home</a>
+                              <a [routerLink]="['/home']">Home</a>
                            </li>
                            <li>
-                              <a>About Us</a>
+                              <a [routerLink]="['#']">About Us</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/our-network']">Our network</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/flight-schedule']">Flight schedule</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/our-fleet']">Fleet</a></li>
+                                 <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
+                                 <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
+                                 <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
+                                 <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
                                  <li><a [routerLink]="['#']">ULDs</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/about-us/news-highlights']">News highlights</a></li>
+                                 <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
                                  <li><a [routerLink]="['#']">GSA advertisements</a></li>
                               </ul>
                            </li>
                            <li>
                               <!-- request-quote -->
-                              <a>Products</a>
+                              <a [routerLink]="['#']">Products</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/srilankan-cargo/products/product-categories']">Product categories</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/products/special-services']">Special Services</a></li>
-                                 <li><a [routerLink]="['/srilankan-cargo/products/request-quote']">Request a quote</a></li>
+                                 <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
+                                 <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
+                                 <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
                               </ul>
                            </li>
                            <li>
                               <a [routerLink]="['#']">Ground Handling</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['#']">cargo center</a></li>
-                                 <li><a [routerLink]="['#']">cargo center</a></li>
-                                 <li><a [routerLink]="['#']">handling reliability</a></li>
-                                 <li><a [routerLink]="['#']">charges</a></li>
+                                 <li><a [routerLink]="['/ground-handling/cargo-center']">cargo center</a></li>
+                                 <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
+                                 <li><a [routerLink]="['/ground-handling/handling-reliability']">handling
+                                       reliability</a></li>
+                                 <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
                                  <li><a [routerLink]="['#']">statistics</a></li>
 
                               </ul>
@@ -70,10 +71,10 @@
                                  <button class="btn-login" mat-raised-button>
                                     <i class="bi bi-person-fill"></i> LOGIN
                                  </button>
-                                
+
                               </div>
                            </li>
-                           
+
                         </ul>
                      </nav>
                   </div>
@@ -90,7 +91,7 @@
          </div>
       </div>
       <!-- latest news bar component -->
-      <app-latest-newsbar [data]="latest_news_data"></app-latest-newsbar>
+      <!-- <app-latest-newsbar [data]="latest_news_data"></app-latest-newsbar> -->
    </div>
 </header>
 <!-- Main navigation bar ends -->
@@ -98,10 +99,12 @@
 <!-- Side Navigation bar Start -->
 <div class="sidebar__area" [class.sidebar-opened]="showSidebar">
    <div class="sidebar__wrapper">
-      <div   (click)="handleSidebarClose()" class="sidebar__close">
-         <svg style="color: #0088DD;" xmlns="http://www.w3.org/2000/svg"  width="30" height="30" fill="currentColor" class="bi bi-x-circle-fill" viewBox="0 0 16 16">
-            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293 5.354 4.646z"/>
-          </svg>
+      <div (click)="handleSidebarClose()" class="sidebar__close">
+         <svg style="color: #0088DD;" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
+            class="bi bi-x-circle-fill" viewBox="0 0 16 16">
+            <path
+               d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293 5.354 4.646z" />
+         </svg>
          <button style="border: none;" class="sidebar__close-btn" id="sidebar__close-btn">
             <span></span>
          </button>
@@ -117,19 +120,19 @@
 
             <ul>
                <li [class.active]="showHomeDropdown">
-                  <a [routerLink]="['/srilankan-cargo/home']" (click)="homeDropdown()">Home</a>
+                  <a [routerLink]="['/home']" (click)="homeDropdown()">Home</a>
 
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
-                     <li><a [routerLink]="['/srilankan-cargo/about-us/about-cargo']">About Srilankan cargo</a></li>
-                     <li><a [routerLink]="['/courses-list']">Our network</a></li>
-                     <li><a [routerLink]="['/courses-sidebar']">Flight schedule</a></li>
-                     <li><a [routerLink]="['/course-details']">Fleet</a></li>
+                     <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
+                     <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
+                     <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
                      <li><a [routerLink]="['/course-details']">ULDs</a></li>
-                     <li><a [routerLink]="['/course-details']">News highlights</a></li>
+                     <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
                      <li><a [routerLink]="['/course-details']">GSA advertisements</a></li>
                   </ul>
                </li>
@@ -138,19 +141,19 @@
 
                   <a (click)="blogDropdown()">Products</a>
                   <ul class="sub-menu" [class.active]="showBlogDropdown">
-                     <li><a [routerLink]="['/blog']">Product categories</a></li>
-                     <li><a [routerLink]="['/blog-details']">Special Services</a></li>
-                     <li><a [routerLink]="['/blog']">Request a quote</a></li>
+                     <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
+                     <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
+                     <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
                   </ul>
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showPagesDropdown">
                   <a (click)="pagesDropDown()">Ground Handling</a>
                   <ul class="sub-menu" [class.active]="showPagesDropdown">
-                     <li><a [routerLink]="['/about']">cargo center</a></li>
-                     <li><a [routerLink]="['/instructor']">cargo center</a></li>
-                     <li><a [routerLink]="['/instructor-details']">handling reliability</a></li>
-                     <li><a [routerLink]="['/event-details']">charges</a></li>
+                     <li><a [routerLink]="['/ground-handling/cargo-center']">cargo center</a></li>
+                     <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
+                     <li><a [routerLink]="['/ground-handling/handling-reliability']">handling reliability</a></li>
+                     <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
                      <li><a [routerLink]="['/cart']">statistics</a></li>
                   </ul>
                </li>
@@ -168,13 +171,13 @@
                         <i class="bi bi-person-fill"></i> LOGIN
                      </button>
                   </div>
-                  
-                 
+
+
                </div>
 
 
             </ul>
-           
+
          </div>
       </div>
    </div>

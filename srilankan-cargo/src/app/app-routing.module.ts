@@ -3,7 +3,12 @@ import { RouterModule, Routes } from '@angular/router';
 import { MasterPageComponent } from './master-page/master-page.component';
 import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/about-srilankan-cargo.component';
 import { AboutUsComponent } from './pages/about-us/about-us.component';
+import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
+import { ChargesComponent } from './pages/charges/charges.component';
+import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
+import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
 import { HomeComponent } from './pages/home/home.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
@@ -17,12 +22,12 @@ import { SpecialServicesComponent } from './pages/special-services/special-servi
 const routes: Routes = [
   {
     path:'',
-    redirectTo:'/srilankan-cargo/home',
+    redirectTo:'/home',
     pathMatch:'full'
   },
   {
     component:MasterPageComponent,
-    path:'srilankan-cargo',
+    path:'',
     children:[
       {
         component:HomeComponent,
@@ -40,7 +45,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: 'home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
@@ -57,11 +62,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'our story',
@@ -78,11 +83,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'Our Fleet',
@@ -99,11 +104,11 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
-                  url: '/srilankan-cargo/about-us/about-cargo'
+                  url: '/about-us/about-cargo'
                 },
                 {
                   label:'Our Network',
@@ -120,7 +125,7 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label:'Flight Schedule',
@@ -137,7 +142,7 @@ const routes: Routes = [
               breadcrumb:[
                 {
                   label:'Home',
-                  url:'/srilankan-cargo/home'
+                  url:'/home'
                 },
                 {
                   label:'News Hightlights',
@@ -160,7 +165,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Product Categories',
@@ -177,7 +182,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Special Services',
@@ -194,10 +199,84 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: '/srilankan-cargo/home'
+                  url: '/home'
                 },
                 {
                   label: 'Products / Request Quote',
+                  url: ''
+                }
+              ]
+            },
+          }
+        ]
+      },
+      {
+        component:GroundHandlingComponent,
+        path:'ground-handling',
+        children:[
+          {
+            component:CargoCenterComponent,
+            path: 'cargo-center',
+            data: {
+              title: 'Cargo Center',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Cargo Center',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:HandlingReliabilityComponent,
+            path: 'handling-reliability',
+            data: {
+              title: 'Handling Reliability',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Handling Reliability',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:FacilitiesComponent,
+            path: 'facilities',
+            data: {
+              title: 'Facilities',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Facilities',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:ChargesComponent,
+            path: 'charges',
+            data: {
+              title: 'Charges',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Charges',
                   url: ''
                 }
               ]

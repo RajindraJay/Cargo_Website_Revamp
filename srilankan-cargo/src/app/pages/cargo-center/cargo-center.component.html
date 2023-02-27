@@ -1,0 +1,23 @@
+<!-- Main Banner -->
+<app-page-banner [banner_data]="cargoCenterBanner[0]"></app-page-banner>
+<!-- Bread Crumb Section -->
+<div class="breadcrumb-section">
+    <div class="container ps-0">
+        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+    </div>
+</div>
+<!-- Cargo Center Tab Section 1 -->
+<app-vertical-material-tab style="margin-bottom: 5rem;" [verticalTabData]="cargoCenterTab_one"></app-vertical-material-tab>
+
+
+<div class="container">
+    <div class="row d-flex justify-content-center align-items-center">
+        <div  class="col-6">
+            <hr style="border-top:2px solid ;">
+        </div> 
+    </div>
+</div>
+
+<!--Cargo Tab Section 2-->
+<app-vertical-material-tab style="margin-top: 5rem;" [verticalTabData]="cargoCenterTab_two"></app-vertical-material-tab>
