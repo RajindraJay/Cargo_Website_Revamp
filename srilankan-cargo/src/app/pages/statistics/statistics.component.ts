@@ -18,6 +18,10 @@ export class StatisticsComponent implements OnInit {
     },
   ];
 
+
+  /**------test pdf location------ */
+  pdf_location="../../assets/pdf/our-fleet/Seatmap-A350.pdf"
+
   constructor() { }
 
   ngOnInit(): void {

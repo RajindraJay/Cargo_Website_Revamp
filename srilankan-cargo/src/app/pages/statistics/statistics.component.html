@@ -4,7 +4,17 @@
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
     <div class="container ps-0">
-      <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
-        [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
     </div>
-  </div>
+</div>
+
+<!-- PDF view Location-------->
+
+<div class="container">
+    <div class="row">
+        <div style="height:100vh" class="col-md-12">
+            <ngx-extended-pdf-viewer [src]="pdf_location" [useBrowserLocale]="true"></ngx-extended-pdf-viewer>
+        </div>
+    </div>
+</div>
