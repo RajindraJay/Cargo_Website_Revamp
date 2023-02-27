@@ -18,6 +18,7 @@ import { ProductCategoriesPgComponent } from './pages/product-categories-pg/prod
 import { ProductsComponent } from './pages/products/products.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
+import { StatisticsComponent } from './pages/statistics/statistics.component';
 
 const routes: Routes = [
   {
@@ -277,6 +278,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Ground Handling / Charges',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:StatisticsComponent,
+            path: 'statistics',
+            data: {
+              title: 'Statistics',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Statistics',
                   url: ''
                 }
               ]
