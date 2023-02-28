@@ -20,10 +20,10 @@ export class StatisticsComponent implements OnInit {
 
 
   /**------test pdf location------ */
-  pdf_location="../../assets/pdf/our-fleet/Seatmap-A350.pdf"
+  pdf_location="../assets/pdf/our-fleet/Seatmap-A350.pdf"
 
   constructor() {
-    pdfDefaultOptions.assetsFolder = 'bleeding-edge';
+    //pdfDefaultOptions.assetsFolder = 'bleeding-edge';
    }
 
   ngOnInit(): void {

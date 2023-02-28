@@ -64,7 +64,6 @@ import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
 import { ChargesComponent } from './pages/charges/charges.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
-import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
 
 
 @NgModule({
@@ -140,8 +139,7 @@ import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
         NgbTypeaheadModule,
         NgbDatepickerModule,
         NgbAlertModule,
-        MatCheckboxModule,
-        NgxExtendedPdfViewerModule
+        MatCheckboxModule
     ]
 })
 export class AppModule { }
