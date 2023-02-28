@@ -139,7 +139,7 @@ import { StatisticsComponent } from './pages/statistics/statistics.component';
         NgbTypeaheadModule,
         NgbDatepickerModule,
         NgbAlertModule,
-        MatCheckboxModule
+        MatCheckboxModule,
     ]
 })
 export class AppModule { }
