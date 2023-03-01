@@ -1,10 +1,33 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewChild } from '@angular/core';
+import { MatDatepicker } from '@angular/material/datepicker';
+declare let $: any;
+
+
+export const MY_FORMATS = {
+  parse: {
+    dateInput: 'YYYY',
+  },
+  display: {
+    dateInput: 'YYYY',
+    monthYearLabel: 'YYYY',
+    monthYearA11yLabel: 'YYYY',
+  },
+};
 @Component({
   selector: 'app-statistics',
   templateUrl: './statistics.component.html',
   styleUrls: ['./statistics.component.scss']
 })
+
 export class StatisticsComponent implements OnInit {
+  @ViewChild('picker', { static: false })
+    private picker!: MatDatepicker<Date>;  
+    selectYear:any
+    chosenYearHandler(ev:any, input:any){
+      let { _d } = ev;
+      this.selectYear = _d;
+      this.picker.close()
+    }
 
    /*-----Main Banner-----------*/
    statisticsBannerData = [
@@ -19,13 +42,13 @@ export class StatisticsComponent implements OnInit {
 
 
   /**------test pdf location------ */
-  pdf_location="/pdf/our-fleet/Seatmap-A350.pdf"
 
   constructor() {
    
    }
 
   ngOnInit(): void {
+     $.getScript('../assets/scripts/commonScript.js');
   }
 
 }
