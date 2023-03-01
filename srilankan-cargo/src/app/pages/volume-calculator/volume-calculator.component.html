@@ -10,36 +10,38 @@
 
 <!-- Calculator Section -->
 <div class="volume-calculator-section">
-    <div class="container">
+    
         <div class="calculator-form">
+           <div class="container">
             <h2>Enter Your Dimentions to Calculate the Volume</h2>
-            <div class="row field-frame ms-1 p-4 d-flex align-items-center mb-4">
-                <div style="border-right: 1px solid rgb(156, 156, 156);" class="col-md-2 p-2">
+            <div class="row field-frame  p-4 d-flex align-items-center justify-content-center mb-4">
+                <div style="border-right: 1px solid rgb(156, 156, 156);" class="col-lg-2 col-md-4 col-sm-12 p-2 num-pieces-mb-fix">
                     <h4 class="m-0"><b>Choose</b></h4>
                     <h5 class="mb-3">Number of Pieces</h5>
-                    <input type="number" class="form-control w-75 cal-field" placeholder="Pieces">
+                    <input type="number" class="form-control w-75 cal-field pices-input-fix" placeholder="Pieces">
                 </div>
-                <div class="col-md-5 ms-4">
+                <div class="col-lg-5 col-md-7 ms-4 type-mb-fix">
                     <h4 class="m-0"><b>Type</b></h4>
                     <h5 class="mb-3">Dimentions of a Single Piece</h5>
                     <div class="row">
-                        <div class="col-md-3 pe-0"> <input style="border-top-right-radius: 0;border-bottom-right-radius: 0;" type="number" class="form-control cal-field" placeholder="Length"></div>
-                        <div class="col-md-3 ps-0 pe-0"> <input style="border-radius: 0;" type="number" class="form-control cal-field" placeholder="Width"></div>
-                        <div class="col-md-3 ps-0 pe-0"> <input style="border-radius: 0;" type="number" class="form-control cal-field" placeholder="Height"></div>
-                        <div class="col-md-3  ps-0"> <input style="border-top-left-radius: 0;border-bottom-left-radius: 0;"  disabled readonly type="text" placeholder="cm" class="form-control screen-fix-cm cal-field-ready-only w-50"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-1-fix"> <input type="number" class="form-control cal-field mobile-fix-1" placeholder="Length"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-2-fix"> <input type="number" class="form-control cal-field mobile-fix-2" placeholder="Width"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-3-fix"> <input type="number" class="form-control cal-field mobile-fix-3" placeholder="Height"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-4-fix"> <input disabled readonly type="text" placeholder="cm" class="form-control screen-fix-cm cal-field-ready-only mobile-fix-4"></div>
                         
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-lg-4 col-md-11">
                     <div class="row">
                         <h4 class="m-0"><b>&nbsp;</b></h4>
-                        <h5 class="mb-3">&nbsp;</h5>
-                        <div class="col-md-6 ps-0 pe-0"> <input disabled readonly style="border-top-right-radius: 0;border-bottom-right-radius: 0;" type="number" class="form-control cal-field cal-field-ready-only" placeholder="Cubic Centimeters"></div>
-                        <div class="col-md-6 ps-0 pe-0"> <input disabled readonly style="border-top-left-radius: 0;border-bottom-left-radius: 0;" type="number" class="form-control cal-field cal-field-ready-only" placeholder="Cubic Meters"></div>
+                        <h5 class="mb-3 tab-view-fix">&nbsp;</h5>
+                        <div class="col-lg-6 col-md-6 mobile-col-5-fix"> <input disabled readonly type="number" class="form-control cal-field cal-field-ready-only mobile-fix-5" placeholder="Cubic Centimeters"></div>
+                        <div class="col-lg-6 col-md-6 mobile-col-6-fix"> <input disabled readonly type="number" class="form-control cal-field cal-field-ready-only mobile-fix-6" placeholder="Cubic Meters"></div>
                     </div>
                 </div>
             </div>
+           </div>
 
         </div>
-    </div>
+   
 </div>
