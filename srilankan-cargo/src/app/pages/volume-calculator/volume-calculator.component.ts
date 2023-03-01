@@ -6,11 +6,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./volume-calculator.component.scss']
 })
 export class VolumeCalculatorComponent implements OnInit {
-  _value: number = 0;
-  _step: number = 1;
-  _min: number = 0;
-  _max: number = Infinity;
-  _wrap: boolean = false;
+ 
      /*-----Main Banner-----------*/
      volumeCalculator = [
       {

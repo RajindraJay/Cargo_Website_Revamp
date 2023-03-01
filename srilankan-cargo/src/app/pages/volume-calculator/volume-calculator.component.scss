@@ -23,5 +23,15 @@ $dark-blue:#153D8A;
         .cal-field-ready-only{
             text-align: center;
         }
+
+        .screen-fix-cm{
+            font-size: small;
+        }
+        @media (max-width:1200px) {
+            .screen-fix-cm{
+                font-size: smaller !important;
+            }
+        }
     }
 }
+
