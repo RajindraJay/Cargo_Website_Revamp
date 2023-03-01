@@ -64,6 +64,8 @@ import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
 import { ChargesComponent } from './pages/charges/charges.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
+import { HelpSupportComponent } from './pages/help-support/help-support.component';
 
 
 @NgModule({
@@ -108,6 +110,8 @@ import { StatisticsComponent } from './pages/statistics/statistics.component';
         FacilitiesTabComponent,
         ChargesComponent,
         StatisticsComponent,
+        VolumeCalculatorComponent,
+        HelpSupportComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],

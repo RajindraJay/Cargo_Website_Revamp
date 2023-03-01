@@ -9,6 +9,7 @@ import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
+import { HelpSupportComponent } from './pages/help-support/help-support.component';
 import { HomeComponent } from './pages/home/home.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
@@ -19,6 +20,7 @@ import { ProductsComponent } from './pages/products/products.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
 
 
 const routes: Routes = [
@@ -301,6 +303,30 @@ const routes: Routes = [
               ]
             },
           }
+        ]
+      },
+      {
+        component:HelpSupportComponent,
+        path:'help-support',
+        children:[
+          {
+            component:VolumeCalculatorComponent,
+            path: 'volume-calculator',
+            data: {
+              title: 'Volume Calculator',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Volume Calculator',
+                  url: ''
+                }
+              ]
+            },
+          },
+          
         ]
       }
     
