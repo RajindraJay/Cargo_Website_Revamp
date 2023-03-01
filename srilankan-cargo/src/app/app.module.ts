@@ -111,7 +111,7 @@ import { HelpSupportComponent } from './pages/help-support/help-support.componen
         ChargesComponent,
         StatisticsComponent,
         VolumeCalculatorComponent,
-        HelpSupportComponent,
+        HelpSupportComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
