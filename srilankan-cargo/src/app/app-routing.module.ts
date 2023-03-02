@@ -18,6 +18,7 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
+import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
 import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
@@ -321,6 +322,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Help & Support / Volume Calculator',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:RestrictedCommoditiesComponent,
+            path: 'restricted-commodities',
+            data: {
+              title: 'Restricted Commodities',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Restricted Commodities',
                   url: ''
                 }
               ]
