@@ -7,6 +7,17 @@ import { Component, OnInit } from '@angular/core';
 })
 export class RestrictedCommoditiesComponent implements OnInit {
 
+  /*-----Main Banner-----------*/
+     restrictedCommoditiesBanner = [
+      {
+        id: '1',
+        banner_heading: 'Restricted Commodities',
+        banner_desc:
+          "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and ",
+        banner_image: 'assets/images/restricted-commodities/product-banner.jpg',
+      },
+    ];
+
   constructor() { }
 
   ngOnInit(): void {
