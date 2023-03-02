@@ -67,6 +67,7 @@ import { StatisticsComponent } from './pages/statistics/statistics.component';
 import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
 import { HelpSupportComponent } from './pages/help-support/help-support.component';
 import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
+import { ConditionsComponent } from './pages/conditions/conditions.component';
 
 
 @NgModule({
@@ -113,7 +114,8 @@ import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/r
         StatisticsComponent,
         VolumeCalculatorComponent,
         HelpSupportComponent,
-        RestrictedCommoditiesComponent
+        RestrictedCommoditiesComponent,
+        ConditionsComponent
     ],
     providers: [],
     bootstrap: [AppComponent],

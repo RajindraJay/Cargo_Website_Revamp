@@ -5,6 +5,7 @@ import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/abou
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { ChargesComponent } from './pages/charges/charges.component';
+import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
@@ -339,6 +340,23 @@ const routes: Routes = [
                 },
                 {
                   label: 'Help & Support / Restricted Commodities',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:ConditionsComponent,
+            path: 'conditions',
+            data: {
+              title: 'Conditions of Carriage',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Conditions of Carriage',
                   url: ''
                 }
               ]
