@@ -55,9 +55,18 @@ $spi-boxshadow-hover:0px 4px 20px rgba(33, 33, 33, 0.5);
 }
 
 .inquiry-section{
+  .accordion-button{
+    color: #545454 !important;
+    font-size: 0.85rem !important;
+    font-weight:600;
+  }
   .accordion-button:not(.collapsed){
-    color: black !important;
+    color: #545454 !important;
     background-color: white !important;
+}
+.accordion-button::after{
+  width: 0 !important;
+  height: 0!important;
 }
 }
 

@@ -12,51 +12,34 @@
     <div class="row">
         <div class="col-lg-12 col-md-12 col-sm-12 mb-4">
             <div class="inquiry-section">
+                <h3>Frequently asked Restricted Commodities related inquries </h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
                 <div class="row d-flex justify-content-center align-items-center">
-                    <div class="col-md-8 inquiry-accordion">
-                        <ngb-accordion  [closeOthers]="true" activeIds="static-1">
-                            <ngb-panel id="static-1" title="Simple">
+                    <div class="col-md-10 inquiry-accordion">
+                        <ngb-accordion [closeOthers]="true" activeIds="static-1">
+                            <ngb-panel id="static-1" title="What items are not accepted by SriLankan Cargo ?">
                                 <ng-template ngbPanelContent>
-                                   <p class="accordion-content">
-                                    Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry
-                                    richardson ad
-                                    squid. 3 wolf moon
-                                    officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt
-                                    laborum
-                                    eiusmod. Brunch 3 wolf
-                                    moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda
-                                    shoreditch et. Nihil anim
-                                    keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea
-                                    proident. Ad
-                                    vegan excepteur butcher
-                                    vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth
-                                    nesciunt
-                                    you probably haven't
-                                    heard of them accusamus labore sustainable VHS.
-                                   </p>
+                                    <p [innerHTML]="ex_1" class="accordion-content">
+
+                                    </p>
                                 </ng-template>
                             </ngb-panel>
-                            <ngb-panel id="static-2" title="Simple">
+                            <ngb-panel id="static-2" title="Do I need to obtain prior approval for the shipment of live animals?">
                                 <ng-template ngbPanelContent>
-                                    <p class="accordion-content">
-                                        Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry
-                                        richardson ad
-                                        squid. 3 wolf moon
-                                        officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt
-                                        laborum
-                                        eiusmod. Brunch 3 wolf
-                                        moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda
-                                        shoreditch et. Nihil anim
-                                        keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea
-                                        proident. Ad
-                                        vegan excepteur butcher
-                                        vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth
-                                        nesciunt
-                                        you probably haven't
-                                        heard of them accusamus labore sustainable VHS.
-                                       </p>
+                                    <p [innerHTML]="ex_2" class="accordion-content">
+
+                                    </p>
                                 </ng-template>
                             </ngb-panel>
+                            <ngb-panel id="static-3" title="Do you airfreight live animals on all your aircrafts?">
+                                <ng-template ngbPanelContent>
+                                    <p [innerHTML]="ex_2" class="accordion-content">
+
+                                    </p>
+                                </ng-template>
+                            </ngb-panel>
+            
+                          
 
                         </ngb-accordion>
                     </div>

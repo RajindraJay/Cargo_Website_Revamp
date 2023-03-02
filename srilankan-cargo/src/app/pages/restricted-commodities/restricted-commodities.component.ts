@@ -31,6 +31,8 @@ export class RestrictedCommoditiesComponent implements OnInit {
       }
     ]
 
+    ex_1='<table cellspacing="0" cellpadding="0" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr><td height="24" valign="top"><div align="justify">Certain items of carriage are categorized as "restricted items ". Conditions of carriage for these items change occasionally due to amendments made to existing laws or when new laws are implemented in countries of the SriLankan Airlines network. We encourage you to check this site frequently and contact us if you need any assistance.</div></td></tr></tbody></table>'
+    ex_2='<table cellspacing="0" cellpadding="0" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr><td height="24" valign="top"><div align="justify">Certain items of carriage are categorized as "restricted items ". Conditions of carriage for these items change occasionally due to amendments made to existing laws or when new laws are implemented in countries of the SriLankan Airlines network. We encourage you to check this site frequently and contact us if you need any assistance.</div></td></tr></tbody></table>'
   constructor() { }
 
   ngOnInit(): void {
