@@ -1,116 +1,109 @@
-$light-blue:#0088DD;
-$dark-blue:#153D8A;
+$light-blue: #0088dd;
+$dark-blue: #153d8a;
 
-.volume-calculator-section{
-    .calculator-form{
-        h2{
+.volume-calculator-section {
+    .calculator-form {
+        h2 {
             font-size: medium;
             color: $dark-blue;
-            font-weight: 600; 
+            font-weight: 600;
         }
-        .field-frame{
-            min-height:25vh;
-            background-color: #F2F2F2;
+        .field-frame {
+            min-height: 25vh;
+            background-color: #f2f2f2;
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
             border-radius: 15px;
         }
-        @media (max-width:767px) {
-            .field-frame{
+        @media (max-width: 767px) {
+            .field-frame {
                 margin-left: 0 !important;
             }
         }
-        .cal-field{
+        .cal-field {
             font-size: small;
         }
-        .cal-field::placeholder{
+        .cal-field::placeholder {
             font-size: small;
         }
-        .cal-field-ready-only{
+        .cal-field-ready-only {
             text-align: center;
-            
         }
 
-        .screen-fix-cm{
+        .screen-fix-cm {
             font-size: small;
             width: 50%;
         }
-        @media (max-width:1200px) {
-            .screen-fix-cm{
+        @media (max-width: 1200px) {
+            .screen-fix-cm {
                 font-size: small !important;
-                width:100%;
+                width: 100%;
             }
         }
-        @media (max-width:992px) {
-            .screen-fix-cm{
+        @media (max-width: 992px) {
+            .screen-fix-cm {
                 font-size: small !important;
-                width:100%;
+                width: 100%;
             }
-            .tab-view-fix{
+            .tab-view-fix {
                 margin-bottom: 0 !important;
                 display: none;
             }
         }
-        @media (max-width:767px) {
-            
-            .num-pieces-mb-fix{
+        @media (max-width: 767px) {
+            .num-pieces-mb-fix {
                 border: none !important;
             }
 
-            .pices-input-fix{
+            .pices-input-fix {
                 width: 100% !important;
             }
-            .type-mb-fix{
+            .type-mb-fix {
                 margin-left: 0 !important;
             }
-           
         }
-        @media (min-width:767px) {
-            
-            .mobile-col-1-fix{
+        @media (min-width: 767px) {
+            .mobile-col-1-fix {
                 padding-right: 0 !important;
             }
-            .mobile-fix-1{
+            .mobile-fix-1 {
                 border-top-right-radius: 0 !important;
                 border-bottom-right-radius: 0 !important;
             }
 
             .mobile-col-2-fix,
-            .mobile-col-3-fix{
+            .mobile-col-3-fix {
                 padding-right: 0 !important;
                 padding-left: 0 !important;
             }
 
             .mobile-fix-2,
-            .mobile-fix-3{
+            .mobile-fix-3 {
                 border-radius: 0 !important;
             }
-            
-            .mobile-col-4-fix{
+
+            .mobile-col-4-fix {
                 padding-left: 0 !important;
             }
-            .mobile-fix-4{
+            .mobile-fix-4 {
                 border-top-left-radius: 0 !important;
                 border-bottom-left-radius: 0 !important;
             }
 
             .mobile-col-5-fix,
-            .mobile-col-6-fix{
+            .mobile-col-6-fix {
                 padding-right: 0 !important;
                 padding-left: 0 !important;
             }
 
-            .mobile-fix-5{
+            .mobile-fix-5 {
                 border-top-right-radius: 0 !important;
                 border-bottom-right-radius: 0 !important;
             }
 
-            .mobile-fix-6{
+            .mobile-fix-6 {
                 border-top-left-radius: 0 !important;
                 border-bottom-left-radius: 0 !important;
             }
-           
-           
         }
     }
 }
-

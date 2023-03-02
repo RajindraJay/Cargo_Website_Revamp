@@ -19,9 +19,17 @@ export class RestrictedCommoditiesComponent implements OnInit {
     ];
 
 
-
     /**---------Restricted Commodity context------ */
-    restricted_content='<p>1. What items are not accepted by SriLankan Cargo?</p><p><span style="white-space:pre">	</span>- Any endangered species.</p><p><span style="white-space:pre">	</span>-Crocodile skin products (bags, shoes, etc ...).</p><p><span style="white-space:pre">	</span>-Antiques (export only).</p><p><span style="white-space:pre">	</span>-Shark Fins.</p><p><span style="white-space:pre">	</span>-Hunting trophies.</p><p>2.&nbsp; Do I need to obtain prior approval for the shipment of live animals?</p><p><br></p><p>Live Animals will not be accepted without the approval from the Department of Animal Health (Sri Lanka). The shipper is requested to produce the permit obtained from the said Department before making&nbsp; reservations.</p><p>For approval please contact the Department of Animal Health, Sri Lanka on Telefax: 0094 1 2448683 or visit their website www.daph.gov.lk</p><p><br></p><p>3.&nbsp; Do you airfreight live animals on all your aircrafts?</p><p>No live animals are air freighted on the SriLankan Airlines A320 aircraft until further notice.</p><p><br></p><p>4.&nbsp; What items need prior approval for carriage</p><p>&nbsp; &nbsp; &nbsp; &nbsp;01)&nbsp; &nbsp; &nbsp;Any single item weighing over 150 Kilograms</p><p>&nbsp; &nbsp; &nbsp; &nbsp;02)&nbsp; &nbsp; &nbsp;All valuables</p><p>&nbsp; &nbsp; &nbsp; &nbsp;03)&nbsp; &nbsp; &nbsp;Live animals</p><p>&nbsp; &nbsp; &nbsp; &nbsp;04)&nbsp; &nbsp; &nbsp;Dry ice</p><p>&nbsp; &nbsp; &nbsp; &nbsp;05)&nbsp; &nbsp; &nbsp;Radioactive materials</p><p>&nbsp; &nbsp; &nbsp; &nbsp;06)&nbsp; &nbsp; &nbsp;Dangerous Goods</p><p>&nbsp; &nbsp; &nbsp; &nbsp;07)&nbsp; &nbsp; &nbsp;Firearms/weapons including sport weapons</p><p>&nbsp; &nbsp; &nbsp; &nbsp;08)&nbsp; &nbsp; &nbsp;Human Remain</p>';
+    inquiryContent=[
+      {
+        inq_Q:"What items are not accepted by SriLankan Cargo ?",
+        inq_A:'<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr><td width="3%"><div align="right">-</div></td><td width="3%">&nbsp;</td><td width="94%">Any endangered species.</td></tr><tr><td><div align="right">&nbsp;-</div></td><td>&nbsp;</td><td>Crocodile skin products (bags, shoes, etc ...).</td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Antiques (export only).<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Shark Fins.<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Hunting trophies.</td></tr></tbody></table>'
+      },
+      {
+        inq_Q:"Do I need to obtain prior approval for the shipment of live animals ?",
+        inq_A:'<div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">Live Animals will not be accepted without the approval from the Department of Animal Health (Sri Lanka). The shipper is requested to produce the permit obtained from the said Department before making&nbsp; reservations.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">For approval please contact the Department of Animal Health, Sri Lanka on Telefax: 0094 1 2448683 or visit their website www.daph.gov.lk</span></font></div>'
+      }
+    ]
 
   constructor() { }
 
