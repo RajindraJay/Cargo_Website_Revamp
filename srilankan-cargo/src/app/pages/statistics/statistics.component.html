@@ -13,19 +13,12 @@
 
 <div class="container">
     <div class="row">
-        <div class="col-md-12">
-            <ngx-extended-pdf-viewer
-      [src]="'assets/pdf/statistics/sample.pdf'"
-      [useBrowserLocale]="true"
-      [textLayer]="true"
-      [showHandToolButton]="true"
-      [showPresentationModeButton]="true"
-      [(page)]="page"
-      [(pageLabel)]="pageLabel"
-      [showDownloadButton]="false"
-    >
-    </ngx-extended-pdf-viewer>
+        <div style="height:80vh;" class="col-md-12">
+            <ngx-extended-pdf-viewer [src]="'assets/pdf/statistics/sample.pdf'" [useBrowserLocale]="true"
+                [textLayer]="true" [showHandToolButton]="true" [showPresentationModeButton]="true" [(page)]="page"
+                [(pageLabel)]="pageLabel" [showDownloadButton]="false">
+            </ngx-extended-pdf-viewer>
         </div>
-       
+
     </div>
-</div> 
+</div>
