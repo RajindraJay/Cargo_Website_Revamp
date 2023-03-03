@@ -1,5 +1,6 @@
 import { Component, OnInit, ViewChild } from '@angular/core';
 import { MatDatepicker } from '@angular/material/datepicker';
+import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 declare let $: any;
 
 
@@ -42,10 +43,12 @@ export class StatisticsComponent implements OnInit {
 
 
   /**------test pdf location------ */
-
+  title = 'sample';
+  public page = 2;
   constructor() {
-   
+    pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
    }
+   public pageLabel!: string;
 
   ngOnInit(): void {
      $.getScript('../assets/scripts/commonScript.js');

@@ -68,7 +68,7 @@ import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calc
 import { HelpSupportComponent } from './pages/help-support/help-support.component';
 import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
 import { ConditionsComponent } from './pages/conditions/conditions.component';
-
+import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
 
 @NgModule({
     declarations: [
@@ -147,7 +147,8 @@ import { ConditionsComponent } from './pages/conditions/conditions.component';
         NgbTypeaheadModule,
         NgbDatepickerModule,
         NgbAlertModule,
-        MatCheckboxModule
+        MatCheckboxModule,
+        NgxExtendedPdfViewerModule
     ]
 })
 export class AppModule { }
