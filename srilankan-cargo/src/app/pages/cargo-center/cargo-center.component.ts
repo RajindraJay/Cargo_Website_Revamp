@@ -1,4 +1,6 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
+import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 
 @Component({
   selector: 'app-cargo-center',
@@ -225,9 +227,25 @@ export class CargoCenterComponent implements OnInit {
     },
   ]
 
-  constructor() { }
-
+  constructor(private contentServices: ContentServices,config: NgbModalConfig) {
+    config.backdrop = 'static';
+    config.keyboard = false;
+   }
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP009',
+    CompoentList: ['COM049','COM050','COM051'],
+    LanguageCode: 'CLG001',
+  };
   ngOnInit(): void {
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.cargoCenterBanner = JSON.parse(result[0].subComponent);
+      this.cargoCenterTab_one = JSON.parse(result[1].subComponent);
+      this.cargoCenterTab_two = JSON.parse(result[2].subComponent);
+      //this.cargoCenterTab_one.forEach(ele => {
+       // ele.thumb_images=ele.thumb_images.toString().split(',')
+      //});
+    });
   }
 
 }

@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-charges',
@@ -43,9 +44,18 @@ export class ChargesComponent implements OnInit {
     ]
 
     
-  constructor() { }
-
+  constructor(private contentServices: ContentServices) { }
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP009',
+    CompoentList: ['COM052','COM053'],
+    LanguageCode: 'CLG001',
+  };
   ngOnInit(): void {
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.cargoCharges_Tab = JSON.parse(result[0].subComponent);
+      this.chargesBanner = JSON.parse(result[1].subComponent);
+    });
   }
 
 }
