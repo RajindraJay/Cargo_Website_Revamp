@@ -63,6 +63,11 @@ import { HandlingReliabilityTableComponent } from './pages/handling-reliability/
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
 import { ChargesComponent } from './pages/charges/charges.component';
+import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
+import { HelpSupportComponent } from './pages/help-support/help-support.component';
+import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
+import { ConditionsComponent } from './pages/conditions/conditions.component';
 
 
 @NgModule({
@@ -106,6 +111,11 @@ import { ChargesComponent } from './pages/charges/charges.component';
         FacilitiesComponent,
         FacilitiesTabComponent,
         ChargesComponent,
+        StatisticsComponent,
+        VolumeCalculatorComponent,
+        HelpSupportComponent,
+        RestrictedCommoditiesComponent,
+        ConditionsComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
@@ -138,7 +148,6 @@ import { ChargesComponent } from './pages/charges/charges.component';
         NgbDatepickerModule,
         NgbAlertModule,
         MatCheckboxModule
-       
     ]
 })
 export class AppModule { }

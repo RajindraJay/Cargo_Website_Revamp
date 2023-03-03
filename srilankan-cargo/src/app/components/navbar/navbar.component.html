@@ -52,16 +52,16 @@
                                  <li><a [routerLink]="['/ground-handling/handling-reliability']">handling
                                        reliability</a></li>
                                  <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
-                                 <li><a [routerLink]="['#']">statistics</a></li>
+                                 <li><a [routerLink]="['/ground-handling/statistics']">statistics</a></li>
 
                               </ul>
                            </li>
                            <li>
                               <a [routerLink]="['#']">Help & Support</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['#']">volume calculator</a></li>
-                                 <li><a [routerLink]="['#']">restricted commodities</a></li>
-                                 <li><a [routerLink]="['#']">conditions of carriage</a></li>
+                                 <li><a [routerLink]="['/help-support/volume-calculator']">volume calculator</a></li>
+                                 <li><a [routerLink]="['/help-support/restricted-commodities']">restricted commodities</a></li>
+                                 <li><a [routerLink]="['/help-support/conditions']">conditions of carriage</a></li>
 
 
                               </ul>
@@ -154,15 +154,15 @@
                      <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
                      <li><a [routerLink]="['/ground-handling/handling-reliability']">handling reliability</a></li>
                      <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
-                     <li><a [routerLink]="['/cart']">statistics</a></li>
+                     <li><a [routerLink]="['/ground-handling/statistics']">statistics</a></li>
                   </ul>
                </li>
                <li class="menu-item-has-children has-droupdown" [class.active]="showHelpSupport">
                   <a (click)="helpSupportDropDown()">Help & Support</a>
                   <ul class="sub-menu" [class.active]="showHelpSupport">
-                     <li><a [routerLink]="['/about']">volume calculator</a></li>
-                     <li><a [routerLink]="['/instructor']">restricted commodities</a></li>
-                     <li><a [routerLink]="['/instructor-details']">conditions of carriage</a></li>
+                     <li><a [routerLink]="['/help-support/volume-calculator']">volume calculator</a></li>
+                     <li><a [routerLink]="['/help-support/restricted-commodities']">restricted commodities</a></li>
+                     <li><a [routerLink]="['/help-support/conditions']">conditions of carriage</a></li>
                   </ul>
                </li>
                <div class="header__btn">

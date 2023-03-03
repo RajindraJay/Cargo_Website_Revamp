@@ -5,10 +5,12 @@ import { AboutSrilankanCargoComponent } from './pages/about-srilankan-cargo/abou
 import { AboutUsComponent } from './pages/about-us/about-us.component';
 import { CargoCenterComponent } from './pages/cargo-center/cargo-center.component';
 import { ChargesComponent } from './pages/charges/charges.component';
+import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
+import { HelpSupportComponent } from './pages/help-support/help-support.component';
 import { HomeComponent } from './pages/home/home.component';
 import { NewsHighlightsComponent } from './pages/news-highlights/news-highlights.component';
 import { OurFleetComponent } from './pages/our-fleet/our-fleet.component';
@@ -17,7 +19,11 @@ import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { ProductCategoriesPgComponent } from './pages/product-categories-pg/product-categories-pg.component';
 import { ProductsComponent } from './pages/products/products.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
+import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
+import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
+
 
 const routes: Routes = [
   {
@@ -281,7 +287,82 @@ const routes: Routes = [
                 }
               ]
             },
+          },
+          {
+            component:StatisticsComponent,
+            path: 'statistics',
+            data: {
+              title: 'Statistics',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Ground Handling / Statistics',
+                  url: ''
+                }
+              ]
+            },
           }
+        ]
+      },
+      {
+        component:HelpSupportComponent,
+        path:'help-support',
+        children:[
+          {
+            component:VolumeCalculatorComponent,
+            path: 'volume-calculator',
+            data: {
+              title: 'Volume Calculator',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Volume Calculator',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:RestrictedCommoditiesComponent,
+            path: 'restricted-commodities',
+            data: {
+              title: 'Restricted Commodities',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Restricted Commodities',
+                  url: ''
+                }
+              ]
+            },
+          },
+          {
+            component:ConditionsComponent,
+            path: 'conditions',
+            data: {
+              title: 'Conditions of Carriage',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Conditions of Carriage',
+                  url: ''
+                }
+              ]
+            },
+          },
+          
         ]
       }
     
