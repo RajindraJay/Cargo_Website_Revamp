@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-facilities',
@@ -10,7 +11,7 @@ export class FacilitiesComponent implements OnInit {
     facilitiesBanner = [
       {
         id: '1',
-        banner_heading: 'Facilities',
+        banner_heading: 'Facilities Offline',
         banner_desc:
           '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum ac, vestibulum eu nisl.<br></p>',
         banner_image: 'assets/images/facilities/product-banner.jpg',
@@ -22,7 +23,7 @@ export class FacilitiesComponent implements OnInit {
       {
         id:'1',
         icon_type:'fas fa-warehouse fa-2x',
-        facilitiy_title:'Warehouse Space',
+        facilitiy_title:'Warehouse Space Offline',
         facility_desc:'<p>Imports Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10800 SQ M</p><p>Export Terminal&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9000 SQ M</p><p>Surrounding Area&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2500 SQ M</p><p>ULD Yard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;900 SQ M</p>'
       },
       {
@@ -57,7 +58,7 @@ export class FacilitiesComponent implements OnInit {
       }
     ]
 
-    /**--------facilities related contact nubers----- */
+    /**--------facilities related contact numbers----- */
     facilitiesContact=[
       {
         id:"1",
@@ -110,10 +111,31 @@ export class FacilitiesComponent implements OnInit {
       
     ]
 
+      /*------API Page Data----*/
+    data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP018',
+    CompoentList: ['COM056','COM057','COM059'],
+    LanguageCode: 'CLG001',
+  };
 
-  constructor() { }
+
+  constructor(private contentService: ContentServices) { }
 
   ngOnInit(): void {
+    this.contentService.getAllComponents(this.data).subscribe((result) => {
+      this.facilitiesBanner = JSON.parse(result[0].subComponent);
+      this.airportFacilities = JSON.parse(result[1].subComponent);
+      this.facilitiesContact= JSON.parse(result[2].subComponent);
+      this.facilitiesContact.forEach(ele=>{
+        ele.tel=ele.tel.toString().split(',');
+        ele.fax=ele.fax.toString().split(',');
+        ele.email=ele.email.toString().split(',');
+        ele.web=ele.web.toString().split(',');
+      });
+      // this.recentNewsHighlights=JSON.parse(result[3].subComponent);
+      // this.environmentSiteData= JSON.parse(result[4].subComponent);
+    });
   }
 
 }
