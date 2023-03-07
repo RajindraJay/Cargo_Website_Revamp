@@ -41,6 +41,8 @@ export class StatisticsComponent implements OnInit {
     },
   ];
 
+   /**------document types----- */
+
 
   /**------test pdf location------ */
   title = 'sample';
@@ -49,6 +51,9 @@ export class StatisticsComponent implements OnInit {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
    }
    public pageLabel!: string;
+
+
+ 
 
   ngOnInit(): void {
      $.getScript('../assets/scripts/commonScript.js');
