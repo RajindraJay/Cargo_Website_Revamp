@@ -1,0 +1,19 @@
+$light-blue: #0088dd;
+.yearpicker-styles,
+.select-docType {
+    font-size: small;
+    color: #545454;
+}
+
+.select-docType {
+    option .form-control {
+        padding: 1rem;
+    }
+}
+
+.view-doc {
+    background-color: $light-blue;
+    color: white;
+}
+
+

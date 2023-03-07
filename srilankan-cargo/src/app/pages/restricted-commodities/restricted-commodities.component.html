@@ -19,24 +19,10 @@
                 <div class="row d-flex justify-content-center align-items-center">
                     <div class="col-md-10 inquiry-accordion">
                         <ngb-accordion [closeOthers]="true" activeIds="static-1">
-                            <ngb-panel id="static-1" title="What items are not accepted by SriLankan Cargo ?">
+                            <ngb-panel *ngFor="let eachinquiry of inquiryContent"
+                                id="static-{{eachinquiry.inquery_index}}" title="{{eachinquiry.inq_Q}}">
                                 <ng-template ngbPanelContent>
-                                    <p [innerHTML]="ex_1" class="accordion-content">
-
-                                    </p>
-                                </ng-template>
-                            </ngb-panel>
-                            <ngb-panel id="static-2"
-                                title="Do I need to obtain prior approval for the shipment of live animals?">
-                                <ng-template ngbPanelContent>
-                                    <p [innerHTML]="ex_2" class="accordion-content">
-
-                                    </p>
-                                </ng-template>
-                            </ngb-panel>
-                            <ngb-panel id="static-3" title="Do you airfreight live animals on all your aircrafts?">
-                                <ng-template ngbPanelContent>
-                                    <p [innerHTML]="ex_2" class="accordion-content">
+                                    <p [innerHTML]="eachinquiry.inq_A" class="accordion-content">
 
                                     </p>
                                 </ng-template>
