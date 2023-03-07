@@ -90,14 +90,20 @@
                 <table class="table table-striped">
                     <thead>
                         <tr>
-                            <th scope="col">#</th>
-                            <th scope="col" sortable="name">Country</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Flight</th>
+                            <th scope="col">REG</th>
+                            <th scope="col">Departure</th>
+                            <th scope="col">Arrival</th>
+                            <th scope="col">STD</th>
+                            <th scope="col">STA</th>
+                            <!-- <th scope="col" sortable="name">Country</th>
                             <th scope="col" sortable="area" >Area</th>
-                            <th scope="col" sortable="population">Population</th>
+                            <th scope="col" sortable="population">Population</th> -->
                         </tr>
                     </thead>
                     <tbody>
-                        <tr *ngFor="let country of countries$ | async">
+                        <!-- <tr *ngFor="let country of countries$ | async">
                             <th scope="row">{{ country.id }}</th>
                             <td>
                                 <img
@@ -109,7 +115,7 @@
                             </td>
                             <td><ngb-highlight [result]="country.area | number" [term]="service.searchTerm"></ngb-highlight></td>
                             <td><ngb-highlight [result]="country.population | number" [term]="service.searchTerm"></ngb-highlight></td>
-                        </tr>
+                        </tr> -->
                     </tbody>
                 </table>
             
