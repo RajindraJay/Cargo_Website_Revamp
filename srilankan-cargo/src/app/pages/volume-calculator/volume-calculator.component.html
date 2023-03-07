@@ -18,15 +18,15 @@
                 <div style="border-right: 1px solid rgb(156, 156, 156);" class="col-lg-2 col-md-4 col-sm-12 p-2 num-pieces-mb-fix">
                     <h4 class="m-0"><b>Choose</b></h4>
                     <h5 class="mb-3">Number of Pieces</h5>
-                    <input type="number" class="form-control w-75 cal-field pices-input-fix" placeholder="Pieces">
+                    <input type="number" #newPieces class="form-control w-75 cal-field pices-input-fix" placeholder="Pieces" (keyup)="getPieces(newPieces.value)">
                 </div>
                 <div class="col-lg-5 col-md-7 ms-4 type-mb-fix">
                     <h4 class="m-0"><b>Type</b></h4>
                     <h5 class="mb-3">Dimentions of a Single Piece</h5>
                     <div class="row">
-                        <div class="col-lg-3 col-md-3 mobile-col-1-fix"> <input type="number" class="form-control cal-field mobile-fix-1" placeholder="Length"></div>
-                        <div class="col-lg-3 col-md-3 mobile-col-2-fix"> <input type="number" class="form-control cal-field mobile-fix-2" placeholder="Width"></div>
-                        <div class="col-lg-3 col-md-3 mobile-col-3-fix"> <input type="number" class="form-control cal-field mobile-fix-3" placeholder="Height"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-1-fix"> <input type="number" #newLenght class="form-control cal-field mobile-fix-1" placeholder="Length" (keyup)="getLenth(newLenght.value)"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-2-fix"> <input type="number" #newWidth class="form-control cal-field mobile-fix-2" placeholder="Width" (keyup)="getWidth(newWidth.value)"></div>
+                        <div class="col-lg-3 col-md-3 mobile-col-3-fix"> <input type="number" #newHeight class="form-control cal-field mobile-fix-3" placeholder="Height" (keyup)="getHeight(newHeight.value)"></div>
                         <div class="col-lg-3 col-md-3 mobile-col-4-fix"> <input disabled readonly type="text" placeholder="cm" class="form-control screen-fix-cm cal-field-ready-only mobile-fix-4"></div>
                         
                     </div>
@@ -35,8 +35,8 @@
                     <div class="row">
                         <h4 class="m-0"><b>&nbsp;</b></h4>
                         <h5 class="mb-3 tab-view-fix">&nbsp;</h5>
-                        <div class="col-lg-6 col-md-6 mobile-col-5-fix"> <input disabled readonly type="number" class="form-control cal-field cal-field-ready-only mobile-fix-5" placeholder="Cubic Centimeters"></div>
-                        <div class="col-lg-6 col-md-6 mobile-col-6-fix"> <input disabled readonly type="number" class="form-control cal-field cal-field-ready-only mobile-fix-6" placeholder="Cubic Meters"></div>
+                        <div class="col-lg-6 col-md-6 mobile-col-5-fix"> <input disabled readonly type="number" [value]="selectedCubiccm" class="form-control cal-field cal-field-ready-only mobile-fix-5" placeholder="Cubic Centimeters"></div>
+                        <div class="col-lg-6 col-md-6 mobile-col-6-fix"> <input disabled readonly type="number" [value]="selectedCubicm" class="form-control cal-field cal-field-ready-only mobile-fix-6" placeholder="Cubic Meters"></div>
                     </div>
                 </div>
             </div>
