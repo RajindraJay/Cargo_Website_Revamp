@@ -133,8 +133,6 @@ export class FacilitiesComponent implements OnInit {
         ele.email=ele.email.toString().split(',');
         ele.web=ele.web.toString().split(',');
       });
-      // this.recentNewsHighlights=JSON.parse(result[3].subComponent);
-      // this.environmentSiteData= JSON.parse(result[4].subComponent);
     });
   }
 
