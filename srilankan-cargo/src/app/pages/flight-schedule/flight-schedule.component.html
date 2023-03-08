@@ -8,34 +8,34 @@
   </div>
 </div>
 <!-- Fleet Schedule section -->
-<div class="flight-schedule-table-section">
+<div  class="flight-schedule-table-section mt-4">
   <!-- Find schedule -->
   <div class="container mb-4">
     <div class="row">
-      <div class="col-md-9 d-flex schedule-search-bar">
-        <div>
-          <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelOrigin"
+      <div class="col-md-10 d-flex schedule-search-bar">
+        <div class="w-25">
+          <input id="typeahead-focus" type="text" class="form-control origin-field" [(ngModel)]="modelOrigin"
             [ngbTypeahead]="searchOrigin" (focus)="originFocus$.next($any($event).target.value)"
             (click)="originClick$.next($any($event).target.value)" #instance="ngbTypeahead"
             placeholder="Select Origin" />
 
           <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
         </div>
-        <div>
-          <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelDestination"
+        <div class="w-25">
+          <input id="typeahead-focus" type="text" class="form-control destination-field" [(ngModel)]="modelDestination"
             [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
             (click)="destinationClick$.next($any($event).target.value)" #instance="ngbTypeahead"
             placeholder="Select Destination" />
 
           <!-- <pre>Model: {{ modelDestination | json }}</pre> -->
         </div>
-        <div style="height: 40px" class="d-flex">
-          <input class="form-control" placeholder="yyyy-mm-dd" name="dp" [(ngModel)]="modelDatePicker" ngbDatepicker
-            #d="ngbDatepicker" />
-          <button class="btn btn-outline-secondary bi bi-calendar3" (click)="d.toggle()" type="button"></button>
+        <div class="w-25">
+          <input class="form-control date-field" placeholder="yyyy-mm-dd" name="dp" [(ngModel)]="modelDatePicker" ngbDatepicker
+            #d="ngbDatepicker" (click)="d.toggle()" />
+          <!-- <button class="btn btn-outline-secondary bi bi-calendar3" (click)="d.toggle()" type="button"></button> -->
         </div>
       </div>
-      <div class="col-md-3 d-flex justify-content-end">
+      <div class="col-md-2 d-flex justify-content-end">
         <button class="form-control find-schedule-btn" mat-raised-button>Find Schedule</button>
       </div>
     </div>
@@ -44,9 +44,9 @@
   <div class="container">
     <div class="row">
       <div class="col-md-12">
-        <mat-form-field>
-          <mat-label>Filter</mat-label>
-          <input matInput (keyup)="applyFilter($event)" placeholder="Ex. ium" #input>
+        <mat-form-field class="col-md-12 input-field-frame" appearance="outline">
+          
+          <input class="material-input-field" matInput (keyup)="applyFilter($event)" placeholder="Search By Date, Flight, Type ..." #input>
         </mat-form-field>
         <table style="width:100%" mat-table [dataSource]="dataSource" class="mat-elevation-z8">
 
@@ -102,7 +102,7 @@
           <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
           <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
         </table>
-        <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons
+        <mat-paginator class="mt-4" [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons
           aria-label="Select page of periodic elements">
         </mat-paginator>
       </div>

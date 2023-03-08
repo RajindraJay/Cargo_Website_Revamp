@@ -1,14 +1,65 @@
-$light-blue:#0088DD;
-$dark-blue:#153D8A;
-.flight-schedule-table-section{
-    .schedule-search-bar{
-        div{
-            margin-right: 1rem;
-        }
+$light-blue: #0088dd;
+$dark-blue: #153d8a;
+.flight-schedule-table-section {
+  min-height: 75vh;
+  .schedule-search-bar {
+    div {
+      margin-right: 1rem;
+      .origin-field,
+      .destination-field,
+      .date-field {
+        font-size: 15px !important;
+      }
     }
-    .find-schedule-btn{
-        background-color: $light-blue;
-        color: white;
+  }
+  .input-field-frame {
+    background-color: #f4f4f4;
+    padding: 1rem;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+  .find-schedule-btn {
+    background-color: $light-blue;
+    color: white;
+    font-size: 15px !important;
+  }
+
+  ::ng-deep {
+    .mat-form-field-appearance-outline .mat-form-field-infix {
+      padding: 0.4em 0 0.5em 0;
+      color: grey;
+    }
+    .input-field-frame {
+      .mat-form-field-wrapper {
+        padding-bottom: 0;
+      }
     }
 
+    .mat-elevation-z8 {
+      box-shadow: none !important;
+      border: 1px solid lightgray;
+      .mat-header-cell{
+        font-size:15px;
+        font-weight: 600;
+      }
+      .mat-cell{
+        font-size: small;
+        color: #808080;
+        font-weight: 500;
+      }
+      .mat-row:nth-child(even){
+        background-color:#e9eff3;
+    }
+            
+    .mat-row:nth-child(odd){
+        background-color: white;
+    }
+    }
+
+    .mat-form-field-outline {
+      color: lightgrey;
+      background-color: white;
+    }
+    
+  }
 }
