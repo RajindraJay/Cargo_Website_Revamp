@@ -14,9 +14,9 @@
 </div>
 
 <!-- PDF view Location-------->
-<div class="container mb-4">
+<div class="container document-selector-frame mb-4">
   <div class="row">
-    <div class="col-md-4">
+    <div class="col-md-5">
       <input
         type="number"
         class="yearpicker form-control yearpicker-styles"
@@ -24,7 +24,7 @@
         placeholder="Select Year"
       />
     </div>
-    <div class="col-md-4">
+    <div class="col-md-5">
       
       <select class="form-select select-docType" name="" id="">
         <option disabled selected>Select Document Type</option>
@@ -33,14 +33,14 @@
         <option value="3">Three</option>
       </select>
     </div>
-    <div class="col-md-1">
+    <div class="col-md-2">
       <button mat-raised-button class="view-doc w-100">View</button>
     </div>
   </div>
 </div>
-<div class="container">
+<div class="container pdf-frame">
   <div class="row">
-    <div style="height: 80vh" class="col-md-9 pdf-viewer-section">
+    <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
       <ngx-extended-pdf-viewer
         [src]="'assets/pdf/statistics/sample.pdf'"
         [showHandToolButton]="true"
@@ -49,8 +49,6 @@
         [(pageLabel)]="pageLabel"
         [showDownloadButton]="false"
         zoom="page-width"
-        theme="dark"
-        backgroundColor="#ffffff"
       >
       </ngx-extended-pdf-viewer>
     </div>
