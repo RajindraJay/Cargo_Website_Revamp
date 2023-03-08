@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-restricted-commodities',
@@ -18,6 +19,16 @@ export class RestrictedCommoditiesComponent implements OnInit {
       },
     ];
 
+    inquiryHeader = [
+      {
+        id: '1',
+        inq_heading: 'Restricted Commodities',
+        inq_desc:
+          "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and ",
+      },
+    ];
+    
+
 
     /**---------Restricted Commodity context------ */
     inquiryContent=[
@@ -33,9 +44,25 @@ export class RestrictedCommoditiesComponent implements OnInit {
       }
     ]
 
-    constructor() { }
+    constructor(private contentServices: ContentServices) { }
+    data: any = {
+      PageCode: 'PA002',
+      InnerPageCode: 'IP010',
+      CompoentList: ['COM060','COM061','COM062'],
+      LanguageCode: 'CLG001',
+    };
+
+    newinquiryHeader: any;
 
   ngOnInit(): void {
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.restrictedCommoditiesBanner = JSON.parse(result[0].subComponent);
+      this.inquiryHeader = JSON.parse(result[1].subComponent);
+      this.inquiryContent = JSON.parse(result[2].subComponent);
+    });
+    for(var commo of this.inquiryHeader){
+        this.newinquiryHeader = commo
+    }
   }
 
 }
