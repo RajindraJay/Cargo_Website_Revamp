@@ -16,6 +16,9 @@ export class UldsPgComponent implements OnInit {
         banner_image: 'assets/images/ulds-page/product-banner.jpg',
       },
     ];
+
+
+    
   constructor() { }
 
   ngOnInit(): void {
