@@ -69,7 +69,8 @@ import { HelpSupportComponent } from './pages/help-support/help-support.componen
 import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
 import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
-
+import {MatTableModule} from '@angular/material/table';
+import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -115,7 +116,8 @@ import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
         VolumeCalculatorComponent,
         HelpSupportComponent,
         RestrictedCommoditiesComponent,
-        ConditionsComponent
+        ConditionsComponent,
+        UldsPgComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
@@ -148,7 +150,8 @@ import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
         NgbDatepickerModule,
         NgbAlertModule,
         MatCheckboxModule,
-        NgxExtendedPdfViewerModule
+        NgxExtendedPdfViewerModule,
+        MatTableModule
     ]
 })
 export class AppModule { }

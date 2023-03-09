@@ -22,6 +22,7 @@ import { RequestQuoteComponent } from './pages/request-quote/request-quote.compo
 import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
 
 
@@ -152,6 +153,23 @@ const routes: Routes = [
                 },
                 {
                   label:'News Hightlights',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:UldsPgComponent,
+            path:'ulds',
+            data:{
+              title:'ULDs',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/home'
+                },
+                {
+                  label:'ULDs',
                   url:''
                 }
               ]

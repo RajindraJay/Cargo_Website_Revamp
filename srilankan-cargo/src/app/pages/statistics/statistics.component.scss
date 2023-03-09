@@ -1,19 +1,45 @@
 $light-blue: #0088dd;
-.yearpicker-styles,
-.select-docType {
-    font-size: small;
-    color: #545454;
-}
 
-.select-docType {
-    option .form-control {
-        padding: 1rem;
+
+.document-selector-frame{
+    background-color: #F4F4F4 !important;
+    padding: 1rem 0.8rem 1rem 0.8rem;
+    border-radius: 8px;
+    .yearpicker-styles,
+    .select-docType {
+        font-size: 15px;
+        color: #545454;
+    }
+    
+    .select-docType {
+        option .form-control {
+            padding: 1rem;
+        }
+    }
+
+    .view-doc {
+        background-color: $light-blue;
+        color: white;
     }
 }
 
-.view-doc {
-    background-color: $light-blue;
-    color: white;
+.pdf-frame{
+    margin-bottom:5rem;
+    background-color: #E8E8E8 !important;
+    padding-bottom: 1.5rem;
+    border-radius: 8px;
+    .pdf-viewer-section{
+        ::ng-deep{
+            ngx-extended-pdf-viewer #toolbarContainer{
+                background-color: #E8E8E8 !important;
+                padding:1rem 0rem 1rem 0rem;
+            }
+        }
+    }
+   
+    
 }
+
+
 
 
