@@ -1,5 +1,6 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import {PageEvent} from '@angular/material/paginator';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-news-highlights',
@@ -25,7 +26,7 @@ export class NewsHighlightsComponent implements OnInit {
       news_date:"12/02/2023",
       news_uploader:"Morbi2",
       news_content:"2SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
+      news_pin:"on"
     },
     {
       id:"3",
@@ -141,6 +142,17 @@ allNews_showPageSizeOptions = true;
 allNews_showFirstLastButtons = true;
 allNews_disabled = false;
 
+newRecentNewsData: any;
+
+getTopNews(){
+  for(var news of this.recentNewsData){
+    if(news.news_pin == 'on'){
+      this.newRecentNewsData = news
+    }
+
+  }
+}
+
   /*----change the paginations in the pagination---*/
 
   public getPaginatorDataAllNews(event: PageEvent): PageEvent {
@@ -148,9 +160,19 @@ allNews_disabled = false;
     this.allNews_highValue = this.allNews_lowValue + event.pageSize;
     return event;
   }
-  constructor() { }
-
+  constructor(private contentServices: ContentServices) { }
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP007',
+    CompoentList: ['COM054','COM055'],
+    LanguageCode: 'CLG001',
+  };
   ngOnInit(): void {
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.recentNewsData = JSON.parse(result[0].subComponent);
+      this.allNewsData = JSON.parse(result[1].subComponent);
+    });
+    this.getTopNews();
   }
 
 }

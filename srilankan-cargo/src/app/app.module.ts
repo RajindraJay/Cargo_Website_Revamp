@@ -63,8 +63,14 @@ import { HandlingReliabilityTableComponent } from './pages/handling-reliability/
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FacilitiesTabComponent } from './pages/facilities/facilities-tab/facilities-tab.component';
 import { ChargesComponent } from './pages/charges/charges.component';
-
-
+import { StatisticsComponent } from './pages/statistics/statistics.component';
+import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
+import { HelpSupportComponent } from './pages/help-support/help-support.component';
+import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
+import { ConditionsComponent } from './pages/conditions/conditions.component';
+import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
+import {MatTableModule} from '@angular/material/table';
+import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -106,6 +112,12 @@ import { ChargesComponent } from './pages/charges/charges.component';
         FacilitiesComponent,
         FacilitiesTabComponent,
         ChargesComponent,
+        StatisticsComponent,
+        VolumeCalculatorComponent,
+        HelpSupportComponent,
+        RestrictedCommoditiesComponent,
+        ConditionsComponent,
+        UldsPgComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
@@ -137,8 +149,9 @@ import { ChargesComponent } from './pages/charges/charges.component';
         NgbTypeaheadModule,
         NgbDatepickerModule,
         NgbAlertModule,
-        MatCheckboxModule
-       
+        MatCheckboxModule,
+        NgxExtendedPdfViewerModule,
+        MatTableModule
     ]
 })
 export class AppModule { }

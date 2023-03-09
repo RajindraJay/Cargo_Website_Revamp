@@ -14,24 +14,21 @@
   <div class="container">
     <h1>News Highlights</h1>
     <div class="row">
-      <div class="col-md-6">
+      <div class="col-md-6" >
         <div class="card pinned-news-card">
           <img
-            src="assets/images/news-highlights/news-1.jpg"
+            src={{newRecentNewsData.image_url}}
             class="card-img-top"
             alt="headnews"
           />
           <div class="card-body">
-            <p><i class="bi bi-clock"></i><span> 20/02/2023</span></p>
+            <p><i class="bi bi-clock"></i><span>{{newRecentNewsData.news_date}}</span></p>
             <h3 class="card-title">
-              SriLankan Cargo launch a new mobile application
+              {{newRecentNewsData.news_uploader}}
             </h3>
 
             <p class="card-text">
-              As an Airline SriLankan is continuously seeking ways to innovate
-              and stay on par with industry trends with the objective of
-              offering a superior service to its customers. Marking yet another
-              initiative ... Read More
+              {{newRecentNewsData.news_content}}
             </p>
             <div class="row">
               <div class="col-md-5 d-flex justify-content-between">
