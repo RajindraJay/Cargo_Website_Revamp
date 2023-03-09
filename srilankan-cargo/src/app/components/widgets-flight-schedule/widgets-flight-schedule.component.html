@@ -41,10 +41,10 @@
                       <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
                     </div>
                     <div class="col-md-4 col-12">
-                      <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelDestination"
-                        [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
-                        (click)="destinationClick$.next($any($event).target.value)"  #instance="ngbTypeahead"
-                        placeholder="Select Destination" />
+                      <input id="typeahead-focus" type="text" class="form-control destination-field" [(ngModel)]="modelDestination"
+            [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
+            (click)="destinationClick$.next($any($event).target.value)" #instance="ngbTypeahead"
+            placeholder="Select Destination" />
   
                       <!-- <pre>Model: {{ modelDestination | json }}</pre> -->
                     </div>

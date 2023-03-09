@@ -91,29 +91,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
        modelOrigin:any
        @ViewChild('instance', { static: true }) instanceOrigin:any;
        originFocus$ = new Subject<string>();
-     originClick$ = new Subject<string>();
-    //  searchOrigin: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
-    //    const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
-    //    const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
-    //    const inputFocus$ = this.originFocus$;
-   
-    //    return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
-    //      map((term) =>
-    //        (term === '' ? this.states : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1)).slice(0, 10),
-    //      ),
-    //    );
-    //  };
-    // searchOrigin: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
-    //   const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
-    //   const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
-    //   const inputFocus$ = this.originFocus$;
-    
-    //   return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
-    //     map((term) =>
-    //       (term === '' ? this.states.map(s => s.name) : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1).map(s => s.name)).slice(0, 10),
-    //     ),
-    //   );
-    // };
+       originClick$ = new Subject<string>();
 
     searchOrigin: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
       const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
@@ -135,28 +113,6 @@ export class WidgetsFlightScheduleComponent implements OnInit {
      @ViewChild('instance', { static: true }) instanceDestination:any;
      destinationFocus$ = new Subject<string>();
    destinationClick$ = new Subject<string>();
-  //  searchDestination: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
-  //    const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
-  //    const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
-  //    const inputFocus$ = this.destinationFocus$;
-   
-  //    return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
-  //      map((term) =>
-  //        (term === '' ? this.states : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1)).slice(0, 10),
-  //      ),
-  //    );
-  //  };
-  // searchDestination: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
-  //   const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
-  //   const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceDestination.isPopupOpen()));
-  //   const inputFocus$ = this.destinationFocus$;
-  
-  //   return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
-  //     map((term) =>
-  //       (term === '' ? this.states.map(s => s.name) : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1).map(s => s.name)).slice(0, 10),
-  //     ),
-  //   );
-  // };
 
   searchDestination: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
     const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());

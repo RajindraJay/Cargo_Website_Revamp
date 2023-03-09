@@ -24,6 +24,13 @@ import { JwtHelperService } from '@auth0/angular-jwt';
 import { MatPaginator } from '@angular/material/paginator';
 import { MatTableDataSource } from '@angular/material/table';
 declare let $: any;
+
+//get departure airport details
+declare function gettdepartureairports(): any;
+
+//get departure airport details
+declare function getarrivalairports(data: any): any;
+
 @Component({
   selector: 'app-flight-schedule',
   templateUrl: './flight-schedule.component.html',
@@ -115,64 +122,50 @@ export class FlightScheduleComponent implements AfterViewInit {
     scheduleTimeOfDepature: any;
     scheduleTimeOfArrival: any;
   }[] = [];
+
+  
+  departure_airports :{name: string, code: string}[] = [];
+  arival_airports :{name: string, code: string}[] = [];
+
   /*-----origin dropdown handler-----*/
   modelOrigin: any;
   @ViewChild('instance', { static: true }) instanceOrigin: any;
   originFocus$ = new Subject<string>();
   originClick$ = new Subject<string>();
-  searchOrigin: OperatorFunction<string, readonly string[]> = (
-    text$: Observable<string>
-  ) => {
-    const debouncedText$ = text$.pipe(
-      debounceTime(200),
-      distinctUntilChanged()
-    );
-    const clicksWithClosedPopup$ = this.originClick$.pipe(
-      filter(() => !this.instanceOrigin.isPopupOpen())
-    );
-    const inputFocus$ = this.originFocus$;
 
-    return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
-      map((term) =>
-        (term === ''
-          ? this.states
-          : this.states.filter(
-              (v) => v.toLowerCase().indexOf(term.toLowerCase()) > -1
-            )
-        ).slice(0, 10)
-      )
-    );
-  };
+    searchOrigin: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
+      const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
+      const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
+      const inputFocus$ = this.originFocus$;
+    
+      return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
+        map((term) =>
+          (term === '' ? this.departure_airports.map(d => d.name + ' (' + d.code + ')') :
+           this.departure_airports.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1 || v.code.toLowerCase().indexOf(term.toLowerCase()) > -1)
+                                   .map(d => d.name + ' (' + d.code + ')')).slice(0, 10),
+        ),
+      );
+    };
 
   /*-----destination dropdown handler-------*/
   modelDestination: any;
   @ViewChild('instance', { static: true }) instanceDestination: any;
   destinationFocus$ = new Subject<string>();
   destinationClick$ = new Subject<string>();
-  searchDestination: OperatorFunction<string, readonly string[]> = (
-    text$: Observable<string>
-  ) => {
-    const debouncedText$ = text$.pipe(
-      debounceTime(200),
-      distinctUntilChanged()
-    );
-    const clicksWithClosedPopup$ = this.destinationClick$.pipe(
-      filter(() => !this.instanceOrigin.isPopupOpen())
-    );
-    const inputFocus$ = this.destinationFocus$;
 
+  searchDestination: OperatorFunction<string, readonly string[]> = (text$: Observable<string>) => {
+    const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
+    const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceDestination.isPopupOpen()));
+    const inputFocus$ = this.destinationFocus$;
+  
     return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
       map((term) =>
-        (term === ''
-          ? this.states
-          : this.states.filter(
-              (v) => v.toLowerCase().indexOf(term.toLowerCase()) > -1
-            )
-        ).slice(0, 10)
-      )
+        (term === '' ? this.arival_airports.map(d => d.name + ' (' + d.code + ')') :
+         this.arival_airports.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1 || v.code.toLowerCase().indexOf(term.toLowerCase()) > -1)
+                                 .map(d => d.name + ' (' + d.code + ')')).slice(0, 10),
+      ),
     );
   };
-
   /*---------Date picker handlers----*/
   modelDatePicker: any;
 
@@ -185,6 +178,7 @@ export class FlightScheduleComponent implements AfterViewInit {
 
   //Flight schedule data
   @ViewChild(MatPaginator) paginator!: MatPaginator;
+  
   flight_schedule = [
     {
       arrivalAirportCode: 'MEL',
@@ -254,7 +248,9 @@ export class FlightScheduleComponent implements AfterViewInit {
   constructor(
     private contentService: ContentServices,
     private http: HttpClient
-  ) {}
+  ) {
+    this.departure_airports = gettdepartureairports();
+  }
   ngAfterViewInit(): void {
     this.dataSource.paginator = this.paginator;
   }
@@ -297,6 +293,18 @@ export class FlightScheduleComponent implements AfterViewInit {
         });
     }
   }
+
+  get_arrivalairports(depcode: any) {
+    console.log(depcode)
+    
+    var departSplitArr=depcode.split(" (");
+    if(departSplitArr[1]!=null){
+      console.log(departSplitArr[1].substr(0,3));
+      this.arival_airports = getarrivalairports(departSplitArr[1].substr(0,3));
+      console.log(this.arival_airports)
+    }
+  }
+
   applyFilter(event: Event) {
     const filterValue = (event.target as HTMLInputElement).value;
     this.dataSource.filter = filterValue.trim().toLowerCase();
