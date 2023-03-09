@@ -70,6 +70,7 @@ import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/r
 import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
 import {MatTableModule} from '@angular/material/table';
+import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -115,7 +116,8 @@ import {MatTableModule} from '@angular/material/table';
         VolumeCalculatorComponent,
         HelpSupportComponent,
         RestrictedCommoditiesComponent,
-        ConditionsComponent
+        ConditionsComponent,
+        UldsPgComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
