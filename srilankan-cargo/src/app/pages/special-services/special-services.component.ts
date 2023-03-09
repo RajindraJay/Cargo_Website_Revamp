@@ -1,4 +1,6 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
+import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 
 @Component({
   selector: 'app-special-services',
@@ -87,9 +89,24 @@ export class SpecialServicesComponent implements OnInit {
     },
  
   ]
-  constructor() { }
-
+  constructor(private contentServices: ContentServices,config: NgbModalConfig) {
+    config.backdrop = 'static';
+    config.keyboard = false;
+   }
+   data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP011',
+    CompoentList: ['COM047','COM048'],
+    LanguageCode: 'CLG001',
+  };
   ngOnInit(): void {
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.specialServicesBanner = JSON.parse(result[0].subComponent);
+      this.specialServicesData = JSON.parse(result[1].subComponent);
+      this.specialServicesData.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
+    });
   }
 
 }

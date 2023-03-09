@@ -35,7 +35,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   newsHighlightItems = [
     {
       news_id: '1',
-      news_title: 'Our Story O',
+      news_title: 'Our Story',
       news_desc:
         'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
       news_image:
