@@ -1,1 +1,30 @@
-<p>gsa-advertisements works!</p>
+<!-- Main Banner -->
+<app-page-banner [banner_data]="gsaAdBanner[0]"></app-page-banner>
+
+<!-- Bread Crumb Section -->
+<div class="breadcrumb-section">
+    <div class="container ps-0">
+        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+    </div>
+</div>
+
+<!-- advertisement viewer -->
+<div class="container pdf-frame">
+    <div class="row">
+      <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
+        <ngx-extended-pdf-viewer
+          [src]="'assets/pdf/statistics/sample.pdf'"
+          [showHandToolButton]="true"
+          [showPresentationModeButton]="true"
+          [(page)]="page"
+          [(pageLabel)]="pageLabel"
+          [showDownloadButton]="false"
+          [showDrawEditor]="false"
+          zoom="90%"
+          [sidebarVisible]="true"
+        >
+        </ngx-extended-pdf-viewer>
+      </div>
+    </div>
+  </div>

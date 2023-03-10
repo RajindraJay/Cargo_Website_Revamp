@@ -187,7 +187,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'About Us/GSA-Advertisements',
+                  label:'About Us / GSA-Advertisements',
                   url:''
                 }
               ]
