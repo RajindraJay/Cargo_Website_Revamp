@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { PDFProgressData } from 'ng2-pdf-viewer/src/app/pdf-viewer/pdf-viewer.module';
 import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 @Component({
   selector: 'app-gsa-advertisements',
@@ -6,6 +7,7 @@ import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
   styleUrls: ['./gsa-advertisements.component.scss']
 })
 export class GsaAdvertisementsComponent implements OnInit {
+  reload=true;
     /*-----Main Banner-----------*/
     gsaAdBanner = [
       {
@@ -17,14 +19,25 @@ export class GsaAdvertisementsComponent implements OnInit {
       },
     ];
 
-    public page = 2;
-    public pageLabel!: string;
+    public page_1 = 5;
+    public pageLabel_1!: string;
 
   constructor() {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
    }
 
   ngOnInit(): void {
+    if (!localStorage.getItem('foo')) { 
+      localStorage.setItem('foo', 'no reload') 
+      location.reload() 
+    } else {
+      localStorage.removeItem('foo') 
+      
+    }
   }
+
+ 
+
+ 
 
 }

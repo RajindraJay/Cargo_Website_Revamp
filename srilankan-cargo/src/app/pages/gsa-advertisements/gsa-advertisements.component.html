@@ -14,15 +14,15 @@
     <div class="row">
       <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
         <ngx-extended-pdf-viewer
-          [src]="'assets/pdf/statistics/sample.pdf'"
+          [src]="'assets/pdf/statistics/aerlingus_seat_maps.pdf'"
           [showHandToolButton]="true"
           [showPresentationModeButton]="true"
-          [(page)]="page"
-          [(pageLabel)]="pageLabel"
+          [(pageLabel)]="pageLabel_1"
           [showDownloadButton]="false"
           [showDrawEditor]="false"
-          zoom="90%"
+          zoom="page-fit"
           [sidebarVisible]="true"
+          disableHistory="true"
         >
         </ngx-extended-pdf-viewer>
       </div>
