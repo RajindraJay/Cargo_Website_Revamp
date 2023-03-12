@@ -17,12 +17,14 @@
           [src]="'assets/pdf/statistics/aerlingus_seat_maps.pdf'"
           [showHandToolButton]="true"
           [showPresentationModeButton]="true"
-          [(pageLabel)]="pageLabel_1"
+          
           [showDownloadButton]="false"
           [showDrawEditor]="false"
           zoom="page-fit"
           [sidebarVisible]="true"
           disableHistory="true"
+          class="pdf-gsa-advertisements"
+          *ngIf="pdfView"
         >
         </ngx-extended-pdf-viewer>
       </div>
