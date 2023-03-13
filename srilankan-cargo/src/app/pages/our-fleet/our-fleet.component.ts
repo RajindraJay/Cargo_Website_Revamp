@@ -32,9 +32,9 @@ export class OurFleetComponent implements OnInit {
   ourFleetBannerData = [
     {
       id: '1',
-      banner_heading: 'Our Fleet offline',
+      banner_heading: 'Our Fleet',
       banner_desc:
-        '<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+        'SriLankan Airlines currently has an all-Airbus fleet of 23 modern, sophisticated aircraft which includes:Twelve A330 (long haul) eleven A320/A321 aircraft (medium haul) .',
       banner_image: 'assets/images/our-fleet/our-fleet-banner.jpg',
     },
   ];
@@ -45,7 +45,7 @@ export class OurFleetComponent implements OnInit {
       id: '1',
       thumb_view_type:"slider",
       thumb_btn_redirect:"off",
-      thumb_title: 'Airbus A330-300 Offline',
+      thumb_title: 'Airbus A330 - 300',
       thumb_images_visibility:'',
       thumb_images: [
         'assets/images/our-fleet/fleet-images/flight-1.jpg',
@@ -62,13 +62,13 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of seven A330-300 aircrafts that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 15,000 kgs in Medium-haul and 10,000 kgs in Long-haul travel with a volume of 78 cubic Metres.</span></font><br></p>',
     },
     {
-      id: '1',
+      id: '2',
       thumb_view_type:"slider",
       thumb_btn_redirect:"off",
-      thumb_title: 'Airbus A330-300 Offline',
+      thumb_title: 'Airbus A330 - 200',
       thumb_images_visibility:'',
       thumb_images: [
         'assets/images/our-fleet/fleet-images/flight-4.jpg',
@@ -85,13 +85,13 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of five A330-200 aircrafts that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 13,000 kgs in Medium-haul and 8,000 kgs in Long-haul travel with a volume of 68 cubic Metres.</span></font><br></p>',
     },
     {
       id: '1',
       thumb_view_type:"slider",
       thumb_btn_redirect:"off",
-      thumb_title: 'Airbus A330-300 Offline',
+      thumb_title: 'Airbus A320',
       thumb_images_visibility:'',
       thumb_images: [
         'assets/images/our-fleet/fleet-images/flight-7.jpg',
@@ -99,15 +99,55 @@ export class OurFleetComponent implements OnInit {
         'assets/images/our-fleet/fleet-images/flight-9.jpg',
       ],
       thumb_btn_one_label:'Seat Map',
-      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf', 
+      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf',
       thumb_btn_one_redirectLink:'',
       thumb_btn_two_label:'Fleat info',
       thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
-      thumb_content:'<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of five A320 aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kgs of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
     },
-    
+    {
+      id: '1',
+      thumb_view_type:"slider",
+      thumb_btn_redirect:"off",
+      thumb_title: 'Airbus A320 neo',
+      thumb_images_visibility:'',
+      thumb_images: [
+        'assets/images/our-fleet/fleet-images/flight-7.jpg',
+        'assets/images/our-fleet/fleet-images/flight-8.jpg',
+        'assets/images/our-fleet/fleet-images/flight-9.jpg',
+      ],
+      thumb_btn_one_label:'Seat Map',
+      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf',
+      thumb_btn_one_redirectLink:'',
+      thumb_btn_two_label:'Fleat info',
+      thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
+      thumb_btn_two_redirectLink:'',
+      thumb_btn_two_icon:'bi bi-info-circle',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of two A320-NEO aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kgs of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
+    },
+    {
+      id: '1',
+      thumb_view_type:"slider",
+      thumb_btn_redirect:"off",
+      thumb_title: 'Airbus A321 neo',
+      thumb_images_visibility:'',
+      thumb_images: [
+        'assets/images/our-fleet/fleet-images/flight-7.jpg',
+        'assets/images/our-fleet/fleet-images/flight-8.jpg',
+        'assets/images/our-fleet/fleet-images/flight-9.jpg',
+      ],
+      thumb_btn_one_label:'Seat Map',
+      thumb_btn_one_resources:'/assets/pdf/our-fleet/Seatmap-A350.pdf',
+      thumb_btn_one_redirectLink:'',
+      thumb_btn_two_label:'Fleat info',
+      thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
+      thumb_btn_two_redirectLink:'',
+      thumb_btn_two_icon:'bi bi-info-circle',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of four A321-NEO aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 4,000 kgs of cargo with a volume of 25 cubic Metres.</span></font><br></p>',
+    },
+
   ];
 
   /*---thumbs gallery config file-----*/
