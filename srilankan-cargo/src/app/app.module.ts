@@ -72,6 +72,7 @@ import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
 import {MatTableModule} from '@angular/material/table';
 import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-advertisements.component';
+import { UldsTabComponent } from './pages/ulds-pg/ulds-tab/ulds-tab.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -119,7 +120,8 @@ import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-adver
         RestrictedCommoditiesComponent,
         ConditionsComponent,
         UldsPgComponent,
-        GsaAdvertisementsComponent
+        GsaAdvertisementsComponent,
+        UldsTabComponent
     ],
     providers: [],
     bootstrap: [AppComponent],

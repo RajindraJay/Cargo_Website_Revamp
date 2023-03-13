@@ -32,7 +32,5 @@ export class GsaAdvertisementsComponent implements OnInit {
     setTimeout(() => (this.pdfView = true), 10);
   }
 
-  ngAfterViewInit() {
-    console.log(localStorage.getItem('url'));
-  }
+
 }

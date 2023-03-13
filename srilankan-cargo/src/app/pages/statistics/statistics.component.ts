@@ -62,10 +62,7 @@ export class StatisticsComponent implements OnInit {
     
   }
 
-  
-  ngAfterViewInit() {
-    console.log(localStorage.getItem("url"));
-  }
+
   
 
 }
