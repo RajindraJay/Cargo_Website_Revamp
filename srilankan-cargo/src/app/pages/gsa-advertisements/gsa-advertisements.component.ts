@@ -19,8 +19,9 @@ export class GsaAdvertisementsComponent implements OnInit {
     },
   ];
 
-  // public page_1 = 5;
-  // public pageLabel_1!: string;
+
+  /**----------GSA Advertisements------- */
+  gsaAdertisements="assets/pdf/gsa-advertisements/sample.pdf"
 
   constructor() {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
