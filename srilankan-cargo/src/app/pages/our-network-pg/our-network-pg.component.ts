@@ -24,9 +24,9 @@ export class OurNetworkPgComponent implements OnInit {
   ourNetworkBannerData = [
     {
       id: '1',
-      banner_heading: 'Our Network offline',
+      banner_heading: 'Our Network',
       banner_desc:
-        '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.&nbsp;</p><p>Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellu</p>',
+        'Fast and reliable services to a global network of destinations, further expanded through partnerships',
       banner_image: 'assets/images/our-network/net-3.jpg',
     },
   ];
@@ -35,8 +35,8 @@ export class OurNetworkPgComponent implements OnInit {
   contentDataset = [
     {
       id: '1',
-      networkcontent_title: 'Connecting your cargo with the world offline',
-      networkcontent_desc: '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>',
+      networkcontent_title: 'Global Connectivity',
+      networkcontent_desc: '<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">SriLankan Cargo provides connectivity to its global network of 34 destinations in 21 countries across Europe, the Middle East, South Asia, Southeast Asia, the Far East and Australia. Leveraging road and partner networks, we provide our customers with the flexibility to move cargo further beyond the destinations we serve. This includes utilizing road networks to connect domestic and international destinations in Europe,&nbsp; the Far East, the Middle East, India and Australia. Our extensive partner network also further expands our reach, helping us to serve over 200 destinations, worldwide.</span></font><br></p>',
     }
   ]
 
