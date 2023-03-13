@@ -43,7 +43,7 @@ export class SpecialServicesComponent implements OnInit {
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>Sending a sample, gift or personal belongings? Save money and time with Bag It from SriLankan Cargo. Just bag your stuff and ship it conveniently with the whole process completed under one roof on the same day<br></p>',
     },
     {
       id: '1',
@@ -64,7 +64,7 @@ export class SpecialServicesComponent implements OnInit {
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>Urgent delivery? UL Express will provide airport-to-airport top-priority carriage with guaranteed upliftment! When speed and service matter the most, this product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis.<br></p>',
     },
     {
       id: '1',
@@ -85,7 +85,7 @@ export class SpecialServicesComponent implements OnInit {
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">Our all new A330-300s come with a range of novelties where the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>Large or oversized shipment with special requirements? We can arrange a chartered flight specifically for you on demand.&nbsp;<br></p>',
     },
  
   ]
