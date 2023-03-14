@@ -19,7 +19,15 @@
 
             </div>
             <!-- responsible for single image sections -->
-            <div class="single-image-section {{thumbImagesStatus}}" *ngIf="imageSilerView==false"><img class="img-fluid" *ngFor="let eachImage of thumbGalleryData.thumb_images" src="{{eachImage}}" alt="each image" /></div>
+            <div class="single-image-section {{thumbImagesStatus}}" *ngIf="imageSilerView==false">
+                <lightgallery [settings]="settings" >
+                    <a *ngFor="let eachImage of thumbGalleryData.thumb_images" href="{{eachImage}}">
+                        <img class="img-fluid"  src="{{eachImage}}" alt="" />
+                    </a>
+                </lightgallery>
+                
+                
+            </div>
         </div>
         <div class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.thumb_content
         "></div>

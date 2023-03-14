@@ -1,6 +1,6 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
-
+import lgZoom from 'lightgallery/plugins/zoom';
 import {
   ModalDismissReasons,
   NgbActiveModal,
@@ -16,6 +16,7 @@ import SwiperCore, {
   Thumbs,
 } from 'swiper';
 import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.component';
+import { BeforeSlideDetail } from 'lightgallery/lg-events';
 // install Swiper modules
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
@@ -27,6 +28,15 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
 })
 export class ThumbsGalleryViewerComponent implements OnInit {
   @Input() thumbGalleryData: any;
+  settings = {
+    counter: false,
+    plugins: [lgZoom]
+  };
+
+  onBeforeSlide = (detail: BeforeSlideDetail): void => {
+    const { index, prevIndex } = detail;
+    console.log(index, prevIndex);
+  };
 
   //control the thumb events
   thumbsSwiper: any;

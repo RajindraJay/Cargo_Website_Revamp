@@ -332,7 +332,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
         thumb_images: [
-
+          "assets/images/cargo-center/acceptance-cut -off time.png"
         ],
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
