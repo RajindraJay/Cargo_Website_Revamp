@@ -43,7 +43,7 @@ export class SpecialServicesComponent implements OnInit {
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p>Sending a sample, gift or personal belongings? Save money and time with Bag It from SriLankan Cargo. Just bag your stuff and ship it conveniently with the whole process completed under one roof on the same day<br></p>',
+      thumb_content:'<p>“Bag It” by SriLankan Cargo is a value added service offered to Walk-in Customers and Agents operating out of Colombo to airfreight shipments of personal belongings, gift items and samples to over 34 worldwide destinations.</p><p><br></p><p>It is a faster, cheaper and safer service to get shopping and personal belongings home and could be utilized by non-travelers as well. Electrical and electronic items, sealed/canned food and Ceramic/Noritake factory packed items are some of the other commodities that could also be included in the packages.</p><p>All related Airline and Customs formalities could be completed under one roof from Monday to Friday between 1000 – 1400 hours at the</p><p><br></p><p>SriLankan Airlines Cargo “Bag-It” Office</p><p>3G-17, Block 3,&nbsp;</p><p>BMICH,&nbsp;</p><p>Bauddhaloka Mawatha,</p><p>Colombo 07,&nbsp;</p><p>Sri Lanka.</p><p><br></p><p>For further information please contact</p><p>Hashir Mobile 071 021 3255</p><p>E mail hashir.mohamed@srilankan.com</p><div><br></div>',
     },
     {
       id: '1',
@@ -87,7 +87,7 @@ export class SpecialServicesComponent implements OnInit {
       thumb_btn_two_icon_visibility:'',
       thumb_content:'<p>Large or oversized shipment with special requirements? We can arrange a chartered flight specifically for you on demand.&nbsp;<br></p>',
     },
- 
+
   ]
   constructor(private contentServices: ContentServices,config: NgbModalConfig) {
     config.backdrop = 'static';
