@@ -42,7 +42,7 @@ export class FacilitiesComponent implements OnInit {
         id:'1',
         icon_type:'fas fa-snowflake fa-2x',
         facilitiy_title:'Cold Storage',
-        facility_desc:'<p><br></p><table class="table table-bordered"><tbody><tr><td><br></td><td><b>Space</b><br></td><td><b>Temperature</b><br></td></tr><tr><td><font color="#085294"><b>Unitized Cargo</b></font><br></td><td>4 PMCs at a Time<br></td><td>0 to – (20) C<br></td></tr><tr><td><br></td><td>2 PMCs at a Time<br></td><td>+2 to +8 C<br></td></tr><tr><td><br></td><td>6 PMCs at a Time<span style="white-space:pre">\t</span><br></td><td>+2 to +8 C<br></td></tr><tr><td><br></td><td><br></td><td><br></td></tr><tr><td><font color="#085294"><b>Loose Cargo</b></font></td><td>90 CBM</td><td>+2 to +8C<br></td></tr><tr><td><br></td><td>96 CBM<br></td><td>+2 to +8C<br></td></tr><tr><td><br></td><td>280 CBM<br></td><td>+15 to +25C<br></td></tr></tbody></table><p><br></p>'
+        facility_desc:'<table class="table table-bordered"><tbody><tr><td><br></td><td><b>Space</b><br></td><td><b>Temperature</b><br></td></tr><tr><td><font color="#085294"><b>Unitized Cargo</b></font><br></td><td>4 PMCs at a Time<br></td><td>0 to – (20) C<br></td></tr><tr><td><br></td><td>2 PMCs at a Time<br></td><td>+2 to +8 C<br></td></tr><tr><td><br></td><td>6 PMCs at a Time<span style="white-space:pre">\t</span><br></td><td>+2 to +8 C<br></td></tr><tr><td><br></td><td><br></td><td><br></td></tr><tr><td><font color="#085294"><b>Loose Cargo</b></font></td><td>90 CBM</td><td>+2 to +8C<br></td></tr><tr><td><br></td><td>96 CBM<br></td><td>+2 to +8C<br></td></tr><tr><td><br></td><td>280 CBM<br></td><td>+15 to +25C<br></td></tr></tbody></table><p><br></p>'
       },
       {
         id:'1',

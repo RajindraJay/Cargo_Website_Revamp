@@ -41,11 +41,14 @@
                 himenaeos.</p>
             <div class="container">
                 <div class="row d-flex justify-content-around">
-                    <div *ngFor="let facility of airportFacilities" class="col-md-3 facility-frame p-1 m-3">
-                        <div class="logo-section d-flex justify-content-center m-2"><i
+                    <div *ngFor="let facility of airportFacilities" class="col-lg-3 col-md-3 facility-frame mb-3" style="width:330px;padding:10px 10px ">
+                        <div class="logo-section d-flex justify-content-center m-1"><i
                                 class="{{facility.icon_type}}"></i></div>
                         <h4>{{facility.facilitiy_title}}</h4>
-                        <p [innerHTML]="facility.facility_desc"></p>
+                      <div class="facility-desc" >
+<p [innerHTML]="facility.facility_desc"></p>
+                      </div>
+
                     </div>
                 </div>
             </div>
