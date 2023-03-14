@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component,Input, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-handling-reliability-table',
@@ -6,7 +6,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./handling-reliability-table.component.scss']
 })
 export class HandlingReliabilityTableComponent implements OnInit {
-
+  @Input() handlingData:any
   constructor() { }
 
   ngOnInit(): void {
