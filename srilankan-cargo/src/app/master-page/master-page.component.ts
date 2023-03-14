@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
+declare let $:any
 
 // declare function test():any;
 @Component({
@@ -43,6 +44,11 @@ export class MasterPageComponent implements OnInit {
 
   ngOnInit(): void {
     // console.log(this.city);
+    var bar = new $.peekABar({
+      html: 'Web Site Currently Offline',
+      position: 'bottom',
+  });
+  bar.show();
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.latestNewsItems = JSON.parse(result[0].subComponent);
