@@ -136,7 +136,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'Flight Schedule',
+                  label:'About Us / Flight Schedule',
                   url:''
                 }
               ]
@@ -170,7 +170,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'ULDs',
+                  label:'About Us / ULDs',
                   url:''
                 }
               ]
