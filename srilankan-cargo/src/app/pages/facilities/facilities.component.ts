@@ -74,7 +74,7 @@ export class FacilitiesComponent implements OnInit {
     facilitiesContact=[
       {
         id:"1",
-        label:"Customer Support Unit ( 24 Hrs Operation)",
+        label:"Customer Support Unit (24 Hrs Operation)",
         tel:['019733 3222'],
         tel_visibility:'',
         fax:['019733 5268'],

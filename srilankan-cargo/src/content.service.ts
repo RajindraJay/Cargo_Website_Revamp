@@ -10,8 +10,10 @@ import { environment } from './environments/environment';
 export class ContentServices {
 
     // baseUrl: string = 'http://localhost:5268/'
-     baseUrl: string = 'http://192.168.3.81/server/'
-    //baseUrl: string = 'http://cargotest.srilankan.com/server/'
+    // baseUrl: string = 'http://192.168.3.81/server/'
+  /*-----Testing purposes--offline mode------*/
+  // baseUrl: string = ''
+    baseUrl: string = 'http://cargotest.srilankan.com/server/'
     cargoAPIURL: string = 'https://localhost:7082/'
     token: string = ''
     constructor(private http: HttpClient) { }

@@ -38,83 +38,20 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;line-height:19.2pt"><span style="font-size:9.5pt;font-family:\n' +
-          '&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;color:#666666">All\n' +
-          'items of cargo need to be delivered to the acceptance counter at Bandaranaike\n' +
-          'International Airport, SriLankan Cargo terminal 5, Katunayake for air\n' +
-          'transportation. SriLankan Airlines is the sole ground handling agent at BIA.<br>\n' +
-          'Accepting and handling of any type of cargo is done by dedicated, trained and\n' +
-          'qualified SriLankan staff at BIA. We provide 24/7 services at SriLankan Cargo\n' +
-          'terminal.<br>\n' +
-          'A shipment cannot be transported by air without being booked and only booked\n' +
-          'shipments are accepted for air transportation at the acceptance counter. The\n' +
-          'shipper/agent should ensure that all items of cargo should fulfil the below\n' +
-          'criteria.<o:p></o:p></span></p><p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">\n' +
-          '\n' +
-          '</p><ul type="disc">\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Reservation – this could be\n' +
-          '     done in advance through any carrier which operates to Colombo or via\n' +
-          '     Colombo to other destinations. Mostly, the airlines’ sales teams make\n' +
-          '     reservations, however this could be done online via the airlines’ websites\n' +
-          '     as well.<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Airway bill number- unique\n' +
-          '     number is allocated for each shipment indicating shipper/consignee details\n' +
-          '     and all other information.<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Shipper/freight forwarder or\n' +
-          '     his authorized agent is liable to declare following shipment details in\n' +
-          '     the Acceptance Declaration Form (ADF) or e-AWB in order to deliver cargo\n' +
-          '     to the acceptance counter. Shipper/freight forwarder or his authorized\n' +
-          '     agent could tender the goods to the acceptance counter, provided that they\n' +
-          '     comply with the regulatory and other requirements.<o:p></o:p></span></li>\n' +
-          ' <ul type="disc">\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">AWB number<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Shipper’s/agent’s name<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Shipper’s/agents contact\n' +
-          '      number<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Number of pieces and weight<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Dimension and volume of the\n' +
-          '      package/s<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Flight information (flight\n' +
-          '      no/date, final destination, transfer point etc.)<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Declaration for non-dangerous\n' +
-          '      goods<o:p></o:p></span></li>\n' +
-          '  <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '      auto;text-align:justify;line-height:19.2pt;mso-list:l0 level2 lfo1;\n' +
-          '      tab-stops:list 1.0in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '      mso-fareast-font-family:&quot;Times New Roman&quot;">Security declaration<o:p></o:p></span></li>\n' +
-          ' </ul>\n' +
-          '</ul>',
+        thumb_content:'<div><p>All items of cargo need to be delivered to the acceptance counter at Bandaranaike International Airport, SriLankan Cargo terminal 5, Katunayake for air transportation. SriLankan Airlines is the sole ground handling agent at BIA.</p>\n' +
+          '  <p>Accepting and handling of any type of cargo is done by dedicated, trained and qualified SriLankan staff at BIA. We provide 24/7 services at SriLankan Cargo terminal.</p>\n' +
+          '  <p>A shipment cannot be transported by air without being booked and only booked shipments are accepted for air transportation at the acceptance counter. The shipper/agent should ensure that all items of cargo should fulfil the below criteria.</p>\n' +
+          '  \t<ul><li>Reservation – this could be done in advance through any carrier which operates to Colombo or via Colombo to other destinations. Mostly, the airlines’ sales teams make reservations, however this could be done online via the airlines’ websites as well.</li>\n' +
+          '      <li>Airway bill number- unique number is allocated for each shipment indicating shipper/consignee details and all other information.</li>\n' +
+          '      <li>Shipper/freight forwarder or his authorized agent is liable to declare following shipment details in the Acceptance Declaration Form (ADF) or e-AWB in order to deliver cargo to the acceptance counter. Shipper/freight forwarder or his authorized agent could tender the goods to the acceptance counter, provided that they comply with the regulatory and other requirements.</li></ul></div>\n' +
+          '        <ul><li style="margin-left: 50px;">AWB number</li>\n' +
+          '          <li style="margin-left: 50px;">Shipper’s/agent’s name</li>\n' +
+          '          <li style="margin-left: 50px;">Shipper’s/agents contact number</li>\n' +
+          '          <li style="margin-left: 50px;">Number of pieces and weight</li>\n' +
+          '          <li style="margin-left: 50px;">Dimension and volume of the package/s</li>\n' +
+          '          <li style="margin-left: 50px;">Flight information (flight no/date, final destination, transfer point etc.)</li>\n' +
+          '          <li style="margin-left: 50px;">Declaration for non-dangerous goods</li>\n' +
+          '          <li style="margin-left: 50px;">Security declaration</li></ul>',
       },
       {
         id: '1',
@@ -132,60 +69,14 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt"><span style="font-size:\n' +
-          '9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          'color:#666666">Necessary approvals must be obtained from the relevant\n' +
-          'regulatory authorities before uplifting the shipment. Regulatory approvals for\n' +
-          'special cargo (depending on the nature of commodity) must be obtained from the\n' +
-          'state authorities listed below.<o:p></o:p></span></p><ul type="disc">\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Sri Lanka Customs -&nbsp;</span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;;color:#3366FF"><a href="http://www.customs.gov.lk/"><span style="color: rgb(51, 102, 255);">http://www.customs.gov.lk</span></a></span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;"><o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Animal Quarantine\n' +
-          '     Department-&nbsp;</span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;;color:#3366FF"><a href="http://www.daph.gov.lk/"><span style="color: rgb(51, 102, 255);">http://www.daph.gov.lk</span></a></span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;"><o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Plant Quarantine Department-&nbsp;</span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;;color:#3366FF"><a href="https://www.doa.gov.lk/"><span style="color: rgb(51, 102, 255);">https://www.doa.gov.lk</span></a></span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;"><o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Atomic Energy Regulatory\n' +
-          '     Council for Radioactive shipments-&nbsp;</span><span style="font-size:\n' +
-          '     9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          '     color:#3366FF"><a href="http://www.aerc.gov.lk/"><span style="color: rgb(51, 102, 255);">http://www.aerc.gov.lk</span></a></span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;"><o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Civil Aviation Authority of Sri\n' +
-          '     Lanka for class 1 Dangerous Goods, Weapons including Sport guns</span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;;color:#3366FF"><a href="http://www.caa.lk/"><span style="color: rgb(51, 102, 255);">http://www.caa.lk/</span></a></span><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;"><o:p></o:p></span></li>\n' +
-          '</ul><p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;line-height:19.2pt">\n' +
+        thumb_content:'<p>Necessary approvals must be obtained from the relevant regulatory authorities before uplifting the shipment. Regulatory approvals for special cargo (depending on the nature of commodity) must be obtained from the state authorities listed below.</p>\n' +
+          '<ul><li>Sri Lanka Customs - <a href="http://www.customs.gov.lk" target="_blank">http://www.customs.gov.lk</a></li>\n' +
+          '  <li>Animal Quarantine Department - <a href="http://www.daph.gov.lk" target="_blank">http://www.daph.gov.lk</a></li>\n' +
+          '  <li>Plant Quarantine Department - <a href="https://www.doa.gov.lk" target="_blank">https://www.doa.gov.lk</a></li>\n' +
+          '  <li>Atomic Energy Regulatory Council for Radioactive shipments - <a href="http://www.aerc.gov.lk" target="_blank">http://www.aerc.gov.lk</a></li>\n' +
+          '  <li>Civil Aviation Authority of Sri Lanka for class 1 Dangerous Goods, Weapons including Sport guns - <a href="http://www.caa.lk/" target="_blank">http://www.caa.lk/</a></li></ul>\n' +
           '\n' +
-          '\n' +
-          '\n' +
-          '</p><p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt"><b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '&quot;Times New Roman&quot;;color:#666666">Note:</span></b><span style="font-size:9.5pt;\n' +
-          'font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          'color:#666666">&nbsp;The final authority is granted by Sri Lanka Customs for\n' +
-          'exportation of any cargo from Sri Lanka to other countries on any airline.<o:p></o:p></span></p><ul type="disc"><ul type="disc">\n' +
-          ' </ul>\n' +
-          '</ul>',
+          '<p><b>Note:</b> The final authority is granted by Sri Lanka Customs for exportation of any cargo from Sri Lanka to other countries on any airline.</p>',
       },
       {
         id: '1',
@@ -203,53 +94,16 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt"><span style="font-size:\n' +
-          '9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          'color:#666666">Special attention is paid when accepting, handling and storing\n' +
-          'the types of cargo listed below, in order to prevent damage, leakage, pilferage\n' +
-          'and or unlawful act/interference or theft.<o:p></o:p></span></p><p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt">\n' +
-          '\n' +
-          '</p><ul type="disc">\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Dangerous Goods<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Live animals<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Valuable cargo<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size: 9.5pt; font-family: Arial, sans-serif; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><span style="background-color: rgb(255, 255, 255);">Time and temperature sensitive healthcare products</span><span style="background-color: lightgrey;"><o:p></o:p></span></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Perishable cargo<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Human remains<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Diplomatic mails<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Outsized/heavy cargo<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Live Human organs<o:p></o:p></span></li>\n' +
-          '</ul><ul type="disc"><ul type="disc">\n' +
-          ' </ul>\n' +
-          '</ul>',
+        thumb_content:'<div>Special attention is paid when accepting, handling and storing the types of cargo listed below, in order to prevent damage, leakage, pilferage and or unlawful act/interference or theft.</div>\n' +
+          '<ul><li>Dangerous Goods</li>\n' +
+          '  <li>Live animals</li>\n' +
+          '  <li>Valuable cargo</li>\n' +
+          '  <li>Time and temperature sensitive healthcare products</li>\n' +
+          '  <li>Perishable cargo</li>\n' +
+          '  <li>Human remains</li>\n' +
+          '  <li>Diplomatic mails</li>\n' +
+          '  <li>Outsized/heavy cargo</li>\n' +
+          '  <li>Live Human organs</li></ul>',
       },
       {
         id: '1',
@@ -267,17 +121,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt"><span style="font-size:\n' +
-          '9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          'color:#666666">A shipment could be tendered to SriLankan cargo acceptance\n' +
-          'counter under e-AWB process and shipper/agent must execute the AWB through the\n' +
-          'relevant airline website or common platform (service provider). Accurate\n' +
-          'shipment information must be updated in the system before delivering it to the\n' +
-          'cargo terminal.<o:p></o:p></span></p><ul type="disc">\n' +
-          '</ul><ul type="disc"><ul type="disc">\n' +
-          ' </ul>\n' +
-          '</ul>',
+        thumb_content:'<p>A shipment could be tendered to SriLankan cargo acceptance counter under e-AWB process and shipper/agent must execute the AWB through the relevant airline website or common platform (service provider). Accurate shipment information must be updated in the system before delivering it to the cargo terminal.</p>',
       },
       {
         id: '1',
@@ -295,36 +139,10 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt"><span style="font-size:\n' +
-          '9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
-          'color:#666666">All items of cargo must be properly packed and labelled by the\n' +
-          'shipper/agent before delivering them to the acceptance counter. The types of\n' +
-          'cargo listed below must be packed appropriately in accordance with the\n' +
-          'regulations stipulated in the applicable IATA handling manuals<o:p></o:p></span></p><p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:1.5pt;\n' +
-          'margin-left:0in;text-align:justify;line-height:19.2pt">\n' +
-          '\n' +
-          '</p><ul type="disc">\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Dangerous Goods Regulations-\n' +
-          '     Only authorized agent could offer dangerous goods cargo for air\n' +
-          '     transportation. Shipper/agent must have a license from Civil Aviation\n' +
-          '     Authority of Sri Lanka to handle, pack and prepare documents in relation\n' +
-          '     to Dangerous Goods.<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Live Animal Regulations<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Perishable Regulations<o:p></o:p></span></li>\n' +
-          '</ul><ul type="disc">\n' +
-          '</ul><ul type="disc"><ul type="disc">\n' +
-          ' </ul>\n' +
-          '</ul>',
+        thumb_content:'<p>All items of cargo must be properly packed and labelled by the shipper/agent before delivering them to the acceptance counter. The types of cargo listed below must be packed appropriately in accordance with the regulations stipulated in the applicable IATA handling manuals</p>\n' +
+          '<ul><li>Dangerous Goods Regulations- Only authorized agent could offer dangerous goods cargo for air transportation. Shipper/agent must have a license from Civil Aviation Authority of Sri Lanka to handle, pack and prepare documents in relation to Dangerous Goods.</li>\n' +
+          '  <li>Live Animal Regulations</li>\n' +
+          '  <li>Perishable Regulations</li></ul>',
       },
       {
         id: '1',
@@ -342,7 +160,43 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'',
+        thumb_content:'<p>SriLankan Cargo maintains acceptance cut-off times based on commodities. The shipper/agent is liable to pay Delay Handling Charges (DHC) in the event of failing to handover cargo before the stipulated cutoff times.</p>\n' +
+          '<table class="table table-bordered">\n' +
+          '  <tbody>\n' +
+          '    <tr>\n' +
+          '      <td><br></td>\n' +
+          '      <td style="text-align: center; ">Commodity</td>\n' +
+          '      <td style="text-align: center; ">Cut off time</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>01</td>\n' +
+          '      <td>General Cargo</td>\n' +
+          '      <td>12hours - STD</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>02</td>\n' +
+          '      <td>Betel leaves/GOH/VAL Cargo</td>\n' +
+          '      <td>06hours - STD</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>03</td>\n' +
+          '      <td>Perishable cargo except betel leaves</td>\n' +
+          '      <td>05hours - STD</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>04</td>\n' +
+          '      <td>Tuna Fish/Edible Fish</td>\n' +
+          '      <td>05hours - STD<br></td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>05</td>\n' +
+          '      <td>Live fish/sample shipment up to 50kg</td>\n' +
+          '      <td>04hours - STD</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>06</td>\n' +
+          '      <td>*Courier materials/Newspapers</td>\n' +
+          '      <td>03hours - STD</td></tr>\n' +
+          '    <tr>\n' +
+          '      <td>07</td>\n' +
+          '      <td>Live animals/Diplomatic mail/Human Remains (HUM) &amp; Live Human Organs (LHO)</td>\n' +
+          '      <td>02hours - STD</td></tr>\n' +
+          '  </tbody>\n' +
+          '</table>',
       },
       {
         id: '1',
@@ -360,31 +214,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
         thumb_btn_two_icon:'',
-        thumb_content:'<ul type="disc">\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Delay Handling charges (DHC)</span></b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;">- Rs.8.00 per Kg (chargeable weight)<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Express Handling Charges\n' +
-          '     (EHS)&nbsp;</span></b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">- 15% of the weight charge\n' +
-          '     applicable only courier shipments.<o:p></o:p></span></li>\n' +
-          ' <li class="MsoNormal" style="color:#666666;mso-margin-top-alt:auto;mso-margin-bottom-alt:\n' +
-          '     auto;text-align:justify;line-height:19.2pt;mso-list:l0 level1 lfo1;\n' +
-          '     tab-stops:list .5in"><b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;\n' +
-          '     mso-fareast-font-family:&quot;Times New Roman&quot;">Security screening charges</span></b><span style="font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n' +
-          '     &quot;Times New Roman&quot;">- any commodity of shipment shall be checked (screened)\n' +
-          '     by SriLankan security before uplifting on any aircraft to any destination\n' +
-          '     from BIA. Applicable charges are levied at acceptance based on commodity\n' +
-          '     type.<o:p></o:p></span></li>\n' +
-          '</ul><ul type="disc">\n' +
-          '</ul><ul type="disc">\n' +
-          '</ul><ul type="disc"><ul type="disc">\n' +
-          ' </ul>\n' +
+        thumb_content:'<ul><li><b>Delay Handling charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li>\n' +
+          '  <li><b>Express Handling Charges (EHS)</b> - 15% of the weight charge applicable only courier shipments.</li>\n' +
+          '  <li><b>Security screening charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li>\n' +
           '</ul>',
       }
     ]

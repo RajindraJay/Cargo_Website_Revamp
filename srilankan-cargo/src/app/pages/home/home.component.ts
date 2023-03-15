@@ -28,6 +28,7 @@ import { ProductCategoryModalComponent } from 'src/app/components/product-catego
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
+declare let $:any
 
 @Component({
   selector: 'app-home',
@@ -36,7 +37,7 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-  
+
 
   dataFromAPI: {title: any, content:any}[]=[];
 
@@ -385,7 +386,9 @@ export class HomeComponent implements OnInit {
   }
 
   ngOnInit(): void {
+
     this.contentService.getAllComponents(this.data).subscribe((result) => {
+        console.log("connection success");
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
@@ -395,7 +398,8 @@ export class HomeComponent implements OnInit {
       this.worldwide_office_countries= JSON.parse(result[6].subComponent);
       this.worldwide_office_branches=JSON.parse(result[7].subComponent);
       this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
-      // console.log( this.dataFromAPI);
+      // console.log( this.mainCaroselItems);
+
     });
   }
 }

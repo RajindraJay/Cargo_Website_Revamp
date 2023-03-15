@@ -44,14 +44,19 @@ export class MasterPageComponent implements OnInit {
 
   ngOnInit(): void {
     // console.log(this.city);
-    var bar = new $.peekABar({
-      html: 'Web Site Currently Offline',
-      position: 'bottom',
-  });
-  bar.show();
+
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.latestNewsItems = JSON.parse(result[0].subComponent);
+      },
+      (error)=>{
+        console.log("connection failed");
+        // var bar = new $.peekABar({
+        //   html: 'Web Site Currently Offline',
+        //   position: 'bottom',
+        // });
+        // bar.show();
+
       }
     );
   }
