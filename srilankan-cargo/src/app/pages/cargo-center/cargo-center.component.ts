@@ -240,7 +240,23 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p>All items of cargo need to be delivered to the acceptance counter at Bandaranaike International Airport, SriLankan Cargo terminal 5, Katunayake for air transportation. SriLankan Airlines is the sole ground handling agent at BIA. Accepting and handling of any type of cargo is done by dedicated, trained and qualified SriLankan staff at BIA. We provide 24/7 services at SriLankan Cargo terminal.</p><p>A shipment cannot be transported by air without being booked and only booked shipments are accepted for air transportation at the acceptance counter. The shipper/agent should ensure that all items of cargo should fulfil the below criteria.</p><p>Reservation - this could be done in advance through any carrier which operates to Colombo or via Colombo to other destinations. Mostly, the airlines\' sales teams make reservations, however this could be done online via the airlines\' websites as well.</p><p>Airway bill number- unique number is allocated for each shipment indicating shipper/consignee details and all other information. Shipper/freight forwarder or his authorized agent is liable to declare following shipment details in the Acceptance Declaration Form (ADF) or e-AWB in order to deliver cargo to the acceptance counter. Shipper/freight forwarder or his authorized agent could tender the goods to the acceptance counter, provided that they comply with the regulatory and other requirements.</p><p>• AWB number</p><p>• Shipper\'s/agent\'s name</p><p>• Shipper\'s/agents contact number</p><p>• Number of pieces and weight</p><p>• Dimension and volume of the package/s</p><p>• Flight information (flight no/date, final destination, transfer point etc.)</p><p>• Declaration for non-dangerous goods</p><p>• Security declaration</p>',
+      thumb_content:'<div>All inbound consignments arriving from other countries to Sri Lanka could be cleared from Cargo Delivery section, Cargo Terminal - 4 at BIA except unaccompanied personnel baggage.</div>\n' +
+        '<div>Consignee (recipient) or his authorized agent could clear the relevant items of cargo from cargo delivery section, provided that they comply with the mandatory requirement including regulatory authority approval.</div>\n' +
+        '<div>Below government authorities are responsible for granting clearance for goods from cargo delivery section depending on the nature of the commodity.</div>\n' +
+        '<ul><li>Sri Lanka Customs<br></li>\n' +
+        '  <li>Animal Quarantine Department</li>\n' +
+        '  <li>Plant Quarantine department</li>\n' +
+        '  <li>CAA of Sri Lanka</li>\n' +
+        '  <li>Atomic Energy department</li>\n' +
+        '  <li>Health Department</li></ul>\n' +
+        '<div>Item which could be cleared from delivery counter at BIA.</div>\n' +
+        '<ul><li>General cargo</li>\n' +
+        '  <li>Perishable cargo</li>\n' +
+        '  <li>Valuable cargo</li>\n' +
+        '  <li>Pharmaceuticals</li>\n' +
+        '  <li>Vulnerable cargo</li>\n' +
+        '  <li>Special handling cargo –dangerous goods, human remains, live animals etc.</li>\n' +
+        '  <li>Unaccompanied personal baggage- personal items cannot be cleared through the cargo terminal at BIA and such items of cargo is transferred to Custom bonded warehouses. Notification is sent to consignee by the relevant airline once the cargo arrives in Sri Lanka. Only personal items could be cleared through the bonded warehouses. Consignee must report to the baggage clearing warehouses with the required documents and obtain their cargo upon making payment of applicable charges.</li></ul>\n',
     },
     {
       id: '1',
@@ -258,7 +274,12 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p>All items of cargo need to be delivered to the acceptance counter at Bandaranaike International Airport, SriLankan Cargo terminal 5, Katunayake for air transportation. SriLankan Airlines is the sole ground handling agent at BIA. Accepting and handling of any type of cargo is done by dedicated, trained and qualified SriLankan staff at BIA. We provide 24/7 services at SriLankan Cargo terminal.</p><p>A shipment cannot be transported by air without being booked and only booked shipments are accepted for air transportation at the acceptance counter. The shipper/agent should ensure that all items of cargo should fulfil the below criteria.</p><p>Reservation - this could be done in advance through any carrier which operates to Colombo or via Colombo to other destinations. Mostly, the airlines\' sales teams make reservations, however this could be done online via the airlines\' websites as well.</p><p>Airway bill number- unique number is allocated for each shipment indicating shipper/consignee details and all other information. Shipper/freight forwarder or his authorized agent is liable to declare following shipment details in the Acceptance Declaration Form (ADF) or e-AWB in order to deliver cargo to the acceptance counter. Shipper/freight forwarder or his authorized agent could tender the goods to the acceptance counter, provided that they comply with the regulatory and other requirements.</p><p>• AWB number</p><p>• Shipper\'s/agent\'s name</p><p>• Shipper\'s/agents contact number</p><p>• Number of pieces and weight</p><p>• Dimension and volume of the package/s</p><p>• Flight information (flight no/date, final destination, transfer point etc.)</p><p>• Declaration for non-dangerous goods</p><p>• Security declaration</p>',
+      thumb_content:'<ul><li>Original Airway bill</li>\n' +
+        '  <li>Freight Arrival Notice issued by SriLankan cargo</li>\n' +
+        '  <li>Bank endorsement when consignment addressed to the Bank</li>\n' +
+        '  <li>Invoice</li>\n' +
+        '  <li>Packing list</li>\n' +
+        '  <li>Any regulatory approvals-import permit etc.</li></ul>\n',
     },
     {
       id: '1',
