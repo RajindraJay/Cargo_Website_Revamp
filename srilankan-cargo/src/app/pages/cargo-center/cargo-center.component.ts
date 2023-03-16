@@ -433,7 +433,7 @@ export class CargoCenterComponent implements OnInit {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'Cargo Claim Procedure (SriLankan airlines)',
+      thumb_title: 'Cargo Claim Procedure',
       thumb_images: [
 
       ],
