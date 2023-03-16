@@ -25,7 +25,7 @@
       />
     </div>
     <div class="col-md-5">
-      
+
       <select class="form-select select-docType" name="" id="">
         <option disabled selected>Select Document Type</option>
         <option value="1">One</option>
@@ -45,13 +45,12 @@
         [src]="'assets/pdf/statistics/sample.pdf'"
         [showHandToolButton]="true"
         [showPresentationModeButton]="true"
-        
         [showDownloadButton]="false"
         zoom="page-width"
         [useBrowserLocale]="true"
         class="pdf-statistics"
         *ngIf="pdfView"
-        
+
       >
       </ngx-extended-pdf-viewer>
     </div>
