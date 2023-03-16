@@ -1,4 +1,6 @@
 import { Component, Input, OnInit, ViewChild } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
+import { valHooks } from 'jquery';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
 
 //get departure airport details
@@ -134,7 +136,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
    /*------flight schedule button label-----*/
    findScheduleBtn:any
 
-  constructor() {
+  constructor(private router: Router) {
     this.departure_airports = gettdepartureairports();
     // this.get_arrivalairports("AUH");
     console.log(this.departure_airports);
@@ -157,15 +159,31 @@ export class WidgetsFlightScheduleComponent implements OnInit {
     }
   }
 
-  test(val:any){
+
+  test(val:any) :string{
     
-      var departSplitArr=val.split(" (");
-      if(departSplitArr[1]!=null){
-        console.log(departSplitArr[1].substr(0,3));
+      // var departSplitArr=val.split(" (");
+      // if(departSplitArr[1]!=null){
+      //   console.log(departSplitArr[1].substr(0,3));
+      // }
+      var a="No";
+      if(val!==undefined){
+        a=val.year
       }
-      
-  
-    
+      console.log(a);
+      return a;   
+  }
+
+  findSchedule(){
+    const routeParams = {
+      variable1: this.modelOrigin,
+      variable2: this.modelDestination,
+      variable3:new Date(this.modelDatePicker.year, this.modelDatePicker.month-1, this.modelDatePicker.day),
+    };
+    console.log("In");
+    console.log(routeParams.variable3);
+    this.router.navigate(['/about-us/flight-schedule', routeParams]);
+    // console.log(routeParams.variable3);
   }
 
   flightScheduleChangeBtnLabel(){

@@ -23,6 +23,7 @@ import { environment } from 'src/environments/environment';
 import { JwtHelperService } from '@auth0/angular-jwt';
 import { MatPaginator } from '@angular/material/paginator';
 import { MatTableDataSource } from '@angular/material/table';
+import { ActivatedRoute } from '@angular/router';
 declare let $: any;
 
 //get departure airport details
@@ -244,18 +245,51 @@ export class FlightScheduleComponent implements AfterViewInit {
  
   dataSource = new MatTableDataSource(this.flight_schedule);
   displayedColumns: string[] = ['dateOfOperation', 'flightNumber', 'flightType', 'flightRegistration','depatureAirportCode','arrivalAirportCode','scheduleTimeOfDepature','scheduleTimeOfArrival'];
+  
+  origin: string = '';
+  destination: string = '';
+  shdate: any;
 
   constructor(
     private contentService: ContentServices,
-    private http: HttpClient
+    private http: HttpClient,
+    private route: ActivatedRoute
   ) {
     this.departure_airports = gettdepartureairports();
+
   }
   ngAfterViewInit(): void {
     this.dataSource.paginator = this.paginator;
   }
 
   async ngOnInit(): Promise<void> {
+
+    this.origin = this.route.snapshot.params['variable1'];
+    this.destination = this.route.snapshot.params['variable2'];
+    this.shdate = this.route.snapshot.params['variable3'];
+
+
+    const date = new Date(this.shdate);
+
+    let originValue = this.origin ?? '';
+    let destValue = this.destination ?? '';
+
+    this.modelDatePicker={ year: date.getFullYear(), month: date.getMonth()+1, day: date.getDate() };
+
+    if(originValue!=='' && destValue!==''){
+      this.modelOrigin = this.origin;
+      this.get_arrivalairports(this.origin);
+      this.modelDestination = this.destination;
+      // this.modelDatePicker = { year: 2023, month: 3, day: 30 };
+      // this.modelDatePicker = { year: 2023, month: 3, day: 28 };
+      // this.modelDatePicker=this.shdate;
+      // this.modelDatePicker=this.date;
+    }
+    else{
+      console.log("Origin Empty");
+    }
+
+    
     let token: any;
     token = await this.contentService.requestToken();
 
@@ -295,13 +329,13 @@ export class FlightScheduleComponent implements AfterViewInit {
   }
 
   get_arrivalairports(depcode: any) {
-    console.log(depcode)
+    // console.log(depcode)
     
     var departSplitArr=depcode.split(" (");
     if(departSplitArr[1]!=null){
-      console.log(departSplitArr[1].substr(0,3));
+      // console.log(departSplitArr[1].substr(0,3));
       this.arival_airports = getarrivalairports(departSplitArr[1].substr(0,3));
-      console.log(this.arival_airports)
+      // console.log(this.arival_airports)
     }
   }
 

@@ -138,7 +138,10 @@ const routes: Routes = [
                   label:'Flight Schedule',
                   url:''
                 }
-              ]
+              ],
+              variable1: 'value1',
+              variable2: 'value2',
+              variable3: 'value3'
             }
           },
           {
