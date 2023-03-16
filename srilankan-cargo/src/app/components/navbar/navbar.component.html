@@ -111,7 +111,7 @@
       </div>
       <div class="sidebar__content">
          <div class="logo mb-40">
-            <a [routerLink]="['/']">
+            <a [routerLink]="['/']" (click)="handleSidebarClose()">
                <img width="155" height="30" src="assets/images/Cargo-logo.png" alt="logo">
             </a>
          </div>
@@ -120,20 +120,21 @@
 
             <ul>
                <li [class.active]="showHomeDropdown">
-                  <a [routerLink]="['/home']" (click)="homeDropdown()">Home</a>
+<!--                 (click)="homeDropdown()"-->
+                  <a [routerLink]="['/home']"  (click)="handleSidebarClose()">Home</a>
 
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
-                     <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
-                     <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
-                     <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
-                     <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
-                     <li><a [routerLink]="['/about-us/ulds']">ULDs</a></li>
-                     <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
-                     <li><a [routerLink]="['/about-us/gsa-advertisement']">GSA advertisements</a></li>
+                     <li><a [routerLink]="['/about-us/about-cargo']" (click)="handleSidebarClose()">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/about-us/our-network']" (click)="handleSidebarClose()">Our network</a></li>
+                     <li><a [routerLink]="['/about-us/flight-schedule']" (click)="handleSidebarClose()">Flight schedule</a></li>
+                     <li><a [routerLink]="['/about-us/our-fleet']" (click)="handleSidebarClose()">Fleet</a></li>
+                     <li><a [routerLink]="['/about-us/ulds']" (click)="handleSidebarClose()">ULDs</a></li>
+                     <li><a [routerLink]="['/about-us/news-highlights']" (click)="handleSidebarClose()">News highlights</a></li>
+                     <li><a [routerLink]="['/about-us/gsa-advertisement']" (click)="handleSidebarClose()">GSA advertisements</a></li>
                   </ul>
                </li>
 
@@ -141,28 +142,28 @@
 
                   <a (click)="blogDropdown()">Products</a>
                   <ul class="sub-menu" [class.active]="showBlogDropdown">
-                     <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
-                     <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
-                     <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
+                     <li><a [routerLink]="['/products/product-categories']" (click)="handleSidebarClose()">Product categories</a></li>
+                     <li><a [routerLink]="['/products/special-services']" (click)="handleSidebarClose()">Special Services</a></li>
+                     <li><a [routerLink]="['/products/request-quote']" (click)="handleSidebarClose()">Request a quote</a></li>
                   </ul>
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showPagesDropdown">
                   <a (click)="pagesDropDown()">Ground Handling</a>
                   <ul class="sub-menu" [class.active]="showPagesDropdown">
-                     <li><a [routerLink]="['/ground-handling/cargo-center']">cargo center</a></li>
-                     <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
-                     <li><a [routerLink]="['/ground-handling/handling-reliability']">handling reliability</a></li>
-                     <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
-                     <li><a [routerLink]="['/ground-handling/statistics']">statistics</a></li>
+                     <li><a [routerLink]="['/ground-handling/cargo-center']" (click)="handleSidebarClose()">cargo center</a></li>
+                     <li><a [routerLink]="['/ground-handling/facilities']" (click)="handleSidebarClose()">Facilities</a></li>
+                     <li><a [routerLink]="['/ground-handling/handling-reliability']" (click)="handleSidebarClose()">handling reliability</a></li>
+                     <li><a [routerLink]="['/ground-handling/charges']" (click)="handleSidebarClose()">charges</a></li>
+                     <li><a [routerLink]="['/ground-handling/statistics']" (click)="handleSidebarClose()">statistics</a></li>
                   </ul>
                </li>
                <li class="menu-item-has-children has-droupdown" [class.active]="showHelpSupport">
                   <a (click)="helpSupportDropDown()">Help & Support</a>
                   <ul class="sub-menu" [class.active]="showHelpSupport">
-                     <li><a [routerLink]="['/help-support/volume-calculator']">volume calculator</a></li>
-                     <li><a [routerLink]="['/help-support/restricted-commodities']">restricted commodities</a></li>
-                     <li><a [routerLink]="['/help-support/conditions']">conditions of carriage</a></li>
+                     <li><a [routerLink]="['/help-support/volume-calculator']" (click)="handleSidebarClose()">volume calculator</a></li>
+                     <li><a [routerLink]="['/help-support/restricted-commodities']" (click)="handleSidebarClose()">restricted commodities</a></li>
+                     <li><a [routerLink]="['/help-support/conditions']" (click)="handleSidebarClose()">conditions of carriage</a></li>
                   </ul>
                </li>
                <div class="header__btn">
