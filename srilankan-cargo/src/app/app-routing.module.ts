@@ -153,7 +153,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'News Hightlights',
+                  label:'About Us / News Hightlights',
                   url:''
                 }
               ]
