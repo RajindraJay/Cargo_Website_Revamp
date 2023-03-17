@@ -18,16 +18,16 @@
             <!-- PDF Gallery------------------>
             <div class="container">
               <div class="row">
-                <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
+                <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
                   <ngx-extended-pdf-viewer
-                    *ngIf="item === activePdfFile"
+                    *ngIf="item === activePdfFile && pdfView"
                     [src]="item.pdf_url"
                     [showHandToolButton]="true"
                     [showPresentationModeButton]="true"
                     [showDownloadButton]="false"
                     zoom="page-width"
                     [useBrowserLocale]="true"
-                    class="pdf-statistics"
+                    class="pdf-statistics {{item.pdf_visibility}}"
 
 
                   >
