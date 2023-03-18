@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
-
+import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 @Component({
   selector: 'app-cargo-center',
   templateUrl: './cargo-center.component.html',
@@ -223,12 +223,16 @@ export class CargoCenterComponent implements OnInit {
 
 
     // Cargo Center Tabs Section Two
+
+
+   
   cargoCenterTab_two=[
     {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Imports',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -267,6 +271,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Required Documents',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -290,6 +295,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Contact Details',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -376,6 +382,8 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Warehouse Charges',
+      pdf_visibility:"",
+      pdf_link:"/assets/pdf/our-fleet/Seatmap-A350.pdf",
       thumb_images: [
 
       ],
@@ -399,6 +407,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Transfer / Transit Cargo',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -434,6 +443,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Cargo Claim Procedure',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -468,6 +478,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_view_type:"",
       thumb_btn_redirect:"on",
       thumb_title: 'Online Payments',
+      pdf_visibility:"d-none",
       thumb_images: [
 
       ],
@@ -513,7 +524,21 @@ export class CargoCenterComponent implements OnInit {
 
   ]
 
+
+  pdfView=false;
+  activePdfFile=this.cargoCenterTab_two[0]
+
+  onTabChange(event: any) {
+    setTimeout(() => {
+      if(this.activePdfFile!=this.cargoCenterTab_two[event.index]){
+        this.activePdfFile = this.cargoCenterTab_two[event.index];
+      }
+
+    }, 50); // Change this delay to a value that works for your use case
+  }
+
   constructor(private contentServices: ContentServices,config: NgbModalConfig) {
+    pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
     config.backdrop = 'static';
     config.keyboard = false;
    }
@@ -532,6 +557,7 @@ export class CargoCenterComponent implements OnInit {
        // ele.thumb_images=ele.thumb_images.toString().split(',')
       //});
     });
+    setTimeout(() => this.pdfView = true, 10);
   }
 
 }

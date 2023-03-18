@@ -1,0 +1,87 @@
+$light-blue:#0088DD;
+$dark-blue:#153D8A;
+
+
+ /*-------change the angular tab view into vertical-----*/
+ :host ::ng-deep mat-ink-bar {
+  display: none;
+}
+
+/* Styles for the active tab label */
+:host ::ng-deep mat-tab-label.mat-tab-label-active {
+  background-color: transparent;
+  color:$light-blue;
+  border-bottom: 2px solid $light-blue;
+}
+
+.pdfViewer{
+    width: 100%;
+    min-height:80vh;
+}
+
+
+
+
+
+/* Styles for the active tab label */
+// :host ::ng-deep.mat-tab-label {
+
+// }
+
+@media (min-width:768px) {
+
+:host {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+:host ::ng-deep .mat-tab-labels {
+  flex-direction: column;
+
+}
+
+:host ::ng-deep .mat-tab-body-content{
+  overflow-x:hidden !important;
+}
+
+mat-tab-group {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row;
+
+}
+
+
+
+
+
+:host ::ng-deep .mat-tab-body-wrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+mat-tab-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+:host ::ng-deep.mat-tab-label.mat-tab-label-active {
+  background-color: transparent;
+  color:$light-blue;
+  border-right: 2px solid $light-blue;
+  border-bottom:none;
+}
+
+:host ::ng-deep.mat-tab-label {
+  border-right: 1px solid gray;
+  justify-content: left;
+  min-width: 200px !important;
+
+  /* background-color: lightgray; */
+}
+
+
+}

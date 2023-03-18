@@ -1,9 +1,28 @@
 <div class="container">
-    <mat-tab-group [@.disabled]="true">
+    <mat-tab-group (selectedTabChange)="onTabChange($event)" [@.disabled]="true">
       <mat-tab *ngFor="let feetItem of verticalTabData">
         <ng-template mat-tab-label>
           {{feetItem.thumb_title}}
         </ng-template>
+
+        <!-- Pdf Viewer -->
+        <div *ngIf="feetItem.pdf_availability=='true'" class="row">
+          <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
+            <ngx-extended-pdf-viewer
+            *ngIf="feetItem.pdf_availability=='true'"
+              [src]="feetItem.pdf_url"
+              [showHandToolButton]="true"
+              [showPresentationModeButton]="true"
+              [showDownloadButton]="false"
+              zoom="page-width"
+              [useBrowserLocale]="true"
+              class="pdf-statistics"
+
+
+            >
+            </ngx-extended-pdf-viewer>
+          </div>
+        </div>
        <!-- Thumbs gallery data--------------- -->
         <app-thumbs-gallery-viewer [thumbGalleryData]="feetItem"></app-thumbs-gallery-viewer>
       </mat-tab>
