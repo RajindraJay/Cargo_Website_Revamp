@@ -1,6 +1,6 @@
 import { Component, Input, OnInit, ViewChild } from '@angular/core';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
-
+import { Router } from '@angular/router';
 //get departure airport details
 declare function gettdepartureairports(): any;
 
@@ -178,7 +178,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
    /*------flight schedule button label-----*/
    findScheduleBtn:any
 
-  constructor() {
+  constructor(private router:Router) {
     this.departure_airports = gettdepartureairports();
     // this.get_arrivalairports("AUH");
 
@@ -216,6 +216,15 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       return "Find"
     }else{
       return "Find Schedule"
+    }
+  }
+
+
+  /**-----Redirect buttons for button widgets--------- */
+  redirectTo(route:string){
+   
+    if(typeof route !== "undefined"){
+      this.router.navigate([route])
     }
   }
 

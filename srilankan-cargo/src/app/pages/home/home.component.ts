@@ -143,6 +143,7 @@ export class HomeComponent implements OnInit {
       widgetbtn_icon: 'bi bi-card-text',
       widgetbtn_name: 'Request Quote',
       widgetbtn_mobile: 'Request',
+      widgetbtn_url:'/products/request-quote'
     },
     {
       id: 2,
@@ -263,19 +264,19 @@ export class HomeComponent implements OnInit {
   special_services = [
     {
       service_id: '1',
-      lgcardText: 'Bag It services o',
+      lgcardText: 'Bag It services',
       lgcardImage: 'assets/images/special-services/service-1.png',
       lgcardURL: '#',
     },
     {
       service_id: '2',
-      lgcardText: 'UL-Express (ULX) o',
+      lgcardText: 'UL-Express (ULX)',
       lgcardImage: 'assets/images/special-services/service-2.png',
       lgcardURL: '#',
     },
     {
       service_id: '3',
-      lgcardText: 'Charter Flights o',
+      lgcardText: 'Charter Flights',
       lgcardImage: 'assets/images/special-services/service-3.png',
       lgcardURL: '#',
     },
@@ -306,7 +307,7 @@ export class HomeComponent implements OnInit {
   our_network = [
     {
       id: '1',
-      fullImageBtnTxt: 'Learn More O',
+      fullImageBtnTxt: 'Learn More',
       fullImageURL: 'assets/images/our-network/Map.png',
       fullImageBtnURL: '#',
     },
