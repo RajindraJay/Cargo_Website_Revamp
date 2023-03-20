@@ -1,5 +1,5 @@
 <div class="container">
-    <mat-tab-group (selectedTabChange)="onTabChange($event)" [@.disabled]="true">
+    <mat-tab-group selectedIndex="{{selectedTab}}"  [@.disabled]="true">
       <mat-tab *ngFor="let feetItem of verticalTabData">
         <ng-template mat-tab-label>
           {{feetItem.thumb_title}}
@@ -26,5 +26,5 @@
        <!-- Thumbs gallery data--------------- -->
         <app-thumbs-gallery-viewer [thumbGalleryData]="feetItem"></app-thumbs-gallery-viewer>
       </mat-tab>
-    </mat-tab-group>   
+    </mat-tab-group>
   </div>

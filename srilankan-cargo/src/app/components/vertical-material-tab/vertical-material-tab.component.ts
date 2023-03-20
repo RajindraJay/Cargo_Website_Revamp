@@ -1,4 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-vertical-material-tab',
@@ -8,16 +9,23 @@ import { Component, Input, OnInit } from '@angular/core';
 export class VerticalMaterialTabComponent implements OnInit {
   @Input() verticalTabData:any
 
+
+  selectedTab=0;
+
   
-  constructor() { }
+  constructor(private contentService: ContentServices) { }
 
   ngOnInit(): void {
-  
-  }
+    
+    const incoming=this.contentService.getMessage();
+    if(incoming!=undefined){
+      this.selectedTab=incoming
+    }else{
+      this.selectedTab=0;
+    }
 
-  onTabChange(event:any){
-    console.log(event);
-
   }
+ 
+ 
 
 }
