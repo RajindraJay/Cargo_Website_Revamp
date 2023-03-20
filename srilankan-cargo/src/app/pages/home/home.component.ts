@@ -163,8 +163,8 @@ export class HomeComponent implements OnInit {
   shedule_bar_data = [
     {
       id: 1,
-      shedule_title: 'Flight Schedule O',
-      shedule_btnTxt: 'Find Schedule O',
+      shedule_title: 'Flight Schedule',
+      shedule_btnTxt: 'Find Schedule',
       shedule_btnUrl: '#',
     },
   ];

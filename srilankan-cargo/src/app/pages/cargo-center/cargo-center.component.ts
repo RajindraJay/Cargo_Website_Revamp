@@ -383,7 +383,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_redirect:"on",
       thumb_title: 'Warehouse Charges',
       pdf_visibility:"",
-      pdf_link:"/assets/pdf/our-fleet/Seatmap-A350.pdf",
+      pdf_link:"/assets/pdf/cargo-center/WH-CHARGES-STRUCTURE.pdf",
       thumb_images: [
 
       ],
