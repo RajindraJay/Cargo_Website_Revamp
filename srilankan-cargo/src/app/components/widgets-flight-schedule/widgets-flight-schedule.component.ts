@@ -220,11 +220,17 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   }
 
 
-  /**-----Redirect buttons for button widgets--------- */
+  /**-----Redirect buttons for button widgets---------*/
   redirectTo(route:string){
    
     if(typeof route !== "undefined"){
-      this.router.navigate([route])
+      if(route.includes("http")){
+        window.location.replace(route)
+
+      }else{
+        this.router.navigate([route])
+      }
+      
     }
   }
 

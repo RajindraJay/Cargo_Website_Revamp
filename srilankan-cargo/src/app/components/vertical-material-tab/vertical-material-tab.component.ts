@@ -11,18 +11,45 @@ export class VerticalMaterialTabComponent implements OnInit {
 
 
   selectedTab=0;
-
+  incoming=0;
   
   constructor(private contentService: ContentServices) { }
 
   ngOnInit(): void {
     
-    const incoming=this.contentService.getMessage();
-    if(incoming!=undefined){
-      this.selectedTab=incoming
+    if(window.location.pathname!="/products/special-services"){
+      console.log("not right url")
     }else{
-      this.selectedTab=0;
+      console.log("right url")
+      if(this.selectedTab==0){
+        console.log(this.selectedTab)
+        this.selectedTab=this.contentService.getMessage();
+      }else{
+        this.selectedTab=0;
+        this.selectedTab=this.contentService.getMessage();
+        console.log(this.selectedTab)
+      }
     }
+  
+    // if(window.location.pathname!="/products/special-services"){
+    //     console.log("not right url")
+    //     this.incoming=0;
+    //     this.selectedTab=0;
+    // }else{
+    //   console.log("right url")
+    //   if(this.selectedTab>0){
+    //     console.log(this.selectedTab+ "greater than zero")
+    //     this.selectedTab=0;
+    //     this.incoming=this.contentService.getMessage();
+    //     this.selectedTab=this.incoming
+    //   }else{
+    //     console.log(this.selectedTab+" zero")
+    //     this.incoming=this.contentService.getMessage();
+    //     this.selectedTab=this.incoming
+    //   }
+      
+      
+    // }
 
   }
  

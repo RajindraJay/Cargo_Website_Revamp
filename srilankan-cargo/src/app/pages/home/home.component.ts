@@ -150,12 +150,14 @@ export class HomeComponent implements OnInit {
       widgetbtn_icon: 'bi bi-hand-index',
       widgetbtn_name: 'Book Now',
       widgetbtn_mobile: 'Book',
+      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
     },
     {
       id: 3,
       widgetbtn_icon: 'bi bi-globe-americas',
       widgetbtn_name: 'Track Shipment',
       widgetbtn_mobile: 'Track',
+      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
     },
   ];
 

@@ -70,7 +70,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
   thumbImagesStatus='';
 
   ngOnInit(): void { 
-    console.log(this.thumbGalleryData.thumb_images.length)
+    
     if(this.thumbGalleryData.thumb_images.length==0){
       this.thumbImagesStatus='d-none';
     }else{
