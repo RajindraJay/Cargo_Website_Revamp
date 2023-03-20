@@ -5,7 +5,7 @@
     <!-- Our Network image starts here -->
     <div class="row">
       <div class="col-lg-12 col-md-12 position-relative">
-        <a href="https://www.google.com/" class="btn-learn-more position-absolute" mat-flat-button color="primary">{{
+        <a [routerLink]="['/about-us/our-network']" class="btn-learn-more position-absolute" mat-flat-button color="primary">{{
           ourNetworkImage[0].fullImageBtnTxt }}</a>
         <img class="img-fluid" src="{{ ourNetworkImage[0].fullImageURL }}"
           alt="{{ ourNetworkImage[0].fullImageBtnTxt }}" />
