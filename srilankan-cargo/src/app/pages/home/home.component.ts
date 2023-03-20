@@ -266,19 +266,19 @@ export class HomeComponent implements OnInit {
       service_id: '1',
       lgcardText: 'Bag It services',
       lgcardImage: 'assets/images/special-services/service-1.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '0',
     },
     {
       service_id: '2',
       lgcardText: 'UL-Express (ULX)',
       lgcardImage: 'assets/images/special-services/service-2.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '1',
     },
     {
       service_id: '3',
       lgcardText: 'Charter Flights',
       lgcardImage: 'assets/images/special-services/service-3.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '2',
     },
   ];
 
