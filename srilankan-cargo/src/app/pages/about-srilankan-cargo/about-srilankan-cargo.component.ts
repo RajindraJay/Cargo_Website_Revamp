@@ -167,9 +167,10 @@ export class AboutSrilankanCargoComponent implements OnInit {
         'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network',
       bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
       bottom_banner_btnTxt:'Find out more',
-      bottom_banner_btnURL:''
+      bottom_banner_btnURL:'https://www.srilankan.com/environment/'
     },
   ];
+
 
   /*------API Page Data----*/
   data: any = {
@@ -189,4 +190,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       this.environmentSiteData= JSON.parse(result[4].subComponent);
     });
   }
+
+
+
 }
