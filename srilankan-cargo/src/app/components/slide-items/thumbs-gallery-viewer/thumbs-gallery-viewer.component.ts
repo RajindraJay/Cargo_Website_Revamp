@@ -17,6 +17,7 @@ import SwiperCore, {
 } from 'swiper';
 import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.component';
 import { BeforeSlideDetail } from 'lightgallery/lg-events';
+import { Router } from '@angular/router';
 // install Swiper modules
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
@@ -47,7 +48,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     navigation: true,
   };
 
-  constructor(config: NgbModalConfig, private modalService: NgbModal) {
+  constructor(config: NgbModalConfig, private modalService: NgbModal,private router:Router) {
     config.backdrop = 'static';
     config.keyboard = false;
   }
@@ -85,5 +86,15 @@ export class ThumbsGalleryViewerComponent implements OnInit {
       this.thumbRedirectType=true;
     }
     
+  }
+
+
+  redirectTo(url:string){
+    console.log(url)
+    if(url.includes("http")){
+      window.location.replace(url)
+    }else{
+      this.router.navigate([url])
+    }
   }
 }
