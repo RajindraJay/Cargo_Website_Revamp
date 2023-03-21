@@ -74,6 +74,7 @@ import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-advertisements.component';
 import { UldsTabComponent } from './pages/ulds-pg/ulds-tab/ulds-tab.component';
 import { LightgalleryModule } from 'lightgallery/angular';
+import { SingleNewsPageComponent } from './pages/single-news-page/single-news-page.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -122,7 +123,8 @@ import { LightgalleryModule } from 'lightgallery/angular';
         ConditionsComponent,
         UldsPgComponent,
         GsaAdvertisementsComponent,
-        UldsTabComponent
+        UldsTabComponent,
+        SingleNewsPageComponent
     ],
     providers: [],
     bootstrap: [AppComponent],

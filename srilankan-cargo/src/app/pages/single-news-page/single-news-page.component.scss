@@ -1,0 +1,14 @@
+.single-news-banner{
+    background: linear-gradient(90deg,rgba(0, 0, 0, 0.9) 0%,rgba(0, 0, 0, 0.54) 50.52%,rgba(0, 0, 0, 0.18) 100%),var(--background-image);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30vh;
+    border-radius: 0 0 50px 50px;
+    margin-bottom: 2rem;
+    background-attachment: fixed;
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.315);
+
+    h2{
+        font-weight: 900 !important;
+    }
+}

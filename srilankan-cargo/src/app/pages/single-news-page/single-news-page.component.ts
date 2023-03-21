@@ -1,0 +1,24 @@
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-single-news-page',
+  templateUrl: './single-news-page.component.html',
+  styleUrls: ['./single-news-page.component.scss']
+})
+export class SingleNewsPageComponent implements OnInit {
+
+  newsItem={
+    id:"1",
+    image_url:"assets/images/news-highlights/news-1.jpg",
+    news_date:"12/02/2023",
+    news_uploader:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
+    news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
+    news_pin:"on"
+  }
+
+  constructor() { }
+
+  ngOnInit(): void {
+  }
+
+}
