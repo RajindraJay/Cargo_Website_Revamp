@@ -25,9 +25,9 @@ export class AboutSrilankanCargoComponent implements OnInit {
   mainBannerData = [
     {
       id: '1',
-      banner_heading: 'About SriLankan Airlines Offline',
+      banner_heading: 'About SriLankan Cargo',
       banner_desc:
-        'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
+        'SriLankan Cargo is the Cargo Arm of SriLankan Airlines - The National Carrier of Sri Lanka.',
       banner_image: 'assets/images/about-srilankan-cargo/intro-image.jpg',
     },
   ];
@@ -37,7 +37,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '1',
       news_title: 'Our Story',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'Connecting Sri Lanka to the World and Bringing the World to Sri Lanka.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-1.png',
       news_btnTxt: 'Find Out More',
@@ -47,7 +47,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '2',
       news_title: 'Our Fleet',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'An All-Airbus Widebody and Narrowbody Fleet.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-2.png',
       news_btnTxt: 'Find Out More',
@@ -57,7 +57,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '3',
       news_title: 'Our Network',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'We Carry Your Goods to the world.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-3.png',
       news_btnTxt: 'Find Out More',
@@ -92,9 +92,9 @@ export class AboutSrilankanCargoComponent implements OnInit {
   recentNewsHeaderItems = [
     {
       id: '1',
-      recentNewsHeader_Caption: 'Recent News Highlights of',
+      recentNewsHeader_Caption: 'Recent News Highlights',
       recentNewsHeader_Details:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.app-recentnews-highlight-item',
+        "What We've Been Doing Lately",
     },
   ];
 
@@ -162,11 +162,11 @@ export class AboutSrilankanCargoComponent implements OnInit {
   /*------Environment site srilankan-----*/
   environmentSiteData = [
     {
-      bottom_banner_header: 'Planet Friendly Srilankan of',
+      bottom_banner_header: 'The logical gateway in Asia',
       bottom_banner_desc:
-        'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
+        'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network',
       bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
-      bottom_banner_btnTxt:'Find out more o',
+      bottom_banner_btnTxt:'Find out more',
       bottom_banner_btnURL:''
     },
   ];

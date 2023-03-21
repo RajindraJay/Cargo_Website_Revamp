@@ -120,12 +120,12 @@ export class StatisticsComponent implements OnInit {
 
   /**------test pdf location------ */
   title = 'sample';
-  public page = 2;
+  // public page = 2;
   constructor(private contentServices: ContentServices) {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
    }
    public pageLabel!: string;
-   
+   pdfView = false;
    
 
    data: any = {
@@ -142,6 +142,12 @@ export class StatisticsComponent implements OnInit {
       this.statisticsDetailData = JSON.parse(result[1].subComponent);
     });
      $.getScript('../assets/scripts/commonScript.js');
+     setTimeout(() => this.pdfView = true, 10);
+  
+    
   }
+
+
+  
 
 }

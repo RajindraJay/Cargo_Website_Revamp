@@ -1,6 +1,6 @@
 import { Component, Input, OnInit, ViewChild } from '@angular/core';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
-
+import { Router } from '@angular/router';
 //get departure airport details
 declare function gettdepartureairports(): any;
 
@@ -96,7 +96,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
     //    const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
     //    const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
     //    const inputFocus$ = this.originFocus$;
-   
+
     //    return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
     //      map((term) =>
     //        (term === '' ? this.states : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1)).slice(0, 10),
@@ -107,7 +107,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
     //   const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
     //   const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
     //   const inputFocus$ = this.originFocus$;
-    
+
     //   return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
     //     map((term) =>
     //       (term === '' ? this.states.map(s => s.name) : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1).map(s => s.name)).slice(0, 10),
@@ -119,7 +119,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
       const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
       const inputFocus$ = this.originFocus$;
-    
+
       return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
         map((term) =>
           (term === '' ? this.departure_airports.map(d => d.name + ' (' + d.code + ')') :
@@ -129,7 +129,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       );
     };
 
-    
+
      /*-----destination dropdown handler-------*/
      modelDestination:any
      @ViewChild('instance', { static: true }) instanceDestination:any;
@@ -139,7 +139,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   //    const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
   //    const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
   //    const inputFocus$ = this.destinationFocus$;
-   
+
   //    return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
   //      map((term) =>
   //        (term === '' ? this.states : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1)).slice(0, 10),
@@ -150,7 +150,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   //   const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
   //   const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceDestination.isPopupOpen()));
   //   const inputFocus$ = this.destinationFocus$;
-  
+
   //   return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
   //     map((term) =>
   //       (term === '' ? this.states.map(s => s.name) : this.states.filter((v) => v.name.toLowerCase().indexOf(term.toLowerCase()) > -1).map(s => s.name)).slice(0, 10),
@@ -162,7 +162,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
     const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
     const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceDestination.isPopupOpen()));
     const inputFocus$ = this.destinationFocus$;
-  
+
     return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
       map((term) =>
         (term === '' ? this.arival_airports.map(d => d.name + ' (' + d.code + ')') :
@@ -171,28 +171,27 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       ),
     );
   };
-  
+
    /*---------Date picker handlers----*/
    modelDatePicker:any
 
    /*------flight schedule button label-----*/
    findScheduleBtn:any
 
-  constructor() {
+  constructor(private router:Router) {
     this.departure_airports = gettdepartureairports();
     // this.get_arrivalairports("AUH");
-    console.log(this.departure_airports);
-    console.log(this.arival_airports);
+
   }
 
   ngOnInit(): void {
     this.findScheduleBtn=this.flightScheduleChangeBtnLabel();
-   
+
   }
 
   get_arrivalairports(depcode: any) {
     console.log(depcode)
-    
+
     var departSplitArr=depcode.split(" (");
     if(departSplitArr[1]!=null){
       console.log(departSplitArr[1].substr(0,3));
@@ -202,14 +201,14 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   }
 
   test(val:any){
-    
+
       var departSplitArr=val.split(" (");
       if(departSplitArr[1]!=null){
         console.log(departSplitArr[1].substr(0,3));
       }
-      
-  
-    
+
+
+
   }
 
   flightScheduleChangeBtnLabel(){
@@ -219,5 +218,14 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       return "Find Schedule"
     }
   }
-  
+
+
+  /**-----Redirect buttons for button widgets--------- */
+  redirectTo(route:string){
+   
+    if(typeof route !== "undefined"){
+      this.router.navigate([route])
+    }
+  }
+
 }

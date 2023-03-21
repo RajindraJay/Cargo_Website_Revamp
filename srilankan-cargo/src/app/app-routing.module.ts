@@ -9,6 +9,7 @@ import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { FacilitiesComponent } from './pages/facilities/facilities.component';
 import { FlightScheduleComponent } from './pages/flight-schedule/flight-schedule.component';
 import { GroundHandlingComponent } from './pages/ground-handling/ground-handling.component';
+import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-advertisements.component';
 import { HandlingReliabilityComponent } from './pages/handling-reliability/handling-reliability.component';
 import { HelpSupportComponent } from './pages/help-support/help-support.component';
 import { HomeComponent } from './pages/home/home.component';
@@ -135,7 +136,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'Flight Schedule',
+                  label:'About Us / Flight Schedule',
                   url:''
                 }
               ]
@@ -152,7 +153,7 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'News Hightlights',
+                  label:'About Us / News Hightlights',
                   url:''
                 }
               ]
@@ -169,7 +170,24 @@ const routes: Routes = [
                   url:'/home'
                 },
                 {
-                  label:'ULDs',
+                  label:'About Us / ULDs',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:GsaAdvertisementsComponent,
+            path:'gsa-advertisement',
+            data:{
+              title:'GSA-Advertisements',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/home'
+                },
+                {
+                  label:'About Us / GSA-Advertisements',
                   url:''
                 }
               ]

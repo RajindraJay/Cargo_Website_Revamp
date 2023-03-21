@@ -71,6 +71,9 @@ import { ConditionsComponent } from './pages/conditions/conditions.component';
 import { NgxExtendedPdfViewerModule } from 'ngx-extended-pdf-viewer';
 import {MatTableModule} from '@angular/material/table';
 import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
+import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-advertisements.component';
+import { UldsTabComponent } from './pages/ulds-pg/ulds-tab/ulds-tab.component';
+import { LightgalleryModule } from 'lightgallery/angular';
 @NgModule({
     declarations: [
         AppComponent,
@@ -117,7 +120,9 @@ import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
         HelpSupportComponent,
         RestrictedCommoditiesComponent,
         ConditionsComponent,
-        UldsPgComponent
+        UldsPgComponent,
+        GsaAdvertisementsComponent,
+        UldsTabComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
@@ -151,7 +156,8 @@ import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
         NgbAlertModule,
         MatCheckboxModule,
         NgxExtendedPdfViewerModule,
-        MatTableModule
+        MatTableModule,
+        LightgalleryModule
     ]
 })
 export class AppModule { }

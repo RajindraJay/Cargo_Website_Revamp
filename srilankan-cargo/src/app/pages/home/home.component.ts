@@ -28,6 +28,7 @@ import { ProductCategoryModalComponent } from 'src/app/components/product-catego
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
+declare let $:any
 
 @Component({
   selector: 'app-home',
@@ -36,7 +37,7 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-  
+
 
   dataFromAPI: {title: any, content:any}[]=[];
 
@@ -93,9 +94,9 @@ export class HomeComponent implements OnInit {
   mainCaroselItems = [
     {
       id: 1,
-      title: 'Title 1 Offline',
+      title: 'SriLankan Cargo "Bag It"',
       content:
-        'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+        'SriLankan Cargo “Bag It” allows you to conveniently carry up to 100kg to over 34 destinations from Sri Lanka, when you make that decision to move overseas.',
       image: 'assets/images/main-carousel/img-3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
@@ -142,6 +143,7 @@ export class HomeComponent implements OnInit {
       widgetbtn_icon: 'bi bi-card-text',
       widgetbtn_name: 'Request Quote',
       widgetbtn_mobile: 'Request',
+      widgetbtn_url:'/products/request-quote'
     },
     {
       id: 2,
@@ -161,8 +163,8 @@ export class HomeComponent implements OnInit {
   shedule_bar_data = [
     {
       id: 1,
-      shedule_title: 'Flight Schedule O',
-      shedule_btnTxt: 'Find Schedule O',
+      shedule_title: 'Flight Schedule',
+      shedule_btnTxt: 'Find Schedule',
       shedule_btnUrl: '#',
     },
   ];
@@ -171,9 +173,9 @@ export class HomeComponent implements OnInit {
   product_category = [
     {
       category_id: '1',
-      category_name: 'General Cargo o',
+      category_name: 'General Cargo',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        'General freight carried efficiently and reliably, worldwide',
       category_image: 'assets/images/product-categories/product-1.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -182,9 +184,9 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '2',
-      category_name: 'Dangerous Goods o',
+      category_name: 'Dangerous Goods',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        "We're experts in carrying dangerous goods, safely and responsibly",
       category_image: 'assets/images/product-categories/product-2.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -195,7 +197,7 @@ export class HomeComponent implements OnInit {
       category_id: '3',
       category_name: 'Live Animals',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        'We handle beloved pets, precious livestock, and live animals with care and dignity, ensuring comfort and safety',
       category_image: 'assets/images/product-categories/product-3.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -206,7 +208,7 @@ export class HomeComponent implements OnInit {
       category_id: '4',
       category_name: 'Perishables',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        'Your perishables will arrive fresh with us, and always on time',
       category_image: 'assets/images/product-categories/product-4.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -217,7 +219,7 @@ export class HomeComponent implements OnInit {
       category_id: '5',
       category_name: 'Valuables',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        'We ensure the highest security for your valuables',
       category_image: 'assets/images/product-categories/product-5.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -228,7 +230,7 @@ export class HomeComponent implements OnInit {
       category_id: '6',
       category_name: 'Vulnerables',
       category_desc:
-        'SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.',
+        "We're specialists in moving vulnerable items",
       category_image: 'assets/images/product-categories/product-6.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -262,19 +264,19 @@ export class HomeComponent implements OnInit {
   special_services = [
     {
       service_id: '1',
-      lgcardText: 'Bag It services o',
+      lgcardText: 'Bag It services',
       lgcardImage: 'assets/images/special-services/service-1.png',
       lgcardURL: '#',
     },
     {
       service_id: '2',
-      lgcardText: 'UL-Express (ULX) o',
+      lgcardText: 'UL-Express (ULX)',
       lgcardImage: 'assets/images/special-services/service-2.png',
       lgcardURL: '#',
     },
     {
       service_id: '3',
-      lgcardText: 'Charter Flights o',
+      lgcardText: 'Charter Flights',
       lgcardImage: 'assets/images/special-services/service-3.png',
       lgcardURL: '#',
     },
@@ -305,7 +307,7 @@ export class HomeComponent implements OnInit {
   our_network = [
     {
       id: '1',
-      fullImageBtnTxt: 'Learn More O',
+      fullImageBtnTxt: 'Learn More',
       fullImageURL: 'assets/images/our-network/Map.png',
       fullImageBtnURL: '#',
     },
@@ -385,7 +387,9 @@ export class HomeComponent implements OnInit {
   }
 
   ngOnInit(): void {
+
     this.contentService.getAllComponents(this.data).subscribe((result) => {
+        console.log("connection success");
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
@@ -395,7 +399,8 @@ export class HomeComponent implements OnInit {
       this.worldwide_office_countries= JSON.parse(result[6].subComponent);
       this.worldwide_office_branches=JSON.parse(result[7].subComponent);
       this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
-      // console.log( this.dataFromAPI);
+      // console.log( this.mainCaroselItems);
+
     });
   }
 }

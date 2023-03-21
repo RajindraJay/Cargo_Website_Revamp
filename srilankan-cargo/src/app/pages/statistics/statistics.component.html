@@ -47,10 +47,12 @@
         src= {{pdfurl}}
         [showHandToolButton]="true"
         [showPresentationModeButton]="true"
-        [(page)]="page"
-        [(pageLabel)]="pageLabel"
         [showDownloadButton]="false"
         zoom="page-width"
+        [useBrowserLocale]="true"
+        class="pdf-statistics"
+        *ngIf="pdfView"
+
       >
       </ngx-extended-pdf-viewer>
     </div>

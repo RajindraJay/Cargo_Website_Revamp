@@ -9,11 +9,12 @@ import { environment } from './environments/environment';
 
 export class ContentServices {
 
-     //baseUrl: string = 'http://localhost:5082/'
+    // baseUrl: string = 'http://localhost:5268/'
      baseUrl: string = 'http://192.168.3.81/server/'
-     //baseUrl: string = 'http://localhost:8082/'
+  /*-----Testing purposes--offline mode------*/
+  // baseUrl: string = ''
     //baseUrl: string = 'http://cargotest.srilankan.com/server/'
-    cargoAPIURL: string = 'http://localhost:5082/'
+    cargoAPIURL: string = 'https://localhost:7082/'
     token: string = ''
     constructor(private http: HttpClient) { }
 

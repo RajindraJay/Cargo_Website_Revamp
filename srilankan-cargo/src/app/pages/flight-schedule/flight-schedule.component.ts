@@ -35,9 +35,9 @@ export class FlightScheduleComponent implements AfterViewInit {
   flightScheduleBannerData = [
     {
       id: '1',
-      banner_heading: 'Cargo Flight Schedule',
+      banner_heading: 'Flight Schedule',
       banner_desc:
-        '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.<br></p>',
+        'SriLankan Cargo provides convenient and seamless scheduled services to Europe, the Middle East, South Asia, Southeast Asia, the Far East and Australia.',
       banner_image: 'assets/images/flight-schedule/net-3.jpg',
     },
   ];
@@ -247,7 +247,7 @@ export class FlightScheduleComponent implements AfterViewInit {
       scheduleTimeOfDepature: 'Jan 31 2023 12:30AM',
     },
   ];
- 
+
   dataSource = new MatTableDataSource(this.flight_schedule);
   displayedColumns: string[] = ['dateOfOperation', 'flightNumber', 'flightType', 'flightRegistration','depatureAirportCode','arrivalAirportCode','scheduleTimeOfDepature','scheduleTimeOfArrival'];
 

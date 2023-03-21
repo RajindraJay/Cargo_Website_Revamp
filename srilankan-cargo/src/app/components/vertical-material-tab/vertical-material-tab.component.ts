@@ -15,4 +15,9 @@ export class VerticalMaterialTabComponent implements OnInit {
   
   }
 
+  onTabChange(event:any){
+    console.log(event);
+
+  }
+
 }

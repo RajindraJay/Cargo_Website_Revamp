@@ -14,7 +14,7 @@ export class HandlingReliabilityComponent implements OnInit {
         id: '1',
         banner_heading: 'Handling Reliability',
         banner_desc:
-          '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum ac, vestibulum eu nisl. <br></p>',
+          'SriLankan Cargo, the sole ground handler at the Bandaranaike International Airport, consistently maintains 99.99%+ performance reliability, ensuring fast, reliable and safe transportation of cargo.',
         banner_image: 'assets/images/cargo-center/product-banner.jpg',
       },
     ];
@@ -97,8 +97,8 @@ export class HandlingReliabilityComponent implements OnInit {
       },
     ];
 
-   
-  
+
+
 
   constructor(private contentServices: ContentServices) { }
     data: any = {
