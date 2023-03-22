@@ -7,11 +7,19 @@
                 <p>12/02/2023</p>
             </div>
             <h1 class="text-center p-4">{{newsItem.news_uploader}}</h1>
-            <p class="p-4">SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.
 
-                SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.</p>
+            <div class="row d-flex justify-content-center">
+                <div class="col-lg-10 image-wrapper">
+                    <img class="img-fluid" src="{{newsItem.image_url}}" alt="newImage">
+                </div>
+            </div>
+
+            <div class="desc-wrapper">
+                <p class="p-4" [innerHTML]="newsItem.news_content">
+                </p>
+            </div>
         </div>
     </div>
 
-    
+
 </div>
