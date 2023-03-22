@@ -13,7 +13,8 @@ export class SingleNewsPageComponent implements OnInit {
     news_date:"12/02/2023",
     news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
     news_content:'<p style="text-align: justify; ">SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.&nbsp; &nbsp;&nbsp;</p><p style="text-align: justify; ">SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.</p>',
-    news_pin:"on"
+    news_pin:"on",
+    news_uploader:"Theruni Alles"
   }
 
   constructor() { }
