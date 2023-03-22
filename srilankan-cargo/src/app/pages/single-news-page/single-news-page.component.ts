@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ContentServices } from 'src/content.service';
-
+declare let $: any;
 
 @Component({
   selector: 'app-single-news-page',
@@ -31,6 +31,7 @@ export class SingleNewsPageComponent implements OnInit {
   ngOnInit(): void {
    var newsId=window.location.href.split("newsId=")[1]
    console.log(newsId)
+   $.getScript('../assets/scripts/commonScript.js');
    this.contentServices.getAllComponents(this.data).subscribe((result) => {
     this.allNewsItems = JSON.parse(result[0].subComponent);
     for(var news of this.allNewsItems){
