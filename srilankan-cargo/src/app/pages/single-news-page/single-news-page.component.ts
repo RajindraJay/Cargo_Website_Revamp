@@ -1,4 +1,6 @@
 import { Component, OnInit } from '@angular/core';
+import { ActivatedRoute, Router } from '@angular/router';
+
 
 @Component({
   selector: 'app-single-news-page',
@@ -17,9 +19,13 @@ export class SingleNewsPageComponent implements OnInit {
     news_uploader:"Theruni Alles"
   }
 
-  constructor() { }
+  constructor(private route: ActivatedRoute) { }
 
   ngOnInit(): void {
+  
+   
+   var newsId=window.location.href.split("newsId=")[1]
+   console.log(newsId)
   }
 
 }
