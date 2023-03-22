@@ -13,7 +13,7 @@
 }
 
 .news-content-section{
-    
+    width: 80%;
     background-color: white;
     padding-top: 2rem;
     margin-top: -18rem;
@@ -30,7 +30,7 @@
 
     .image-wrapper{
         width:50%;
-        height: 250px;
+        height:auto;
         overflow: hidden;
         border-radius: 10px;
         img{
@@ -41,6 +41,21 @@
         padding-top: 1rem;
         font-weight: 900 !important;
     }
+
+    @media (max-width:768px) {
+        h1{
+            font-size: 1.1rem;
+        }
+    }
+    @media (max-width:425px) {
+        h1{
+            font-size:0.9rem;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+    }
+
+
     .desc-wrapper{
         p{
             line-height:1.8;
@@ -54,3 +69,4 @@
     margin-bottom: 1rem;
     
 }
+
