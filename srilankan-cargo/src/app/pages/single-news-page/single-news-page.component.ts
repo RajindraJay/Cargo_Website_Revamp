@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
+import { ContentServices } from 'src/content.service';
 
 
 @Component({
@@ -19,13 +20,25 @@ export class SingleNewsPageComponent implements OnInit {
     news_uploader:"Theruni Alles"
   }
 
-  constructor(private route: ActivatedRoute) { }
-
+  constructor(private route: ActivatedRoute,private contentServices: ContentServices) { }
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP007',
+    CompoentList: ['COM054'],
+    LanguageCode: 'CLG001',
+  };
+  allNewsItems: any;
   ngOnInit(): void {
-  
-   
    var newsId=window.location.href.split("newsId=")[1]
    console.log(newsId)
+   this.contentServices.getAllComponents(this.data).subscribe((result) => {
+    this.allNewsItems = JSON.parse(result[0].subComponent);
+    for(var news of this.allNewsItems){
+      if(news.SequenceNo == newsId){
+         this.newsItem = news;
+      }
+    }
+  });
   }
 
 }

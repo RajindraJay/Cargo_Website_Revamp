@@ -15,7 +15,7 @@
     <h1>News Highlights</h1>
     <div class="row mb-4">
       <div class="col-md-6" >
-        <div (click)="moreNewsDetails(newRecentNewsData.id)" class="card pinned-news-card">
+        <div (click)="moreNewsDetails(newRecentNewsData.SequenceNo)" class="card pinned-news-card">
           <img
             src={{newRecentNewsData.image_url}}
             class="card-img-top"
@@ -115,7 +115,7 @@
           "
           class="col-md-6"
         >
-          <div (click)="moreNewsDetails(allNewsItem.id)" class="card d-flex flex-row mb-3 p-2" style="width: 100%">
+          <div (click)="moreNewsDetails(allNewsItem.SequenceNo)" class="card d-flex flex-row mb-3 p-2" style="width: 100%">
             <div class="news-card-image-wrapper">
               <img
                 src="{{ allNewsItem.image_url }}"
