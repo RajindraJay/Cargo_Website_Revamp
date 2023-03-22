@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-
+declare let $: any;
 
 @Component({
   selector: 'app-single-news-page',
@@ -26,6 +26,7 @@ export class SingleNewsPageComponent implements OnInit {
    
    var newsId=window.location.href.split("newsId=")[1]
    console.log(newsId)
+   $.getScript('../assets/scripts/commonScript.js');
   }
 
 }
