@@ -21,6 +21,7 @@ import { ProductCategoriesPgComponent } from './pages/product-categories-pg/prod
 import { ProductsComponent } from './pages/products/products.component';
 import { RequestQuoteComponent } from './pages/request-quote/request-quote.component';
 import { RestrictedCommoditiesComponent } from './pages/restricted-commodities/restricted-commodities.component';
+import { SingleNewsPageComponent } from './pages/single-news-page/single-news-page.component';
 import { SpecialServicesComponent } from './pages/special-services/special-services.component';
 import { StatisticsComponent } from './pages/statistics/statistics.component';
 import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
@@ -192,6 +193,10 @@ const routes: Routes = [
                 }
               ]
             }
+          },
+          {
+            component:SingleNewsPageComponent,
+            path:'news-highlights/news-details',
           }
         ]
       },

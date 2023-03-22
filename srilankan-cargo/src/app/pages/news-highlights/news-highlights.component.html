@@ -13,9 +13,9 @@
 <div class="recent-news-highlight-section">
   <div class="container">
     <h1>News Highlights</h1>
-    <div class="row">
+    <div class="row mb-4">
       <div class="col-md-6" >
-        <div class="card pinned-news-card">
+        <div (click)="moreNewsDetails(newRecentNewsData.id)" class="card pinned-news-card">
           <img
             src={{newRecentNewsData.image_url}}
             class="card-img-top"
@@ -24,16 +24,21 @@
           <div class="card-body">
             <p><i class="bi bi-clock"></i><span>{{newRecentNewsData.news_date}}</span></p>
             <h3 class="card-title">
-              {{newRecentNewsData.news_uploader}}
+              {{newRecentNewsData.news_header}}
             </h3>
 
-            <p class="card-text">
+            <p class="card-text"  [innerHTML]="
+            newRecentNewsData.news_content.length > 120
+              ? (newRecentNewsData.news_content | slice : 0 : 120) +
+                '<p>...Read more <span></span></p>'
+              : newRecentNewsData.news_content
+          ">
               {{newRecentNewsData.news_content}}
             </p>
             <div class="row">
               <div class="col-md-5 d-flex justify-content-between">
-                <span><i class="bi bi-person"></i> Theruni Alles</span>
-                <span><i class="bi bi-share"></i> Share</span>
+                <!-- <span><i class="bi bi-person"></i>{{newRecentNewsData.news_uploader}}</span> -->
+                <!-- <span><i class="bi bi-share"></i> Share</span> -->
               </div>
             </div>
           </div>
@@ -110,7 +115,7 @@
           "
           class="col-md-6"
         >
-          <div class="card d-flex flex-row mb-3 p-2" style="width: 100%">
+          <div (click)="moreNewsDetails(allNewsItem.id)" class="card d-flex flex-row mb-3 p-2" style="width: 100%">
             <div class="news-card-image-wrapper">
               <img
                 src="{{ allNewsItem.image_url }}"

@@ -73,4 +73,17 @@ export class ContentServices {
             return error;
         }
     }
+
+
+
+    /**--------use for home to special services index redirection------- */
+    message : any ;
+    setMessage(datas : any){
+        this.message = datas;
+     }
+     
+     getMessage(){
+         return this.message;
+     }
+     
 }

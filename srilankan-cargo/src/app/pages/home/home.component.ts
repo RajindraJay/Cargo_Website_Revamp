@@ -150,12 +150,14 @@ export class HomeComponent implements OnInit {
       widgetbtn_icon: 'bi bi-hand-index',
       widgetbtn_name: 'Book Now',
       widgetbtn_mobile: 'Book',
+      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
     },
     {
       id: 3,
       widgetbtn_icon: 'bi bi-globe-americas',
       widgetbtn_name: 'Track Shipment',
       widgetbtn_mobile: 'Track',
+      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
     },
   ];
 
@@ -266,19 +268,19 @@ export class HomeComponent implements OnInit {
       service_id: '1',
       lgcardText: 'Bag It services',
       lgcardImage: 'assets/images/special-services/service-1.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '0',
     },
     {
       service_id: '2',
       lgcardText: 'UL-Express (ULX)',
       lgcardImage: 'assets/images/special-services/service-2.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '1',
     },
     {
       service_id: '3',
       lgcardText: 'Charter Flights',
       lgcardImage: 'assets/images/special-services/service-3.png',
-      lgcardURL: '#',
+      lgcardURLIndex: '2',
     },
   ];
 
