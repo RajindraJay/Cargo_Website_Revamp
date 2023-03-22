@@ -18,11 +18,23 @@ $dark-blue: #153d8a;
 
   .pinned-news-card {
     --bs-card-border-color: none !important;
+    transition: all 0.5s;
+    cursor: pointer;
     .card-body {
       p {
         font-size: smaller;
       }
     }
+    .card-text{
+      p{
+        color: $light-blue;
+        display: inline-block;
+        font-size:small;
+      }
+    }
+  }
+  .pinned-news-card:hover{
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   }
 
   .recent-news-list {

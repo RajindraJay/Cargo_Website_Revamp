@@ -18,7 +18,8 @@ export class NewsHighlightsComponent implements OnInit {
       news_date:"12/02/2023",
       news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
       news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
-      news_pin:"on"
+      news_pin:"on",
+      news_uploader:"Theruni Alles"
     },
     {
       id:"2",
@@ -26,7 +27,17 @@ export class NewsHighlightsComponent implements OnInit {
       news_date:"12/02/2023",
       news_header:"SriLankan Cargo launch a new mobile application",
       news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
-      news_pin:"off"
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    },
+    {
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
   ];
 
