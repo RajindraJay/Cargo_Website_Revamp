@@ -97,6 +97,7 @@ export class NavbarComponent implements OnInit {
     id:"2",
     mainNavName:"About Us",
     mainNavLink:"",
+    dropDown:"menu-item-has-children has-droupdown",
     subNavs:[
       {
         subNavName:"About Srilankan cargo",
@@ -132,6 +133,7 @@ export class NavbarComponent implements OnInit {
     id:"2",
     mainNavName:"Products",
     mainNavLink:"",
+    dropDown:"menu-item-has-children has-droupdown",
     subNavs:[
       {
         subNavName:"Product categories",
@@ -152,6 +154,7 @@ export class NavbarComponent implements OnInit {
     id:"3",
     mainNavName:"Ground Handling",
     mainNavLink:"",
+    dropDown:"menu-item-has-children has-droupdown",
     subNavs:[
       {
         subNavName:"cargo center",
@@ -180,6 +183,7 @@ export class NavbarComponent implements OnInit {
     id:"4",
     mainNavName:"Help & Support",
     mainNavLink:"",
+    dropDown:"menu-item-has-children has-droupdown",
     subNavs:[
       {
         subNavName:"volume calculator",

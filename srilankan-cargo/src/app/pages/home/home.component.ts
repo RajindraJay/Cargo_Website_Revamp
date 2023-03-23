@@ -41,55 +41,8 @@ export class HomeComponent implements OnInit {
 
   dataFromAPI: {title: any, content:any}[]=[];
 
-  /*-----Worldwide office Section----*/
-  sla_locations = [
-    {
-      id: '1',
-      locationName: 'Colombo',
-      locationAddress:
-        'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
-      exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
-      reservationsExtension:
-        '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
-      importsExtension: '<b>Imports</b> - 3281 , 3280',
-      fax: '<b>Fax</b> - 00 941 9733 5313',
-      email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
-      locationImage: 'assets/images/worldwide-offices/map-colombo.png',
-    },
-    {
-      id: '2',
-      locationName: 'London',
-      locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
-      exportsExtension: '<b>Exports</b> - Exports London',
-      reservationsExtension: '<b>Reservations</b> - Reservations London',
-      importsExtension: '<b>Imports</b> - Imports London',
-      fax: '<b>Fax</b> - 123456',
-      email: '<b>E-mail</b> - testing.1@srilankan.com',
-      locationImage: 'assets/images/worldwide-offices/map-london.jpg',
-    },
-  ];
+ 
 
-  /*--------Origin and Destination api data-----------*/
-  origin_data = [
-    {
-      value: 'location-1',
-      displayName: 'location-1',
-    },
-    {
-      value: 'location-2',
-      displayName: 'location-2',
-    },
-  ];
-  destination_data = [
-    {
-      value: 'location-destination-1',
-      displayName: 'location-destination-1',
-    },
-    {
-      value: 'location-destination-2',
-      displayName: 'location-destination-2',
-    },
-  ];
   /*----Main Carosel Items---------*/
   mainCaroselItems = [
     {
@@ -168,6 +121,30 @@ export class HomeComponent implements OnInit {
       shedule_title: 'Flight Schedule',
       shedule_btnTxt: 'Find Schedule',
       shedule_btnUrl: '#',
+    },
+  ];
+
+
+  
+  /*--------Origin and Destination api data-----------*/
+  origin_data = [
+    {
+      value: 'location-1',
+      displayName: 'location-1',
+    },
+    {
+      value: 'location-2',
+      displayName: 'location-2',
+    },
+  ];
+  destination_data = [
+    {
+      value: 'location-destination-1',
+      displayName: 'location-destination-1',
+    },
+    {
+      value: 'location-destination-2',
+      displayName: 'location-destination-2',
     },
   ];
 
@@ -315,7 +292,40 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-  /*-----Worldwide office Section----*/
+
+
+ /*-----Worldwide office Section----*/
+ sla_locations = [
+  {
+    id: '1',
+    locationName: 'Colombo',
+    locationAddress:
+      'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
+    exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
+    reservationsExtension:
+      '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
+    importsExtension: '<b>Imports</b> - 3281 , 3280',
+    fax: '<b>Fax</b> - 00 941 9733 5313',
+    email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
+    locationImage: 'assets/images/worldwide-offices/map-colombo.png',
+  },
+  {
+    id: '2',
+    locationName: 'London',
+    locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
+    exportsExtension: '<b>Exports</b> - Exports London',
+    reservationsExtension: '<b>Reservations</b> - Reservations London',
+    importsExtension: '<b>Imports</b> - Imports London',
+    fax: '<b>Fax</b> - 123456',
+    email: '<b>E-mail</b> - testing.1@srilankan.com',
+    locationImage: 'assets/images/worldwide-offices/map-london.jpg',
+  },
+];
+
+
+
+
+
   worldwide_office_countries = [
     {
       country_code: '1064',
