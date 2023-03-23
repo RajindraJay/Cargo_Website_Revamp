@@ -195,15 +195,23 @@ export class NavbarComponent implements OnInit {
       }
     ],
   },
+ 
+ ]
+
+
+ /**----login button link details------- */
+ navbar_button=[
   {
     id:"4",
     mainNavName:"Login",
     mainNavLink:"http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login",
-    subNavs:[
-     
-    ],
-  },
+  }
  ]
+
+ navBarButtonRedirectionHandler(url:string){
+  window.location.replace(url)
+ }
+
 
   
 
