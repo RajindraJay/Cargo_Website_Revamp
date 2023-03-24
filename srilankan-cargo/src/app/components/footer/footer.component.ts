@@ -121,8 +121,8 @@ export class FooterComponent implements OnInit {
     if (storeUrl) {
       window.location.href = storeUrl; // or use the router.navigate to navigate via Angular router
     } else {
-      window.location.href =
-        'http://192.168.37.52:4200/about-us/news-highlights';
+     
+        this.router.navigate(['/about-us/news-highlights'],{fragment:'appbanner'});
     }
   }
 
