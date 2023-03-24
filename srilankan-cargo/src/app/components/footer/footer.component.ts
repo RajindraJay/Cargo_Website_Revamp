@@ -43,7 +43,7 @@ export class FooterComponent implements OnInit {
     {
       id:"1",
       label:"Login",
-      link:""
+      link:"http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login"
     },
     {
       id:"2",
@@ -58,17 +58,17 @@ export class FooterComponent implements OnInit {
     {
       id:"4",
       label:"Statistics",
-      link:""
+      link:"/ground-handling/statistics"
     },
     {
       id:"5",
       label:"Flight Schedule",
-      link:""
+      link:"/about-us/flight-schedule"
     },
     {
       id:"6",
       label:"Reservations",
-      link:""
+      link:"http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login"
     },
   ]
 

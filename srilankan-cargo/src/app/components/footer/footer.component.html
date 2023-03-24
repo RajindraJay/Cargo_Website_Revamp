@@ -30,7 +30,7 @@
             <div class="footer-nav-1 p-2 mb-3">
               <div class="row">
                 <div *ngFor="let eachLink of top_nav_links" class="col-lg-2 col-md-3 col-sm-6 col-6">
-                  <a class="nav-link" href="#">{{eachLink.label}}</a>
+                  <a style="cursor: pointer;" class="nav-link" (click)="redirectTo(eachLink.link)" >{{eachLink.label}}</a>
                 </div>
                
               </div>
