@@ -1,5 +1,5 @@
 <!-- Navbar -->
-<app-navbar [latest_news_data]="latestNewsItems"></app-navbar>
+<app-navbar [latest_news_data]="latestNewsItems"  [navBar_data]="navLinks"></app-navbar>
 
 <!-- Floating button -->
 <app-floating-button></app-floating-button>
@@ -8,4 +8,4 @@
 <router-outlet></router-outlet>
 
 <!-- footer section -->
-<app-footer></app-footer>
+<app-footer [footer_data]="navLinks"></app-footer>

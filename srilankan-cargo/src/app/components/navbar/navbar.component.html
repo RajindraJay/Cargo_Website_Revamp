@@ -20,7 +20,7 @@
                   <div class="main-menu" [class.main-menu-3]="header__white">
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
-                           <li *ngFor="let navItem of navLinks">
+                           <li *ngFor="let navItem of navBar_data">
                               <a [routerLink]="[navItem.mainNavLink]" style="cursor:pointer;">{{navItem.mainNavName}}</a>
                               <ul class="submenu">
                                  <li *ngFor="let subLinks of navItem.subNavs"><a [routerLink]="[subLinks.subNavLink]">{{subLinks.subNavName}}</a></li>
