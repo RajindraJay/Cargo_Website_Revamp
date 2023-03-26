@@ -22,23 +22,35 @@ export class UldsPgComponent implements OnInit {
         uldData=[
          {
           label:"LD9 (AMF Series)",
-          desc:"Full width container suitable for wide-bodied aircraft",
-          uld_img:"assets/images/product-categories-page/product-3.jpg"
+          desc:"Full width container suitable for wide-bodied aircraft (resricted to 4625 kgs for A310 and A300 aircraft)",
+          uld_img:"assets/images/product-categories-page/product-3.jpg",
+          volume:"14.5 cubic metres",
+          std_weight:"275 Kg",
+          max_gross_weight:"5,000 Kg"
          },
          {
           label:"LD3 (AKE Series)",
-          desc:"Full width container suitable for wide-bodied aircraft",
-          uld_img:""
+          desc:"Half width lower deck container suitable for wide-bodied aircraft (A340, A330)",
+          uld_img:"assets/images/product-categories-page/product-3.jpg",
+          volume:"4.3 cubic metres",
+          std_weight:"80 Kg",
+          max_gross_weight:"1,587 Kg"
          },
          {
           label:"LD6 (ALF Series)",
-          desc:"Full width container suitable for wide-bodied aircraft",
-          uld_img:""
+          desc:"Full width lower deck container for wide-bodied aircraft (A340, A330)",
+          uld_img:"assets/images/product-categories-page/product-3.jpg",
+          volume:"8.7 cubic metres",
+          std_weight:"160 Kg",
+          max_gross_weight:"3,174 Kg"
          },
          {
           label:"PMC",
-          desc:"Full width container suitable for wide-bodied aircraft",
-          uld_img:""
+          desc:'Full width pallet with net, suitable for wide-bodied aircraft (A340, A330, AN12F, Light Cargo up to 92")',
+          uld_img:"assets/images/product-categories-page/product-3.jpg",
+          volume:"10.9 cubic metres",
+          std_weight:"115 Kg",
+          max_gross_weight:"5,103 Kg"
          }
         ]
 
