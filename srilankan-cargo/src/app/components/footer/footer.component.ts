@@ -50,7 +50,7 @@ export class FooterComponent implements OnInit {
     {
       id: '2',
       label: 'Bag it',
-      link: '/products/special-services#1',
+      link: '/products/special-services#0',
     },
     {
       id: '3',
@@ -97,7 +97,10 @@ export class FooterComponent implements OnInit {
     },
   ];
 
-  constructor(private router: Router,private contentService: ContentServices) {}
+  constructor(
+    private router: Router,
+    private contentService: ContentServices
+  ) {}
 
   ngOnInit(): void {}
 
@@ -113,7 +116,6 @@ export class FooterComponent implements OnInit {
     return /Android/.test(navigator.userAgent);
   }
 
-
   /**-----redirect to webpage, appstore, googlestore according to the browser-------- */
 
   redirectToStore(): void {
@@ -123,41 +125,37 @@ export class FooterComponent implements OnInit {
       ? this.googlePlayStoreUrl
       : '';
     if (storeUrl) {
-      window.location.href = storeUrl; 
+      window.location.href = storeUrl;
     } else {
-     
-        this.router.navigate(['/about-us/news-highlights'],{fragment:'appbanner'});
+      this.router.navigate(['/about-us/news-highlights'], {
+        fragment: 'appbanner',
+      });
     }
   }
 
-/**-------select tab number to be redirected to--------- */
+  /**-------select tab number to be redirected to--------- */
 
-  onclickGetTabId(index:string,finalUrl:string){
+  onclickGetTabId(index: string, finalUrl: string) {
     this.contentService.setMessage(index);
     this.router.navigate([finalUrl]);
-
   }
 
   /**-----footer headings navigator controllers-------- */
 
   redirectTo(url: string) {
     if (url == 'app') {
-      console.log(url);
       this.redirectToStore();
     } else {
       if (url.includes('http')) {
-        window.open(url,"_blank");
+        window.open(url, '_blank');
       } else {
-        if(url.includes('#')){
-          console.log(url.split('#'));
-          var finalUrl=url.split('#')[0];
-          var finalTabIndex=url.split('#')[1];
-          this.onclickGetTabId(finalTabIndex,finalUrl);
-          
-        }else{
+        if (url.includes('#')) {
+          var finalUrl = url.split('#')[0];
+          var finalTabIndex = url.split('#')[1];
+          this.onclickGetTabId(finalTabIndex, finalUrl);
+        } else {
           this.router.navigate([url]);
         }
-        
       }
     }
   }
