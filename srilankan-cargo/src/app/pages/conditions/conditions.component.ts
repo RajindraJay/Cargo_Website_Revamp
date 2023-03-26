@@ -36,653 +36,7 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" width="100%" style="width:100.0%;mso-cellspacing:0in;background:white;mso-yfti-tbllook:\n' +
-        ' 1184;mso-padding-alt:0in 0in 0in 0in">\n' +
-        ' <tbody><tr>\n' +
-        '  <td width="100%" style="width:100.0%;padding:0in 0in 0in 0in">\n' +
-        '  <table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" align="right" width="100%" style="width:100.0%;mso-cellspacing:0in;mso-yfti-tbllook:1184;\n' +
-        '   mso-table-lspace:2.25pt;mso-table-rspace:2.25pt;mso-table-anchor-vertical:\n' +
-        '   paragraph;mso-table-anchor-horizontal:column;mso-table-left:right;\n' +
-        '   mso-table-top:middle;mso-padding-alt:0in 0in 0in 0in">\n' +
-        '   <tbody><tr>\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">"<b>AGREED STOPPING PLACES</b>" means those\n' +
-        '    places, except the place of departure and the place of destination, set out\n' +
-        '    in the Air Waybill or shown in Carrier’s timetables as scheduled stopping\n' +
-        '    places on the route on which the Cargo is being transported.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:2;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.2.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">"<b>AIRLINE DESIGNATOR CODE</b>" means the two\n' +
-        '    or three characters which identify particular air carriers..<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:4;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.3.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>AUTHORISED AGENT</b>”, except when the context\n' +
-        '    otherwise requires, means a Cargo sales agent who has been appointed by the\n' +
-        '    Carrier to represent the Carrier in the sale of Cargo transportation by air\n' +
-        '    on the Carrier’s services.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:6;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.4.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>AIR WAYBILL</b>” means any document, including any\n' +
-        '    electronic document (which is non-negotiable) made out by or on behalf of\n' +
-        '    the Shipper, which evidences the contract between the Shipper and Carrier\n' +
-        '    of cargo.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:8;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.5.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CARGO</b>” (which is equivalent to the term “Goods”)\n' +
-        '    means anything carried or to be carried in an aircraft or by other means of\n' +
-        '    transportation except mail, or baggage carried under a passenger ticket and\n' +
-        '    baggage check, and includes any item moving under an Air Waybill or\n' +
-        '    Shipment Record.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:10;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.6.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CARRIAGE</b>” (which is equivalent to the term\n' +
-        '    “transportation”) means the carriage of cargo by air or by any other means\n' +
-        '    of transportation whether gratuitously or for reward.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:12;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.7.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CARRIER</b>” includes the air carrier designated in\n' +
-        '    the Air Waybill or the Shipment Record, and all carriers that carry or\n' +
-        '    undertake to carry the Cargo or to perform any other services related to\n' +
-        '    such Carriage.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:14;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.8.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CHARGES COLLECT</b>” mean the charges entered on the\n' +
-        '    Air Waybill or Shipment Record for collection from the Consignee against\n' +
-        '    delivery of the Shipment.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:16;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" align="right" style="margin-bottom:0in;text-align:right;\n' +
-        '    line-height:normal"><!--[if mso & !supportInlineShapes & supportFields]><span\n' +
-        '    style=\'mso-element:field-begin;mso-field-lock:yes\'></span><span\n' +
-        '    style=\'mso-spacerun:yes\'> </span>SHAPE <span\n' +
-        '    style=\'mso-spacerun:yes\'> </span>\\* MERGEFORMAT <span style=\'mso-element:\n' +
-        '    field-separator\'></span><![endif]--><!--[if gte vml 1]><v:rect id="Rectangle_x0020_1"\n' +
-        '     o:spid="_x0000_s1026" style=\'width:10.75pt;height:10.75pt;visibility:visible;\n' +
-        '     mso-wrap-style:square;mso-left-percent:-10001;mso-top-percent:-10001;\n' +
-        '     mso-position-horizontal:absolute;mso-position-horizontal-relative:char;\n' +
-        '     mso-position-vertical:absolute;mso-position-vertical-relative:line;\n' +
-        '     mso-left-percent:-10001;mso-top-percent:-10001;v-text-anchor:top\'\n' +
-        '     o:gfxdata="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\n' +
-        'BQYAAAAABQAFAGcBAADXDAAAAAA=\n' +
-        '" filled="f" stroked="f">\n' +
-        '     <o:lock v:ext="edit" aspectratio="t"/>\n' +
-        '     <w:wrap type="none"/>\n' +
-        '     <w:anchorlock/>\n' +
-        '    </v:rect><![endif]--><!--[if gte vml 1]><v:shapetype id="_x0000_t75"\n' +
-        '     coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe"\n' +
-        '     filled="f" stroked="f">\n' +
-        '     <v:stroke joinstyle="miter"/>\n' +
-        '     <v:formulas>\n' +
-        '      <v:f eqn="if lineDrawn pixelLineWidth 0"/>\n' +
-        '      <v:f eqn="sum @0 1 0"/>\n' +
-        '      <v:f eqn="sum 0 0 @1"/>\n' +
-        '      <v:f eqn="prod @2 1 2"/>\n' +
-        '      <v:f eqn="prod @3 21600 pixelWidth"/>\n' +
-        '      <v:f eqn="prod @3 21600 pixelHeight"/>\n' +
-        '      <v:f eqn="sum @0 0 1"/>\n' +
-        '      <v:f eqn="prod @6 1 2"/>\n' +
-        '      <v:f eqn="prod @7 21600 pixelWidth"/>\n' +
-        '      <v:f eqn="sum @8 21600 0"/>\n' +
-        '      <v:f eqn="prod @7 21600 pixelHeight"/>\n' +
-        '      <v:f eqn="sum @10 21600 0"/>\n' +
-        '     </v:formulas>\n' +
-        '     <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>\n' +
-        '     <o:lock v:ext="edit" aspectratio="t"/>\n' +
-        '    </v:shapetype><![endif]--><!--[if mso & !supportInlineShapes & supportFields]><v:shape\n' +
-        '     id="_x0000_i1025" type="#_x0000_t75" style=\'width:10.75pt;height:10.75pt\'>\n' +
-        '     <v:imagedata croptop="-65520f" cropbottom="65520f"/>\n' +
-        '    </v:shape><span style=\'mso-element:field-end\'></span><![endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;"><a href="http://www.srilankancargo.com/aboutus/conditions.htm#top"><span style="color:#3366FF">&nbsp;Top</span></a><o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.9.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CONDITIONS OF CARRIAGE</b>” mean these Conditions of\n' +
-        '    Carriage for Cargo.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:18;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.10.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CONSIGNEE</b>” means that entity (including but not\n' +
-        '    limited to individuals and corporations) whose name appears on the Air\n' +
-        '    Waybill or Shipment Record, as the party to whom the Shipment is to be\n' +
-        '    delivered by Carrier.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:20;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">"<b>CONVENTION</b>" means whichever of the\n' +
-        '    following instruments are applicable:<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:22;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.1.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Convention for the Unification of Certain Rules\n' +
-        '    Relating to International Carriage by Air, signed at Warsaw, 12 October\n' +
-        '    1929 (hereinafter referred to as the Warsaw Convention);<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:23;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:24;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.2.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Warsaw Convention as amended at The Hague on 28\n' +
-        '    September 1955;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:25;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:26;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.3.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Warsaw Convention as amended by Additional Protocol\n' +
-        '    No. 1 of Montreal (1975);<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:27;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:28;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.4.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Warsaw Convention as amended at The Hague and by\n' +
-        '    Additional Protocol No. 2 of Montreal (1975);<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:29;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:30;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.5.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Warsaw Convention as amended at The Hague and by\n' +
-        '    Additional Protocol No. 4 of Montreal (1975);<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:31;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:32;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.6.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Guadalajara Supplementary Convention (1961);<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:33;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt"></td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:34;height:4.5pt">\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td width="38" valign="top" style="width:28.5pt;padding:0in 0in 0in 0in;\n' +
-        '    height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.11.7.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td width="424" valign="top" style="width:318.0pt;padding:0in 0in 0in 0in;\n' +
-        '    height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">The Montreal Convention (1999).<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.12.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>CUSTOMS CLEARANCE AGENT</b>” means a customs broker\n' +
-        '    or other agent of the Consignee/ Shipper designated to perform customs\n' +
-        '    clearance services.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:37;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.13.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">\'“<b>DAYS</b>” mean calendar days, including all seven\n' +
-        '    days of the week; provided that for purposes of notification the day upon\n' +
-        '    which the notice is despatched shall not be counted.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:39;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" align="right" style="margin-bottom:0in;text-align:right;\n' +
-        '    line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
-        '    mso-fareast-font-family:&quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.14.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>DELIVERY SERVICE</b>” means the surface Carriage of\n' +
-        '    inbound Shipments from the airport of destination to the address of the\n' +
-        '    Consignee or that of his designated agent or to the custody of the\n' +
-        '    appropriate government agency when required, including any incidental\n' +
-        '    surface carriage between airports.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr style="mso-yfti-irow:41;height:4.5pt">\n' +
-        '    <td colspan="3" valign="top" style="padding:0in 0in 0in 0in;height:4.5pt">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.15.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>PICK-UP SERVICE</b>” means the surface Carriage of\n' +
-        '    outbound Shipments from the point of pick-up at the address of the Shipper\n' +
-        '    or that of his designated agent to the airport of departure.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.16.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>SHIPMENT</b>” (which is equivalent to the term\n' +
-        '    “Consignment”) except as otherwise provided herein, means one or more\n' +
-        '    packages, or pieces of Cargo accepted by Carrier from one Shipper at one\n' +
-        '    address receipted for in one lot and under a single Air Waybill, for\n' +
-        '    Carriage to one Consignee at one destination address.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.17.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>SHIPMENT RECORD</b>” means any record of Carriage\n' +
-        '    evidenced by means other than an Air Waybill.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td width="62" valign="top" style="width:46.5pt;padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.18.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>SHIPPER</b>” (which is equivalent to the term\n' +
-        '    “Consignor”) means the entity (including but not limited to individuals and\n' +
-        '    corporations) whose name appears on the Air Waybill or Shipment Record, as\n' +
-        '    the party contracting with Carrier for the Carriage of Cargo.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">1.19.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">“<b>SPECIAL DRAWING RIGHTS</b>” are an international\n' +
-        '    unit of account, defined by the International Monetary Fund, based upon the\n' +
-        '    values of several leading currencies. The currency values of the Special\n' +
-        '    Drawing Right fluctuate and are re-calculated each banking day. These\n' +
-        '    values are known to most commercial bankers and are reported regularly in\n' +
-        '    leading financial journals.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">&nbsp;<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in"></td>\n' +
-        '   </tr>\n' +
-        '   <tr>\n' +
-        '    <td valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-top:1.5pt;margin-right:0in;margin-bottom:\n' +
-        '    1.5pt;margin-left:0in;line-height:19.2pt"><span style="font-size:12.0pt;\n' +
-        '    font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;">1.20.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '    <td colspan="2" valign="top" style="padding:0in 0in 0in 0in">\n' +
-        '    <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n' +
-        '    &quot;Times New Roman&quot;">"<b>TARIFFS</b>" means Carrier’s published\n' +
-        '    rates, charges, tariffs and/or related conditions of carriage filed, where\n' +
-        '    required, with the appropriate authorities.<o:p></o:p></span></p>\n' +
-        '    </td>\n' +
-        '   </tr>\n' +
-        '  </tbody></table>\n' +
-        '  </td>\n' +
-        ' </tr>\n' +
-        '</tbody></table><p>\n' +
-        '\n' +
-        '</p><p class="MsoNormal"><o:p>&nbsp;</o:p></p>',
+      thumb_content:'<p>1.1. <b>"AGREED STOPPING PLACES"</b> means those places, except the place of departure and the place of destination, set out in the Air Waybill or shown in Carrier’s timetables as scheduled stopping places on the route on which the Cargo is being transported.</p><p><br></p><p>1.2.<b> "AIRLINE DESIGNATOR CODE"</b> means the two or three characters which identify particular air carriers..</p><p><br></p><p>1.3. <b>“AUTHORISED AGENT”</b>, except when the context otherwise requires, means a Cargo sales agent who has been appointed by the Carrier to represent the Carrier in the sale of Cargo transportation by air on the Carrier’s services.&nbsp;</p><p><br></p><p>1.4. <b>“AIR WAYBILL”</b> means any document, including any electronic document (which is non-negotiable) made out by or on behalf of the Shipper, which evidences the contract between the Shipper and Carrier of cargo.</p><p><br></p><p>1.5. <b>“CARGO”</b> (which is equivalent to the term “Goods”) means anything carried or to be carried in an aircraft or by other means of transportation except mail, or baggage carried under a passenger ticket and baggage check, and includes any item moving under an Air Waybill or Shipment Record.&nbsp;</p><p><br></p><p>1.6. <b>“CARRIAGE”</b> (which is equivalent to the term “transportation”) means the carriage of cargo by air or by any other means of transportation whether gratuitously or for reward.</p><p><br></p><p>1.7. <b>“CARRIER”</b> includes the air carrier designated in the Air Waybill or the Shipment Record, and all carriers that carry or undertake to carry the Cargo or to perform any other services related to such Carriage.</p><p><br></p><p>1.8. <b>“CHARGES COLLECT”</b> mean the charges entered on the Air Waybill or Shipment Record for collection from the Consignee against delivery of the Shipment.</p><p><br></p><p>1.9. <b>“CONDITIONS OF CARRIAGE”</b> mean these Conditions of Carriage for Cargo.</p><p><br></p><p>1.10. <b>“CONSIGNEE”</b> means that entity (including but not limited to individuals and corporations) whose name appears on the Air Waybill or Shipment Record, as the party to whom the Shipment is to be delivered by Carrier.</p><p><br></p><p>1.11.<b> "CONVENTION" </b>means whichever of the following instruments are applicable:</p><p><span style="white-space:pre">\t</span></p><p>1.11.1. The Convention for the Unification of Certain Rules Relating to International Carriage by Air, signed at Warsaw, 12 October 1929 (hereinafter referred to as the Warsaw Convention);<span style="white-space:pre">\t</span></p><p><span style="white-space:pre"><br></span></p><p>1.11.2. The Warsaw Convention as amended at The Hague on 28 September 1955;<span style="white-space:pre">\t</span></p><p>1.11.3. The Warsaw Convention as amended by Additional Protocol No. 1 of Montreal (1975);<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span></p><p>1.11.4.The Warsaw Convention as amended at The Hague and by Additional Protocol No. 2 of Montreal (1975);<span style="white-space:pre">\t</span></p><p>1.11.5.The Warsaw Convention as amended at The Hague and by Additional Protocol No. 4 of Montreal (1975);<span style="white-space:pre">\t\t</span></p><p>1.11.6. The Guadalajara Supplementary Convention (1961);<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span></p><p>1.11.7.The Montreal Convention (1999).<span style="white-space:pre">\t</span></p><p><span style="white-space:pre"><br></span></p><p>1.12.<b> “CUSTOMS CLEARANCE AGENT” </b>means a customs broker or other agent of the Consignee/ Shipper designated to perform customs clearance services.</p><p><br></p><p>1.13. <b>\'“DAYS”</b> mean calendar days, including all seven days of the week; provided that for purposes of notification the day upon which the notice is despatched shall not be counted.</p><p><br></p><p>1.14.<b> “DELIVERY SERVICE”</b> means the surface Carriage of inbound Shipments from the airport of destination to the address of the Consignee or that of his designated agent or to the custody of the appropriate government agency when required, including any incidental surface carriage between airports.</p><p><br></p><p>1.15. <b>“PICK-UP SERVICE”</b> means the surface Carriage of outbound Shipments from the point of pick-up at the address of the Shipper or that of his designated agent to the airport of departure.</p><p><span style="white-space:pre">\t</span></p><p>1.16. <b>“SHIPMENT”</b> (which is equivalent to the term “Consignment”) except as otherwise provided herein, means one or more packages, or pieces of Cargo accepted by Carrier from one Shipper at one address receipted for in one lot and under a single Air Waybill, for Carriage to one Consignee at one destination address.</p><p><span style="white-space:pre">\t</span></p><p>1.17. <b>“SHIPMENT RECORD”</b> means any record of Carriage evidenced by means other than an Air Waybill.</p><p><br></p><p>1.18. <b>“SHIPPER”</b> (which is equivalent to the term “Consignor”) means the entity (including but not limited to individuals and corporations) whose name appears on the Air Waybill or Shipment Record, as the party contracting with Carrier for the Carriage of Cargo.</p><p><br></p><p>1.19.<b> “SPECIAL DRAWING RIGHTS” </b>are an international unit of account, defined by the International Monetary Fund, based upon the values of several leading currencies. The currency values of the Special Drawing Right fluctuate and are re-calculated each banking day. These values are known to most commercial bankers and are reported regularly in leading financial journals.</p><p><br></p><p>1.20. <b>"TARIFFS"</b> means Carrier’s published rates, charges, tariffs and/or related conditions of carriage filed, where required, with the appropriate authorities.</p>',
     },
     {
       id: '1',
@@ -700,13 +54,13 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.1.<b>General</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">&nbsp;<span style="white-space:pre">\t\t</span></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">These Conditions of Carriage shall apply to all Carriage of Cargo, including all services incidental thereto, performed by or on behalf of Carrier; provided however that if such Carriage is “International Carriage” as defined in the applicable Convention such Carriage shall be subject to the provisions of the applicable Convention and to these Conditions of Carriage to the extent that these Conditions of Carriage are not inconsistent with the provisions of such applicable Convention.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.2.<b>Applicable laws and Carrier\'s Tariffs</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">To the extent not in conflict with Article 2.1 all Carriage and other services performed by Carrier are subject to :</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.2.1.Applicable laws (including national laws implementing an applicable Convention or extending the rules of the applicable Convention to Carriage which is not “International Carriage” as defined in the applicable Convention) government regulations, orders and requirements;</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">&nbsp;<span style="white-space:pre">\t</span>&nbsp;</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.2.2.These Conditions of Carriage and other applicable Tariffs, rules, regulations and timetables (but not the times of departure and arrival therein specified) of Carrier which may be inspected at any of its offices and at airports from which it operates regular services.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.3.<b>Overriding law</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">These Conditions of Carriage are applicable unless they are inconsistent with Carrier’s Tariffs or applicable law in which event such Tariffs or laws shall prevail.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">If any provision of these Conditions of Carriage is invalid under any applicable law, the other provisions shall nevertheless remain valid.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">&nbsp;<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span>&nbsp;</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.4.<b>Conditions prevail over regulations</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">Except as provided in these Conditions of Carriage, in the event of inconsistency between these Conditions of Carriage and any other regulations the Carrier may have, dealing with particular subjects, these Conditions of Carriage shall prevail.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">&nbsp;<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span>&nbsp;</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.5.<b>Application to United States and Canada</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">These Conditions of Carriage do not apply to Carriage between places in the United States or in Canada or between a place in the United States or in Canada and any place outside thereof to which Tariffs in force in those countries apply. The Tariffs applicable to such Carriage are available for inspection at the offices of Carrier.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.6.<b>Gratuitous Carriage</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">With respect to gratuitous Carriage, Carrier reserves the right to exclude the application of all or any part of these Conditions of Carriage.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.7.<b>Charters operations</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">If Carriage of Cargo is performed pursuant to a charter agreement, these Conditions of Carriage apply only to the extent they are incorporated by reference or otherwise in the charter agreement or the charter tariffs (if any) applicable thereto. The Shipper, by accepting Carriage pursuant to a charter agreement, whether or not concluded with the Shipper, agrees to be bound by the applicable terms thereof.</span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">&nbsp;<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">2.8.<b>Change without notice</b></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></div><div><font color="#666666" face="Arial"><span style="font-size: 12.8px;">These Conditions of Carriage and the Tariffs are subject to change without notice except to the extent otherwise provided by applicable law or government regulations or order; provided however that no such change shall apply to a contract of Carriage after the date of issuance of the Air Waybill by Carrier or after the date the rate or charge for the Carriage has been entered in the Shipment Record.</span></font></div>',
     },
     {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'Special Handling Cargo',
+      thumb_title: 'Acceptability of Goods for Carriage',
       thumb_images: [
 
       ],
@@ -718,13 +72,13 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>3.1.<b>Cargo acceptable</b></p><p>3.1.1.Carrier undertakes to transport, subject to the availability of suitable equipment and space, all Shipments, unless otherwise excluded by Carrier’s regulations and provided;<span style="white-space:pre">\t</span>&nbsp;</p><p><br></p><p>3.1.1.1.The transportation, or the exportation or importation thereof is not prohibited by the laws or regulations of any country to be flown from, to or over;</p><p>3.1.1.2.They are packed in a manner ready for Carriage as required by the issuing Carrier and any subsequent Carrier;</p><p>3.1.1.3.They are accompanied by the requisite shipping documents;</p><p>3.1.1.4.They are not likely to endanger aircraft or any other means of transportation, persons or property or cause annoyance to passengers. </p><p><span style="white-space:pre">\t</span>&nbsp;</p><p>3.1.2.To the extent permitted by law Carrier reserves the right without assuming any liability to refuse Carriage of Cargo when circumstances so require.</p><p><br></p><p>3.2.<b>Valuation limit to shipment</b></p><p>Carrier may refuse Carriage of Shipments having a declared value for Carriage in excess of the amount specified in Carrier’s regulations.</p><p><br></p><p>3.3.<b>Packing, marking and certification of Cargo</b>&nbsp;</p><p>3.3.1.Shipper is responsible for ensuring that the Cargo is packed in an appropriate way for Carriage so as to ensure that it can be carried safely with ordinary care in handling and so as not to injure or damage any persons, goods or property. Each package shall be legibly and durably marked so as to identify the Shipper and Consignee.</p><p>3.3.2.The Shipper is responsible at all times for ensuring that the Cargo and/or goods are not tampered with before the said Shipment is handed over to the Carrier.</p><p>3.3.3.Carrier reserves the right to refuse transportation of Cargo that is not suitably packed and/or marked.</p><p>3.3.4.The Carrier may at its discretion request;</p><p><br></p><p>(a) The Shipper to provide a certificate/s ensuring that the Shipment does not contain items which would endanger the aircraft, persons or property;</p><p>(b) Any person who has had custody and control over the shipment after packing, to provide appropriate certification that such shipment has not been tampered with.</p><p>Provided however that no liability shall accrue to the carrier on account of its failure to obtain the above referred to certification.</p><p><br></p><p>3.4.<b>Special Cargo</b></p><p>Special Cargo, including but not limited to valuables, dangerous goods, explosives, weapons live animals, perishables, fragile goods, human remains, is acceptable only under the conditions set forth in Carrier’s regulations applicable to the Carriage of such Cargo.</p><p><br></p><p>3.5.<b>Responsibility for non-observance of conditions relating to Cargo</b></p><p>Responsibility for non-observance of the conditions relating to the Carriage of Cargo rests upon the Shipper who shall indemnify Carrier for any loss, damage, delay, liability or penalties Carrier may incur because of Carriage of any such Cargo.</p><p><br></p><p>3.6.<b>Right to inspection</b></p><p>Carrier reserves the right to examine the packaging and contents of all Shipments and to enquire into the correctness or sufficiency of information or documents tendered in respect of any Shipment but Carrier shall be under no obligation to do so and assumes no liability with regard to such inspection or inquiry.</p><p><br></p><p>3.7.<b>Unit load devices</b></p><p>When Shipper undertakes to load a unit load device (ULD) he must comply with Carrier’s loading instructions and shall (together with the Consignee) be liable for and indemnify Carrier against all consequences of any non-compliance with such instructions.</p>',
     },
     {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'e-AWB',
+      thumb_title: 'Documentation',
       thumb_images: [
 
       ],
@@ -736,13 +90,13 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>4.1.<b>Air Waybill</b></p><p>The Shipper shall make out or have made out on his behalf, an Air Waybill in the form, manner and number of copies prescribed by Carrier, and shall deliver such Air Waybill to Carrier simultaneously with the acceptance of the Cargo by Carrier for Carriage. However, charges for Carriage and other charges, insofar as they have been ascertained, shall be inserted in the Air Waybill by Carrier. Carrier may require the Shipper to make out, or have made out on his behalf, separate Air Waybills when there is more than one package or when all of the Consignment cannot be carried in one aircraft or cannot (without breach of government or Carrier’s regulations) be carried on one Air Waybill.</p><p>&nbsp;<span style="white-space:pre">\t</span>&nbsp;</p><p>4.2.<b>Shipment record</b></p><p>Carrier, with the express or implied consent of the Shipper, if required by the applicable Convention, may substitute for the delivery of an Air Waybill a Shipment Record to preserve a record of the Carriage to be performed. If such Shipment Record is used Carrier shall, if so requested by the Shipper, deliver to the Shipper in accordance with Carrier’s regulations a receipt for the Cargo permitting identification of the Shipment and access, in accordance with Carrier’s regulations, to the information contained in the Shipment Record.</p><p>&nbsp;<span style="white-space:pre">\t</span>&nbsp;</p><p>4.3.<b>Apparent condition / packing of the Cargo</b></p><p>If the apparent order and condition of the Cargo and/or packing is in any way defective the Shipper shall, if an Air Waybill is delivered, include on the Air Waybill a statement of such apparent order and condition. If no Air Waybill is delivered the Shipper shall advise Carrier of the apparent order and condition of the Cargo, to enable the Carrier to insert an appropriate reference thereto in the Shipment Record.</p><p>However, if the Shipper fails to include such statement in the Air Waybill or to advise Carrier of the apparent order and condition of the Cargo, or if such statement or advice is incorrect, Carrier may include in the Air Waybill or insert in the Shipment Record a statement of the apparent order and condition of the Cargo, or note a correction thereto but Carrier is under no obligation to do so.</p><p><br></p><p>4.4.<b>Preparation, completion or correction</b></p><p>Carrier may at the request of the Shipper expressed or implied, make out the Air Waybill in which event, subject to proof to the contrary, Carrier shall be deemed to have done so on behalf of the Shipper. If the Air Waybill handed over with the Cargo or if the particulars and statements relating to the Cargo furnished by or on behalf of the Shipper to Carrier for insertion in the Shipment Record do not contain all the required particulars, or if the Air Waybill or such particulars or statements contain any error, Carrier is authorized to complete or correct the Air Waybill or particulars or statements to the best of Carrier’s ability without being under any obligation to do so.</p><p><br></p><p>4.5.<b>Responsibility for particulars</b></p><p>The Shipper is responsible for the regularity, correctness and completeness of the particulars and statements relating to the Cargo inserted by him or on his behalf in the Air Waybill or furnished by him or on his behalf to Carrier for insertion in the Shipment Record. Where such information is provided by means of Electronic Data Interchange (EDI), it is the responsibility of the Shipper or the Shipper’s agent to verify contents, accuracy and completeness of the EDI messages and subsequent messages according to the agreed standards and specifications. The Shipper shall indemnify Carrier against all damage suffered by him, or by any other person to whom Carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the Shipper or on his behalf.</p><p><br></p><p>4.6.<b>Alterations</b></p><p>Air Waybills, the writing on which has been altered or erased, need not be accepted by Carrier.</p>',
     },
     {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'Packing',
+      thumb_title: 'Tariffs',
       thumb_images: [
 
       ],
@@ -754,13 +108,13 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>5.1.<b>Applicable Tariffs</b></p><p>Tariffs for Carriage governed by these Conditions of Carriage are those duly published by Carrier and in effect on the date the contract of Carriage has been concluded.</p><p><br></p><p>5.2.<b>Basis of Tariffs</b></p><p>Tariffs will be based on the units of measurement and subject to the rules and conditions published in Carrier’s regulations.</p><p><br></p><p>5.3.<b>Services not included in the published Tariffs</b></p><p>Except as otherwise provided in Carrier’s regulations, Tariffs apply only in respect of Carriage from airport to airport and do not include any ancillary service given by Carrier in connection with the air Carriage.</p><p><br></p><p>5.4.<b>Payment of charges</b></p><p><b><br></b></p><p>5.4.1.Tariffs are published in the currency shown in the applicable rate tariffs, and may be paid in any currency acceptable to Carrier.&nbsp; When payment is made in a currency other than in the currency in which the rate or charge is published, such payment will be made at the rate of exchange established for such purpose by Carrier, the current statement of which is available for inspection upon first request at Carrier’s office where payment is made.&nbsp; The provisions of this paragraph are subject to applicable exchange laws and government regulations.</p><p><br></p><p>5.4.2.Full applicable charges, whether prepaid or collect, fees, duties, taxes, charges, advances and payments, made or incurred or to be incurred by Carrier and any other sums payable to Carrier, will be deemed fully earned, whether or not the Cargo is lost or damaged, or fails to arrive at the destination specified in the contract of Carriage.&nbsp; All such charges, sums and advances will be due and payable upon receipt of the Cargo by Carrier except that they may be collected by Carrier at any stage of the service performed under the contract of Carriage and may be collected at any time upon demand by Carrier. <span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span></p><p><span style="white-space:pre"><br></span>&nbsp;</p><p>5.4.3.The Shipper guarantees payment of the freight rate, storage charges all other unpaid charges, unpaid Charges Collect, advances and disbursements of Carrier.&nbsp; The Shipper also guarantees payment of all costs, expenditures, fines, penalties, loss of time, damage and other sums which Carrier may incur or suffer by reason of the inclusion in the Shipment of articles the Carriage of which is prohibited by law, or&nbsp; illegal, incorrect or of insufficient marking, numbering, addressing or packing of packages or descriptions of the Cargo, or the absence, delay or incorrectness of any export or import licence or any required certificate or document, or any improper customs valuation, or incorrect statement of weight or volume.&nbsp; Carrier shall have a lien on the Cargo for each of the foregoing and, in the event of non payment thereof, shall have the right to dispose of the Cargo at public or private sale (provided that prior to such sale Carrier shall have mailed notice thereof to the Shipper or to the Consignee at the address stated in the Air Waybill) and to pay itself out the proceeds of such sale any and all such amounts.&nbsp; No such sale shall, however, discharge any liability to pay any deficiencies, for which the Shipper and the Consignee shall remain jointly and severally liable.&nbsp; By taking delivery or exercising any other right arising from the contract of Carriage, the Consignee agrees to pay such charges, sums and advances, except prepaid charges.</p><p><br></p><p>5.4.4.If the gross weight, measurement, quantity or declared value of the Cargo exceeds the gross weight, measurement, quantity or declared value on which charges for Carriage have been previously computed, Carrier shall be entitled to require payment of the charges on such excess.</p><p><br></p><p>5.4.5.Charges Collect Shipments will be accepted only to countries listed in Carrier’s regulations and subject to the conditions contained therein.&nbsp; In any event Carrier reserves the right to refuse Shipments on a Charges Collect basis to any country where regulations prevent the conversion of funds into other currencies or the transfer of funds to other countries.&nbsp; Information on countries to which Charges Collect service is available may be obtained from offices and representatives of Carrier.</p><p><br></p><p>5.4.6.All charges applicable to a Shipment are payable in cash at the time of acceptance thereof by the Carrier in the case of prepaid Shipment, i.e. a Shipment on which the charges are to be paid by the Shipper, or at the time of delivery thereof by the Carrier in the case of a collect Shipment, i.e. a Shipment on which the charges are to be paid by the Consignee. If the Consignee fails to pay the said charges, when such charges are to be collected, the Shipper remains obligated to pay these charges, except when Carrier has extended credit to the Consignee without the written consent of the Shipper.</p><p><br></p><p>5.4.7.Carrier may cancel the Carriage of the Shipment upon refusal by the Shipper, after demand by Carrier, to pay the charges or portion thereof so demanded, without Carrier being subject to any liability therefor</p><div><br></div>',
     },
     {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'Acceptance Cut Off time',
+      thumb_title: 'Shipments in Course of Carriage',
       thumb_images: [
 
       ],
@@ -772,26 +126,132 @@ export class ConditionsComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
       thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
+      thumb_content:'<p>6.1.<b>Compliance with Government requirements</b></p><p>6.1.1.The Shipper shall comply with all applicable laws, customs and other government regulations of any country to, from, through or over which the Cargo may be carried, including those relating to the packing, Carriage or delivery of the Cargo, and shall together with the Shipment, furnish such information and deliver such documents as may be necessary to comply with such laws and regulations. Carrier shall not be obliged to inquire into the correctness or sufficiency of such information or documents. Carrier shall not be liable to the Shipper or any other person for loss or expense due to Shipper’s failure to comply with this provision. The Shipper shall be liable to Carrier for any damage occasioned by the failure of the Shipper to comply with this provision.</p><p>6.1.2.Carrier shall not be liable to carry any Shipment if Carrier reasonably determines in good faith that such refusal is required by any applicable law, government regulation, demand, order or requirement.</p><p><br></p><p>6.2.<b>Disbursements and Customs formalities</b></p><p>Carrier is authorized (but shall be under no obligation) to advance any duties, taxes or charges and to make any disbursement with respect to the Cargo and the Shipper, and by taking delivery or exercising any other right arising out of the contract of Carriage the Consignee shall be jointly and severally liable for the reimbursement thereof. No Carrier shall be under obligation to incur any expense or make any advance in connection with the forwarding or re-forwarding of the Cargo except against prepayment by the Shipper. If it is necessary to make customs entry of the Cargo at any stopping place, and no Customs Clearance Agent has been named on the face of the Air Waybill or in the Shipment Record, the Cargo shall be deemed to be consigned to the Carrier carrying the Cargo to such place. For any such purpose a copy of the Air Waybill, or of the Shipment Record, certified by the Carrier, shall be deemed original.<span style="white-space:pre">\t</span></p><p><br></p><p>6.3.<b>Schedules, routings and cancellations</b></p><p>6.3.1.Unless specifically agreed otherwise and so indicated in the Air Waybill or Shipment Record, Carrier undertakes to carry the Cargo with reasonable despatch but assumes no obligation to carry the Cargo by any specified aircraft or over any particular route or routes, or to make connections at any point according to any particular schedule. Times shown in Carrier’s timetables or elsewhere are approximate and not guaranteed and form no part of the contract of Carriage. No time is fixed for commencement or completion of Carriage or delivery of Cargo. Carrier is hereby authorized to select or deviate from the route or routes of the Shipment, notwithstanding that the same may be stated on the face of the Air Waybill or in the Shipment Record. Carrier is not responsible for errors or omissions in timetables or other representations of schedules. No employee, Authorised Agent or representative of Carrier is authorized to bind Carrier by any statements or representations of the dates or times of departure of arrival, or of operation of any flight.<span style="white-space:pre">\t</span></p><p>6.3.2.Carrier is authorized to carry the consignment without notice wholly or partly by any means of transportation.<span style="white-space:pre">\t</span></p><p>6.3.3.If it considers that it would be advisable to do so because of any fact beyond its control or not reasonably to be foreseen, anticipated, or predicted at the same time the Cargo was accepted; or if it reasonably considers any other circumstances so require, taking into account the interests of the Shipper, Carrier reserves the right without notice to cancel, terminate, divert, postpone, delay or advance any flight, or the further Carriage of any Cargo, or to proceed with any flight without all or any part of the Cargo.</p><p>6.3.4.Provided that no regulations/laws to the contrary are applicable, in the event any flight is, pursuant to Article 6.3.3 cancelled, diverted, postponed, delayed or advanced or is terminated at a place other than the place of destination or in the event the Carriage of any Shipment is so cancelled, diverted, postponed, delayed, advanced or terminated, Carrier shall only be liable for gross negligence and wilful misconduct. In the event the Carriage of the Shipment or any part thereof is so terminated, delivery thereof by Carrier to any transfer agent for transfer or delivery or the placing of such Shipment in storage shall be deemed complete delivery under the contract of Carriage, and Carrier shall be without any further liability with respect thereto, except to give notice of the disposition of the Shipment to the Shipper or to the Consignee, at the address stated in the Air Waybill or Shipment Record. Carrier may, but shall not be obligated to, forward the Shipment for Carriage by any other route or forward the Shipment as agent for the Shipper or the Consignee for onward Carriage by any transportation service on behalf of the Shipper or the Consignee. The cost of doing so attaches to the Cargo.</p><p>6.3.5.Unless otherwise agreed, and subject to applicable laws, regulations and orders, Carrier is authorised to determine the priority of Carriage as between Shipments, and as between Cargo and mail or passengers. Carrier may likewise decide to remove any articles from a Shipment, at any time or place whatsoever, and to proceed with the flight without them. If as a result of determining such priority, Cargo is not carried or Carriage thereof is postponed or delayed or if any articles are removed from a Shipment, Carrier will not be liable to Shipper or Consignee or to any other party for any consequences therefor.</p><p><br></p><p>6.4.<b>Certain rights over shipment in the course of carriage</b></p><p>If in the opinion of Carrier it is necessary to hold the Shipment at any place for any reasonable purpose either before, during or after Carriage, Carrier may, upon giving notice thereof to the Shipper, store the Shipment for the account and at the risk and expense of the Shipper, in any warehouse or other available place, or with the customs authorities; or Carrier may deliver the Shipment to another transportation service for onward Carriage to the Consignee. The Shipper shall indemnify Carrier against any expense or risk so incurred..</p>',
     },
-    {
-      id: '1',
-      thumb_view_type:"",
-      thumb_btn_redirect:"on",
-      thumb_title: 'Charges',
-      thumb_images: [
+     {
+       id: '1',
+       thumb_view_type: "",
+       thumb_btn_redirect: "on",
+       thumb_title: 'Shipper\'s Right of Disposition',
+       thumb_images: [],
+       button_visibility: 'd-none',
+       thumb_btn_one_label: 'Book Now',
+       thumb_btn_one_resources: '',
+       thumb_btn_one_redirectLink: 'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label: 'Request Quote',
+       thumb_btn_two_resources: '',
+       thumb_btn_two_redirectLink: 'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon: '',
+       thumb_content: '<p>7.1.<b>Exercise of right of disposition</b></p><p>Every exercise of the right of disposition must be made by the Shipper or his designated agent, if any, and must be applicable to the whole Shipment under a single Air Waybill, or under a single Shipment Record. The right of disposition over the Cargo may only be exercised if the Shipper or such agent produces the part of the Air Waybill which was delivered to him, or communicates such other form of authority as may be prescribed by Carrier’s regulations. Instructions as to disposition must be given in writing in the form prescribed by Carrier. In the event that the exercise of the right of disposition results in a change of Consignee, such new Consignee shall be deemed to be the Consignee appearing on the Air Waybill or in the Shipment Record.</p><p><br></p><p>7.2.<b>Shipper\'s option</b></p><p>7.2.1.To the extent permitted by law and applicable Convention, and subject to his liability to carry out all his obligations under the contract of a Carriage and provided that this right of disposition is not exercised in such way as to prejudice Carrier or other Shippers or the Consignee’s right to delivery, the Shipper may at his own expense dispose of the Cargo either;<span style="white-space:pre">\t</span>&nbsp;</p><p>7.2.1.1.By withdrawing it at the airport of departure; or</p><p>7.2.1.2.By stopping it in the course of the journey on any landing; or</p><p>7.2.1.3.By calling for it to be delivered at the place of destination or in the course of the journey to a person other than the Consignee named in the Air Waybill or Shipment Record; or</p><p>7.2.1.4.By requiring it to be returned to the airport of departure;&nbsp;</p><p><br></p><p>7.2.2.Provided that if, in the opinion of Carrier, it is not reasonably practicable to carry out the order of the Shipper, Carrier shall so inform him promptly and Carrier shall thenceforth be under no obligation to carry out any such order.<span style="white-space:pre">\t</span></p><p><span style="white-space:pre"><br></span></p><p>7.3.<b>Payment of expenses</b></p><p>The Shipper shall be liable for and shall indemnify Carrier for all loss or damage suffered or incurred by Carrier as a result of the exercise of his right of disposition. The Shipper shall reimburse Carrier for any expenses occasioned by the exercise of his right of disposition.</p><p><br></p><p>7.4.<b>Extent of Shipper\'s right</b></p><p>Provided that no regulations to the contrary are applicable, the Shipper’s right of disposition shall cease at the moment when, after arrival of the Cargo at the destination, the Consignee takes possession or requests delivery of the Cargo or Air Waybill, or otherwise shows his acceptance of the Cargo. Nevertheless, if the Consignee declines to accept the Air Waybill or the Cargo, or if he cannot be communicated with, such right of disposition shall continue to vest in the Shipper.</p>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Delivery',
+       thumb_images: [
 
-      ],
-      button_visibility:'d-none',
-      thumb_btn_one_label:'Book Now',
-      thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
-      thumb_btn_two_label:'Request Quote',
-      thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
-      thumb_btn_two_icon:'',
-      thumb_content:'<p><span style="font-family: Helvetica;">the ease of modern air travel harmoniously blends in with the uniqueness of Sri Lanka. With cabins illustrated by motifs featuring the diversity and beauty of the island’s flora and fauna, they feature the latest amenities.</span></p><p><span style="font-family: Helvetica;">Enjoy your flight and relax in greater comfort on-board in our enhanced Business Class, designed to pamper. With seats that transform into full flat beds, extra space, on-demand entertainment and direct aisle access, our new and enhanced Business Class makes you feel right at home at 35,000ft.</span></p><p><span style="font-family: Helvetica;">Our comfortable Economy Class sector provides a pleasant flying experience, and lets you relax to the latest movies on-demand, while lavishing in the true SriLankan Airlines hospitality that we are renowned for. With mood-lighting and in-seat power for portable electronic devices across all classes – you can also stay connected and be productive throughout the flight with Wi-Fi and mobile phone connectivity. Surf the internet, send an email, and make a call or text your friends – all while you fly.</span></p>',
-    }
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<p>8.1<b>.Notice of arrival</b></p><p>Notice of arrival of the Shipment will, in the absence of other instructions, be sent to the Consignee and any other person whom Carrier has agreed to notify as evidenced in the Air Waybill or Shipment Record; such notice will be sent by ordinary methods. Carrier is not liable for non-receipt or delay in receipt of such notice.</p><p><br></p><p>8.2.<b>Delivery of shipment</b></p><p>Except as otherwise specifically provided in the Air Waybill or Shipment Record, delivery of the Shipment will be made only to the Consignee named therein, or his agent. Delivery to the Consignee shall be deemed to have been effected:</p><p>8.2.1.When Carrier has delivered to the Consignee or his agent any authorization from Carrier required to enable the Consignee to obtain release of the Shipment; and</p><p>8.2.2.When the Shipment has been delivered to customs or other government authorities as required by applicable law or customs regulation.</p><p><span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span></p><p>8.3.<b>Place of delivery</b></p><p>Except as provided in Article 9.3, the Consignee must accept delivery of and collect the Shipment at the airport of destination or the respective facility as designated by Carrier.</p><p><br></p><p>8.4.<b>Failure of Consignee to take delivery</b></p><p>8.4.1.Subject to the provisions of Article 8.5 hereof, if the Consignee refuses or fails to take delivery of the Shipment after its arrival at the airport of destination, Carrier will endeavour to comply with any instructions of the Shipper set forth on the face of the Air Waybill, or in the Shipment Record. If such instructions are not so set forth or cannot reasonably be complied with, Carrier shall notify the Shipper of the Consignee’s failure to take delivery and request his instructions. If no such instructions are received within thirty (30) days, Carrier may sell the Shipment in one or more lots at public or private sale, or destroy or abandon such Shipment.</p><p>8.4.2.The Shipper is liable for all charges and expenses resulting from or in connection with the failure to take delivery of the Shipment, including, but not limited to, storage charges and Carriage charges incurred in returning the Shipment if so required by the Shipper’s instructions. If the Shipment is returned to the airport of departure and the Shipper refuses or neglects to make such payments within fifteen (15) days after such return, Carrier may dispose of the Shipment or any part thereof at public or private sale after giving the Shipper ten (10) days notice of its intention to do so.</p><p><br></p><p>8.5.<b>Disposal of perishables</b></p><p>8.5.1.When a Shipment containing perishable articles as defined in Carrier’s regulations is delayed when in Carrier’s possession, is unclaimed or refused at place of delivery, or for other reasons is threatened with deterioration, Carrier may immediately take such steps as it sees fit for the protection of itself and other parties in interest, including but not limited to the destruction or abandonment of all or any part of the Shipment, the sending of communications for instructions at the cost of the Shipper, the storage of the Shipment or any part thereof at the risk and cost of the Shipper, or the disposition of the Shipment or any part thereof at public or private sale without notice.</p><p>8.5.2.In the event of sale of the Shipment as provided for above, either at the place of destination or at the place to which the Shipment has been returned, Carrier is authorized to pay to itself and other transportation services out of the proceeds of such sale all charges advances and expenses of Carrier and other transportation services plus costs of sale, holding any surplus subject to the order of the Shipper. A sale of any Shipment shall, however not discharge the Shipper and/or owner of any liability hereunder to pay any deficiencies.</p><p><br></p><p>8.6.<b>Responsibility for Charges</b></p><p>By accepting delivery of the Shipment the Consignee shall become liable for payment of all costs and charges in connection with the Carriage. Unless otherwise agreed the Shipper shall not be released from his own liability for these costs and charges and will remain jointly and severally liable with the Consignee. Carrier may make delivery of the Shipment or the Air Waybill conditional upon payment of these costs and charges.</p><p>&nbsp;<span style="white-space:pre">\t</span> <span style="white-space:pre">\t</span>&nbsp;</p><p>&nbsp;</p><p><br></p>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Pick-up & Delivery Services',
+       thumb_images: [
+
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<p>9.1.<b>Shipments</b></p><p>Shipments are accepted for Carriage from their receipt at Carrier’s Cargo terminal or airport office at the place of departure to the airport at the place of destination or the respective facility as designated by the Carrier.</p><p><br></p><p>9.2.<b>Availability of service</b></p><p>Pick-up service and Delivery Service will be available at the points, to the extent and subject to the Tariffs established for such services in accordance with the applicable regulations of Carrier.</p><p><br></p><p>9.3.<b>Request for service</b></p><p>Pick-up service, if available, will be provided when requested by the Shipper. Except when otherwise provided by Carrier’s Conditions of Carriage, rules and regulations or Tariffs, Delivery Service may be provided unless contrary instructions are given by the Shipper or by the Consignee. Such contrary instructions must be received by Carrier prior to removal of the Shipment from Carrier’s airport terminal at destination.</p><p><br></p><p>9.4.<b>Shipment for which service is unavailable</b></p><p>Pick-up service or Delivery Service will not be provided by Carrier without special arrangement for any Shipment which, in the opinion of Carrier, because of its volume, nature, value or weight is impractical for Carrier to handle in normal course and/or any applicable government regulation(s).</p><p><br></p><p>9.5.<b>Liability</b></p><p>If pick-up service or Delivery Service is performed by or on behalf of Carrier, such transportation shall be upon the same terms as to liability as set forth in Article 11 hereof unless otherwise provided by mandatory regulations.</p>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Successive Carriers',
+       thumb_images: [
+
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr align="left" valign="top"><td width="30">10.1.</td><td>Carriage to be performed under one contract of Carriage by several successive Carriers is regarded as a single operation.</td></tr></tbody></table>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Carrier\'s Liability',
+       thumb_images: [
+
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.1.Carrier is liable to the Shipper, Consignee or any other person for damage sustained in the event of destruction or loss of, or damage to, or delay in the Carriage of Cargo only if the occurrence which caused the damage so sustained took place during the Carriage as defined under Article 1.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.2.To the extent provided by any applicable Convention, Carrier’s liability shall be limited to the amount stipulated in such applicable Convention notwithstanding gross negligence or wilful misconduct on Carrier’s part.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.3.Except as may be otherwise provided in any applicable Convention, Carrier is not liable to the Shipper, Consignee or any other person for any damage, delay or loss of whatsoever nature arising out of or in connection with the Carriage of Cargo or other services performed by Carrier or its Authorised Agents, unless such damage, delay or loss is proved to have been caused by Carrier’s negligence or wilful default.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.4.Carrier is not liable if the destruction, loss of or damage to Cargo is proved to have resulted solely from the inherent defect, quality, nature or vice of that Cargo (including but not limited to improper packing of the Cargo).</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.5.Carrier will not be liable for any loss, damage or expense arising from death due to natural causes or death or injury of any animal caused by the conduct or acts of the animal itself or of other animals such as biting, kicking, goring or smothering, nor for that caused or contributed to by the condition, nature or propensities of the animal, or by defective packaging of the animal, or by the inability of the animal to withstand unavoidable changes in its physical environment inherent in the Carriage. <span style="white-space:pre">\t</span></span></font></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.6.To the extent not in conflict with applicable law, Carrier shall not be liable in any event for any consequential loss or damage arising from Carriage subject to these Conditions of Carriage, whether or not Carrier had knowledge that such loss or damage might be incurred.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.7.Contributory negligence on the part of the Shipper, Consignee or other claimants releases Carrier of its liability to the extent provided by the applicable Convention and applicable law.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.8.Liability of Carrier shall not exceed the applicable Convention limit or, if no applicable Convention applies, 22 Special Drawing Rights per kilogram of Cargo destroyed, lost, damaged, or delayed. If, with Carrier’s agreement the Shipper has made a special declaration of value for Carriage and has paid the supplementary sum applicable, it is agreed that any liability shall in no event exceed such declared value for Carriage stated on the face of the Air Waybill or included in the Shipment Record. All claims shall be subject to proof of value.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.9.In the case of loss, damage or delay of part of the Shipment, or of any object contained therein, the weight to be taken into consideration in determining the amount to which Carrier’s liability is limited shall be only the weight of the package or packages concerned. Nevertheless, when the loss, damage or delay of part of the Shipment, or of an object contained therein, affects the value of other packages covered by the same Air Waybill, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability. In the absence of proof to the contrary the value of any such part of the Shipment lost, damaged or delayed as the case may be shall be determined by reducing the total value of the Shipment in the proportion that the weight of that part of the Shipment lost, damaged or delayed has to the total weight of the Shipment.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.10.The Shipper, and to the extent permitted by applicable law, the owner and Consignee whose property or Shipment causes damage to or destruction of another Shipment or of the property of Carrier, shall indemnify Carrier for all losses and expenses incurred by Carrier as a result thereof. Cargo which, because of inherent defect, quality or vice or because of defective packing, is likely to endanger aircraft, persons or property may be abandoned or destroyed by Carrier at any time without notice and without liability therefor attaching to Carrier.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.11.A Carrier issuing an Air Waybill for Carriage over the lines of another Carrier does so only as agent for such other Carrier. Any reference in a Shipment record to Carriage to be performed by another Carrier shall be deemed to refer to Carriage to be provided as principal by such other Carrier. No Carrier shall be liable for the loss, damage or delay of Cargo not occurring on its own line except that the Shipper shall have a right of action for such loss, damage or delay on the terms herein provided against the first Carrier and the Consignee or other person entitled to delivery shall have such a right of action against the last Carrier under the contract of Carriage.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.12.No warranty concerning any aircraft engaged in the Carriage or concerning its fitness for the Carriage of Cargo to which the contract relates is implied in the contract of Carriage.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.13.A Shipment, the contents of which are liable to deteriorate or perish due to change in climate temperature altitude or other ordinary exposure or because of length of time in transit will be accepted without responsibility on the part of the Carrier for loss or damage due to such deterioration or perishability.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.14.Whenever the liability of Carrier is excluded or limited under these Conditions of Carriage, such exclusion or limitation shall apply to Authorised Agents, servants or representatives of Carrier and also to any Carrier whose aircraft or other means of transportation is used for Carriage.</span></font></p><p><font color="#666666" face="Arial"><span style="font-size: 12.8px;"><br></span></font></p></table><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: rgb(255, 255, 255);"><font color="#666666" face="Arial"><span style="font-size: 12.8px;">11.15.When Carrier is required by customs or other government authorities to make Consignments available for inspection during clearance or otherwise and including but not limited to unpacking and repacking such Consignments Carrier does so only as agent of the person who has the right of disposition of the Consignment at the time and Carrier accepts no liability for any loss or damage sustained in so complying with customs or other governmental requirements.</span></font></table>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Limitations on Claims and Actions',
+       thumb_images: [
+
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<div>12.1.Receipt by the person entitled to delivery of the Cargo without complaint is prima facie evidence that the same has been delivered in good condition and in accordance with the contract of Carriage.</div><div><br></div><div>12.2.No action shall be maintained in the case of loss or damage to goods unless a complaint is made to Carrier in writing by the person entitled to delivery. Such complaint shall be made;</div><div><br></div><div>12.2.1.In the case of damage to or partial loss of the goods, immediately after its discovery and at the latest within fourteen (14) Days from the date of receipt of the goods;</div><div><br></div><div>12.2.2.In the case of delay within twenty one (21) Days from the date on which the goods were placed at the disposal of the person entitled to delivery;</div><div><br></div><div>12.2.3.In the case of non-delivery of the goods, within twenty-one (21) Days of the date the goods ought to have arrived at destination.</div><div><br></div><div>12.3.The right to damages shall be extinguished if an action is not brought within 2 years reckoned from the date of arrival at the destination, or from the date on which the aircraft ought to have arrived, or from the date on which transportation stopped. The method of calculating that period shall be determined by the law of the court seized of the case.</div>',
+     },
+     {
+       id: '1',
+       thumb_view_type:"",
+       thumb_btn_redirect:"on",
+       thumb_title: 'Modification and Waiver',
+       thumb_images: [
+
+       ],
+       button_visibility:'d-none',
+       thumb_btn_one_label:'Book Now',
+       thumb_btn_one_resources:'',
+       thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+       thumb_btn_two_label:'Request Quote',
+       thumb_btn_two_resources:'',
+       thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+       thumb_btn_two_icon:'',
+       thumb_content:'<div>13.1.No Authorized Agent, servant or representative of Carrier has authority to alter modify or waive any provision of the contract of Carriage or of these Conditions of Carriage.</div><div>&nbsp;</div><div>Designator Code of SriLankan Airlines Limited&nbsp; UL</div>',
+     }
   ]
   constructor(private contentServices: ContentServices) { }
   data: any = {
