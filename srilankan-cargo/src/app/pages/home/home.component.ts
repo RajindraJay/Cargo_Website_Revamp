@@ -56,18 +56,27 @@ export class HomeComponent implements OnInit {
     },
     {
       id: 2,
-      title: 'Title 2',
+      title: 'ULX',
       content:
-        'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+        'Introducing ULX, our Airport-to-Airport premium product,when speed and service matter the most!',
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
     {
       id: 3,
-      title: 'Title 3',
+      title: 'Handling of perishables',
       content:
-        'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+        'Our team of experts ensures that your perishable shipments arrive in the freshest form',
+      image: 'assets/images/main-carousel/img-1.jpg',
+      btnOneText: 'Explore',
+      btnOneDisplay: '',
+    },
+    {
+      id: 4,
+      title: 'Handling of temperature controlled cargo',
+      content:
+        'Our cool room facilities at the Bandaranaike International Airport are fully equipped to handle your temperature sensitive shipments',
       image: 'assets/images/main-carousel/img-1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
