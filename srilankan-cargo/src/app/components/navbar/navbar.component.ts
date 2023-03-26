@@ -99,7 +99,8 @@ export class NavbarComponent implements OnInit {
  ]
 
  navBarButtonRedirectionHandler(url:string){
-  window.location.replace(url)
+  /**----open the link in a new window------ */
+  window.open(url,"_blank")
  }
 
 

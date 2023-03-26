@@ -1,5 +1,6 @@
 import { Component, Input, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { ContentServices } from 'src/content.service';
 
 @Component({
   selector: 'app-footer',
@@ -49,7 +50,7 @@ export class FooterComponent implements OnInit {
     {
       id: '2',
       label: 'Bag it',
-      link: '',
+      link: '/products/special-services#1',
     },
     {
       id: '3',
@@ -96,7 +97,7 @@ export class FooterComponent implements OnInit {
     },
   ];
 
-  constructor(private router: Router) {}
+  constructor(private router: Router,private contentService: ContentServices) {}
 
   ngOnInit(): void {}
 
@@ -112,6 +113,9 @@ export class FooterComponent implements OnInit {
     return /Android/.test(navigator.userAgent);
   }
 
+
+  /**-----redirect to webpage, appstore, googlestore according to the browser-------- */
+
   redirectToStore(): void {
     const storeUrl = this.isAppleDevice()
       ? this.appleStoreUrl
@@ -119,12 +123,22 @@ export class FooterComponent implements OnInit {
       ? this.googlePlayStoreUrl
       : '';
     if (storeUrl) {
-      window.location.href = storeUrl; // or use the router.navigate to navigate via Angular router
+      window.location.href = storeUrl; 
     } else {
      
         this.router.navigate(['/about-us/news-highlights'],{fragment:'appbanner'});
     }
   }
+
+/**-------select tab number to be redirected to--------- */
+
+  onclickGetTabId(index:string,finalUrl:string){
+    this.contentService.setMessage(index);
+    this.router.navigate([finalUrl]);
+
+  }
+
+  /**-----footer headings navigator controllers-------- */
 
   redirectTo(url: string) {
     if (url == 'app') {
@@ -132,9 +146,18 @@ export class FooterComponent implements OnInit {
       this.redirectToStore();
     } else {
       if (url.includes('http')) {
-        window.location.replace(url);
+        window.open(url,"_blank");
       } else {
-        this.router.navigate([url]);
+        if(url.includes('#')){
+          console.log(url.split('#'));
+          var finalUrl=url.split('#')[0];
+          var finalTabIndex=url.split('#')[1];
+          this.onclickGetTabId(finalTabIndex,finalUrl);
+          
+        }else{
+          this.router.navigate([url]);
+        }
+        
       }
     }
   }
