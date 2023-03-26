@@ -14,7 +14,7 @@ export class VolumeCalculatorComponent implements OnInit {
         id: '1',
         banner_heading: 'Volume Calculator',
         banner_desc:
-          "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and ",
+          "Calculate the volumetric weight of your shipment usind the volume calculator",
         banner_image: 'assets/images/volume-calculator/product-banner.jpg',
       },
     ];
