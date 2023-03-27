@@ -206,7 +206,7 @@ getTopNews(){
       this.getTopNews();
     });
     
-
+    this.getTopNews();
     $.getScript('assets/scripts/commonScript.js');
 
 }
