@@ -7,18 +7,21 @@
             </div>
             <div class="col-lg-5 col-md-12 col-sm-12 col-12 d-flex justify-content-start align-items-center right">
                 <div class="form-area bg-white">
-                    <form [formGroup]="requestQuoteData" (ngSubmit)="onSubmit()">
+                    <form [formGroup]="requestQuoteData">
                         <!-- Inquiry Type -->
                         <div class="row inq-typ mb-2">
                             <!-- <label for="" class="inq-label mb-4">Type of inquiry</label> -->
                             <div>
                                 <mat-form-field  appearance="outline" class="w-100"  >
                                     <mat-label>Select your request type</mat-label>
-                                    <mat-select formControlName="requestType" name="requestType" [errorStateMatcher]="matcher">
-                                      <mat-option value="option">Option -1</mat-option>
+                                    <mat-select formControlName="requestType" name="requestType" [errorStateMatcher]="matcher" (change)="selected($event)">
+                                        <mat-option *ngFor="let req of requestTypes" [value]="req.id">
+                                            {{req.reqName}}
+                                        </mat-option>
+                                        <!-- <mat-option value="option">Option -1</mat-option>
                                       <mat-option value="option">Option -2</mat-option>
                                       <mat-option value="option">Option -3</mat-option>
-                                      <mat-option value="option">Option -4</mat-option>
+                                      <mat-option value="option">Option -4</mat-option> -->
                                     </mat-select>
                                    
                                   </mat-form-field>
@@ -90,7 +93,7 @@
                             </div>
                             <!-- Submit Button -->
                             <div class="col d-flex justify-content-end align-items-center submit-btnsec">
-                                <button mat-raised-button [disabled]="requestQuoteData.invalid" class="btn-primary-dark me-2"
+                                <button mat-raised-button [disabled]="requestQuoteData.invalid" (click)="getInquiryFormData(requestQuoteData.value,$event); clicked = clicked;" class="btn-primary-dark me-2"
                                     type="submit">Submit&nbsp;&nbsp;<i
                                         class="bi bi-chevron-double-right" ></i></button>
                                         <!-- [disabled]="requestQuoteData.invalid" -->

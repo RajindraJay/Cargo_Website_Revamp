@@ -21,6 +21,19 @@ $light-blue: #0088dd;
         background-color: $light-blue;
         color: white;
     }
+
+    @media(max-width:769px){
+        .yearpicker-styles,
+        .select-docType {
+            margin-bottom: 0.5rem;
+        }
+        
+      
+    
+        .view-doc {
+            margin-bottom: 0.5rem;
+        }      
+    }
 }
 
 .pdf-frame{
@@ -34,6 +47,12 @@ $light-blue: #0088dd;
                 background-color: #E8E8E8 !important;
                 padding:1rem 0rem 1rem 0rem;
             }
+            ngx-extended-pdf-viewer #mainContainer {
+               
+                min-width: 269px;
+            }
+
+           
         }
     }
    

@@ -25,11 +25,11 @@
                     <p>Local Currency</p>
                 </div>
                 <div class="col-lg-6 col-md-6 col-sm-6 col-6 right-col">
-                    <p>3</p>
-                    <p>Colombo</p>
-                    <p>GMT +5.30</p>
-                    <p>+94</p>
-                    <p>Sri Lankan Rupee (LKR)</p>
+                    <p>{{airportInformation[0].iataArea}}</p>
+                    <p>{{airportInformation[0].capital}}</p>
+                    <p>{{airportInformation[0].localTime}}</p>
+                    <p>{{airportInformation[0].country_code}}</p>
+                    <p>{{airportInformation[0].localCurrency}}</p>
                 </div>
             </div>
         </div>
@@ -41,11 +41,14 @@
                 himenaeos.</p>
             <div class="container">
                 <div class="row d-flex justify-content-around">
-                    <div *ngFor="let facility of airportFacilities" class="col-md-3 facility-frame p-1 m-3">
-                        <div class="logo-section d-flex justify-content-center m-2"><i
+                    <div *ngFor="let facility of airportFacilities" class="col-lg-3 col-md-3 facility-frame mb-3" style="width:330px;padding:10px 10px ">
+                        <div class="logo-section d-flex justify-content-center m-1"><i
                                 class="{{facility.icon_type}}"></i></div>
                         <h4>{{facility.facilitiy_title}}</h4>
-                        <p [innerHTML]="facility.facility_desc"></p>
+                      <div class="facility-desc" >
+<p [innerHTML]="facility.facility_desc"></p>
+                      </div>
+
                     </div>
                 </div>
             </div>

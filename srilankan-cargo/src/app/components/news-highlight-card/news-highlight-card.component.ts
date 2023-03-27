@@ -1,4 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-news-highlight-card',
@@ -8,9 +9,15 @@ import { Component, Input, OnInit } from '@angular/core';
 export class NewsHighlightCardComponent implements OnInit {
   @Input() newsItem:any
 
-  constructor() { }
+  constructor(private router:Router) { }
 
   ngOnInit(): void {
+  }
+
+  moreNewsDetails(newsId:string){
+    console.log(newsId)
+    this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId}});
+
   }
 
 }

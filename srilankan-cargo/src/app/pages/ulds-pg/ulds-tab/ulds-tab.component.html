@@ -1,0 +1,39 @@
+<div class="container">
+  <mat-tab-group [@.disabled]="true">
+    <mat-tab *ngFor="let eachUld of uldsIncomingData">
+      <ng-template mat-tab-label>
+        {{ eachUld.label }}
+      </ng-template>
+      <div
+        class="container d-flex flex-column justify-content-center align-items-center"
+      >
+        <img
+          width="550"
+          height="450"
+          class="img-fluid rounded"
+          src="{{ eachUld.uld_img }}"
+          alt=" {{ eachUld.label }}"
+        />
+        <p class="mt-4 mb-4">{{ eachUld.desc }}</p>
+        <div class="row col-md-12">
+          <table class="table table-bordered table-striped">
+            <tbody>
+              <tr>
+                <td>Volume</td>
+                <td>{{eachUld.volume_val}}</td>
+              </tr>
+              <tr>
+                <td>Standard Tare Weight</td>
+                <td>{{eachUld.stw_val}}</td>
+              </tr>
+              <tr>
+                <td>Max. Gross Weight</td>
+                <td>{{eachUld.mgw_val}}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </mat-tab>
+  </mat-tab-group>
+</div>

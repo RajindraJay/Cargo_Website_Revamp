@@ -1,7 +1,8 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import {PageEvent} from '@angular/material/paginator';
+import { Router } from '@angular/router';
 import { ContentServices } from 'src/content.service';
-
+declare let $: any;
 @Component({
   selector: 'app-news-highlights',
   templateUrl: './news-highlights.component.html',
@@ -16,49 +17,55 @@ export class NewsHighlightsComponent implements OnInit {
       id:"1",
       image_url:"assets/images/news-highlights/news-1.jpg",
       news_date:"12/02/2023",
-      news_uploader:"Morbi1",
-      news_content:"1SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
+      news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
+      news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
+      news_pin:"on",
+      news_uploader:"Theruni Alles"
     },
     {
       id:"2",
       image_url:"assets/images/news-highlights/news-2.jpg",
       news_date:"12/02/2023",
-      news_uploader:"Morbi2",
-      news_content:"2SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"on"
-    },
-    {
-      id:"3",
-      image_url:"assets/images/news-highlights/news-3.jpg",
-      news_date:"12/02/2023",
-      news_uploader:"Morbi3",
-      news_content:"3SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
-    },
-    {
-      id:"1",
-      image_url:"assets/images/news-highlights/news-1.jpg",
-      news_date:"12/02/2023",
-      news_uploader:"Morbi5",
-      news_content:"5SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
     {
       id:"2",
       image_url:"assets/images/news-highlights/news-2.jpg",
       news_date:"12/02/2023",
-      news_uploader:"Morbi6",
-      news_content:"6SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
     {
-      id:"3",
-      image_url:"assets/images/news-highlights/news-3.jpg",
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
       news_date:"12/02/2023",
-      news_uploader:"Morbi7",
-      news_content:"7SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-      news_pin:"off"
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    },
+    {
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    },
+    {
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
   ];
 
@@ -87,49 +94,61 @@ allNewsData=[
     id:"1",
     image_url:"assets/images/news-highlights/news-1.jpg",
     news_date:"12/02/2023",
-    news_uploader:"Morbi1",
-    news_content:"1SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_header:"SriLankan Cargo launch a new mobile application",
+    news_uploader:"Hasantha",
+    news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
+    news_pin:"on",
+    SequenceNo:""
   },
   {
     id:"2",
     image_url:"assets/images/news-highlights/news-2.jpg",
     news_date:"12/02/2023",
-    news_uploader:"Morbi2",
-    news_content:"2SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_header:"SriLankan Cargo launch a new mobile application",
+    news_uploader:"Hasantha",
+    news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+    news_pin:"off",
+    SequenceNo:""
   },
   {
     id:"3",
     image_url:"assets/images/news-highlights/news-3.jpg",
     news_date:"12/02/2023",
+    news_header:"SriLankan Cargo launch a new mobile application",
     news_uploader:"Morbi3",
     news_content:"3SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_pin:"off",
+    SequenceNo:""
   },
   {
     id:"1",
     image_url:"assets/images/news-highlights/news-1.jpg",
     news_date:"12/02/2023",
-    news_uploader:"Morbi5",
+    news_header:"SriLankan Cargo launch a new mobile application",
+    news_uploader:"Hasantha",
     news_content:"5SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_pin:"off",
+    SequenceNo:""
   },
   {
     id:"2",
     image_url:"assets/images/news-highlights/news-2.jpg",
     news_date:"12/02/2023",
-    news_uploader:"Morbi6",
+    news_header:"SriLankan Cargo launch a new mobile application",
+    news_uploader:"Hasantha",
     news_content:"6SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_pin:"off",
+    SequenceNo:""
   },
   {
     id:"3",
     image_url:"assets/images/news-highlights/news-3.jpg",
     news_date:"12/02/2023",
-    news_uploader:"Morbi7",
+    news_header:"SriLankan Cargo launch a new mobile application",
+    news_uploader:"Hasantha",
     news_content:"7SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf]  SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and of0gugupi[erutrm gidfgodfhg9uf f gdf] ",
-    news_pin:"off"
+    news_pin:"off",
+    SequenceNo:""
   },
 ]
 
@@ -160,19 +179,35 @@ getTopNews(){
     this.allNews_highValue = this.allNews_lowValue + event.pageSize;
     return event;
   }
-  constructor(private contentServices: ContentServices) { }
+
+
+
+
+  constructor(private contentServices: ContentServices,private router:Router) { }
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP007',
     CompoentList: ['COM054','COM055'],
     LanguageCode: 'CLG001',
   };
+
+
+
+    /**---------------Redirect detailed news page-------- */
+    moreNewsDetails(newsId:string){
+      console.log(newsId)
+      this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId}});
+  
+    }
   ngOnInit(): void {
     this.contentServices.getAllComponents(this.data).subscribe((result) => {
       this.recentNewsData = JSON.parse(result[0].subComponent);
       this.allNewsData = JSON.parse(result[1].subComponent);
+      this.getTopNews();
     });
-    this.getTopNews();
-  }
+    
 
+    $.getScript('assets/scripts/commonScript.js');
+
+}
 }

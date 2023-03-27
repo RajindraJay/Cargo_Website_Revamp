@@ -10,8 +10,8 @@ import { environment } from './environments/environment';
 export class ContentServices {
 
     // baseUrl: string = 'http://localhost:5268/'
-     baseUrl: string = 'http://192.168.3.81/server/'
-    //baseUrl: string = 'http://cargotest.srilankan.com/server/'
+    //  baseUrl: string = 'http://192.168.3.81/server/'
+    baseUrl: string = 'http://cargotest.srilankan.com/server/'
     cargoAPIURL: string = 'https://localhost:7082/'
     token: string = ''
     constructor(private http: HttpClient) { }
@@ -40,6 +40,10 @@ export class ContentServices {
         return this.http.post(this.baseUrl + 'api/subcomponent/SubGetcomponent', data)
     }
 
+    public saveUserData(data : any): Observable<any>{
+        return this.http.post(this.baseUrl + 'api/RequestQuote/SaveUserDetails', data)
+    }
+
     async requestToken() {
         const clientCredentials = {
             clientId: environment.clientId,
@@ -51,8 +55,8 @@ export class ContentServices {
             // let token=response.token
             // return response;
             // localStorage.setItem('token', response['token']);
-            const response = await this.http.post('https://localhost:7082/api/Token/requestToken', clientCredentials).toPromise();
-
+           // const response = await this.http.post('https://localhost:7082/api/Token/requestToken', clientCredentials).toPromise();
+              const response = false;
             if (response) {
                 // return response;
                 let token = (response as {token: string}).token;
@@ -67,4 +71,17 @@ export class ContentServices {
             return error;
         }
     }
+
+
+
+    /**--------use for home to special services index redirection------- */
+    message : any ;
+    setMessage(datas : any){
+        this.message = datas;
+     }
+     
+     getMessage(){
+         return this.message;
+     }
+     
 }

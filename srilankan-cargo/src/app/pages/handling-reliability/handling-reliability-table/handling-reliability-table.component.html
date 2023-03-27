@@ -1,11 +1,11 @@
 <div class="col-md-12 table-outter-frame mb-3">
-    <div class="table-frame">
+    <div class="table-frame" *ngFor="let handleItem of handlingData">
         <table class="shipment-table" cellspacing="0" cellpadding="0" width="100%">
             <tbody>
                 <tr>
                     <th class="shipment-header" style="border-top-left-radius:15px;" width="148">
                         <p class="mb-0 p-2" align="center">
-                            Period (01 Nov - 30 Nov 2022)
+                            {{handleItem.period}}
                         </p>
                     </th>
                     <th class="shipment-header" width="172" colspan="2">
@@ -35,17 +35,17 @@
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            6039
+                            {{handleItem.exports_total_shipment_handled_ul}}
                         </p>
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            04
+                            {{handleItem.exports_shipment_mishandled_ul}}
                         </p>
                     </td>
                     <td class="right-col" width="156">
                         <p class="mb-0" align="center">
-                            99.94%
+                            {{handleItem.exports_performance_reliability_ul}}
                         </p>
                     </td>
                 </tr>
@@ -57,17 +57,17 @@
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            4663
+                            {{handleItem.exports_total_shipment_handled_cal}}
                         </p>
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            NIL
+                            {{handleItem.exports_shipment_mishandled_cal}}
                         </p>
                     </td>
                     <td class="right-col" width="156">
                         <p class="mb-0" align="center">
-                            100%
+                            {{handleItem.exports_performance_reliability_cal}}
                         </p>
                     </td>
                 </tr>
@@ -82,17 +82,17 @@
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            5474
+                            {{handleItem.imports_total_shipment_handled_ul}}
                         </p>
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            NIL
+                            {{handleItem.imports_shipment_mishandled_ul}}
                         </p>
                     </td>
                     <td class="right-col" width="156">
                         <p class="mb-0" align="center">
-                            100%
+                            {{handleItem.imports_performance_reliability_ul}}
                         </p>
                     </td>
                 </tr>
@@ -104,17 +104,17 @@
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            3877
+                            {{handleItem.imports_total_shipment_handled_cal}}
                         </p>
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            01
+                            {{handleItem.imports_shipment_mishandled_cal}}
                         </p>
                     </td>
                     <td class="right-col" width="156">
                         <p class="mb-0" align="center">
-                            99.98%
+                            {{handleItem.imports_performance_reliability_cal}}
                         </p>
                     </td>
                 </tr>
@@ -124,17 +124,17 @@
                     </th>
                     <td class="common-col" width="172" colspan="2">
                         <p class="mb-0" align="center">
-                            20053
+                            {{handleItem.total_total_shipment_handled}}
                         </p>
                     </td>
                     <td class="common-col" width="156">
                         <p class="mb-0" align="center">
-                            05
+                            {{handleItem.total_shipment_mishandled}}
                         </p>
                     </td>
                     <td class="right-col-end" width="156">
                         <p class="mb-0" align="center">
-                            99.98%
+                            {{handleItem.total_performance_reliability}}
                         </p>
                     </td>
                 </tr>
