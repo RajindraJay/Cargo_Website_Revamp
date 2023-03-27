@@ -77,7 +77,7 @@ export class HomeComponent implements OnInit {
       title: 'Handling of temperature controlled cargo',
       content:
         'Our cool room facilities at the Bandaranaike International Airport are fully equipped to handle your temperature sensitive shipments',
-      image: 'assets/images/main-carousel/img-1.jpg',
+      image: 'assets/images/main-carousel/img-4.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
