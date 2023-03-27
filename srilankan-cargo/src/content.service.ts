@@ -11,6 +11,7 @@ export class ContentServices {
 
     // baseUrl: string = 'http://localhost:5268/'
      baseUrl: string = 'http://192.168.3.81/server/'
+     //baseUrl: string = ''
   /*-----Testing purposes--offline mode------*/
   // baseUrl: string = ''
     //baseUrl: string = 'http://cargotest.srilankan.com/server/'

@@ -99,44 +99,74 @@ export class AboutSrilankanCargoComponent implements OnInit {
   ];
 
   /*------recent news highlight section-----*/
-  recentNewsHighlights = [
+  // recentNewsHighlights = [
+  //   {
+  //     recent_news_id: '1',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-1.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '2',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-2.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '3',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-3.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '4',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-4.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  // ];
+
+  recentNewsHighlights =  [
     {
-      recent_news_id: '1',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-1.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
+      id:"1",
+      image_url:"assets/images/news-highlights/news-1.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
+      news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
+      news_pin:"on",
+      news_uploader:"Theruni Alles"
     },
     {
-      recent_news_id: '2',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-2.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
     {
-      recent_news_id: '3',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-3.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
-    },
-    {
-      recent_news_id: '4',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-4.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
-    },
-  ];
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    }
+  ]
 
   /*---recent news highlight config-----*/
   recentNewsHightlightConfig: SwiperOptions = {
@@ -179,6 +209,12 @@ export class AboutSrilankanCargoComponent implements OnInit {
     CompoentList: ['COM023', 'COM024', 'COM026', 'COM028', 'COM031'],
     LanguageCode: 'CLG001',
   };
+  datas: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP007',
+    CompoentList: ['COM054'],
+    LanguageCode: 'CLG001',
+  };
   constructor(private contentService: ContentServices) {}
 
   ngOnInit(): void {
@@ -186,8 +222,11 @@ export class AboutSrilankanCargoComponent implements OnInit {
       this.mainBannerData = JSON.parse(result[0].subComponent);
       this.newsHighlightItems = JSON.parse(result[1].subComponent);
       this.recentNewsHeaderItems= JSON.parse(result[2].subComponent);
-      this.recentNewsHighlights=JSON.parse(result[3].subComponent);
+      //this.recentNewsHighlights=JSON.parse(result[3].subComponent);
       this.environmentSiteData= JSON.parse(result[4].subComponent);
+    });
+    this.contentService.getAllComponents(this.datas).subscribe((result) => {
+      this.recentNewsHighlights= JSON.parse(result[0].subComponent);
     });
   }
 

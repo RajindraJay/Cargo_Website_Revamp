@@ -37,7 +37,7 @@
             </p>
             <div class="row">
               <div class="col-md-5 d-flex justify-content-between">
-                <!-- <span><i class="bi bi-person"></i>{{newRecentNewsData.news_uploader}}</span> -->
+               <!-- <span><i class="bi bi-person"></i>{{newRecentNewsData.news_uploader}}</span> -->
                 <!-- <span><i class="bi bi-share"></i> Share</span> -->
               </div>
             </div>
@@ -127,7 +127,7 @@
             <div class="card-body p-0">
               <h5 class="card-title m-0">
                 {{
-                  allNewsItem.news_uploader.length > 40
+                  allNewsItem.news_header.length > 40
                     ? (allNewsItem.news_uploader | slice : 0 : 40) + "..."
                     : allNewsItem.news_uploader
                 }}
@@ -149,7 +149,7 @@
                 <span
                   ><i class="bi bi-clock"></i>{{ allNewsItem.news_date }}</span
                 >
-                <span><i class="bi bi-person"></i> Theruni Alles</span>
+                <span><i class="bi bi-person"></i> {{ allNewsItem.news_uploader }}</span>
                 <span><i class="bi bi-share"></i> Share</span>
               </div>
             </div>
