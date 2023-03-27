@@ -163,7 +163,8 @@ export class WidgetsFlightScheduleComponent implements OnInit {
    
     if(typeof route !== "undefined"){
       if(route.includes("http")){
-        window.location.replace(route)
+        //window.location.replace(route)
+        window.open(route,"_blank");
 
       }else{
         this.router.navigate([route])

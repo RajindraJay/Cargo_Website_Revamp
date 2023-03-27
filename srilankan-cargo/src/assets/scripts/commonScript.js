@@ -19,5 +19,13 @@ $(document).ready(function(){
       
         enable: ['facebook', '<a href="https://www.jqueryscript.net/tags.php?/twitter/">twitter</a>', 'pinterest', 'linkedin', 'reddit', 'email', 'whatsapp']
         
-      })
+      });
+
+      var location=window.location.hash;
+      if(location=='#appbanner'){
+      
+        document.querySelector(".mobile-banner-left").scrollIntoView();
+      }else{
+        
+      }
 })

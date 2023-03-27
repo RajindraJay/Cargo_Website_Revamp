@@ -2,7 +2,7 @@ import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import {PageEvent} from '@angular/material/paginator';
 import { Router } from '@angular/router';
 import { ContentServices } from 'src/content.service';
-
+declare let $: any;
 @Component({
   selector: 'app-news-highlights',
   templateUrl: './news-highlights.component.html',
@@ -206,6 +206,7 @@ getTopNews(){
       this.getTopNews();
     });
     
-  }
+
+    $.getScript('assets/scripts/commonScript.js');
 
 }

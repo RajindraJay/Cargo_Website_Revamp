@@ -41,55 +41,8 @@ export class HomeComponent implements OnInit {
 
   dataFromAPI: {title: any, content:any}[]=[];
 
-  /*-----Worldwide office Section----*/
-  sla_locations = [
-    {
-      id: '1',
-      locationName: 'Colombo',
-      locationAddress:
-        'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
-      exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
-      reservationsExtension:
-        '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
-      importsExtension: '<b>Imports</b> - 3281 , 3280',
-      fax: '<b>Fax</b> - 00 941 9733 5313',
-      email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
-      locationImage: 'assets/images/worldwide-offices/map-colombo.png',
-    },
-    {
-      id: '2',
-      locationName: 'London',
-      locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
-      exportsExtension: '<b>Exports</b> - Exports London',
-      reservationsExtension: '<b>Reservations</b> - Reservations London',
-      importsExtension: '<b>Imports</b> - Imports London',
-      fax: '<b>Fax</b> - 123456',
-      email: '<b>E-mail</b> - testing.1@srilankan.com',
-      locationImage: 'assets/images/worldwide-offices/map-london.jpg',
-    },
-  ];
+ 
 
-  /*--------Origin and Destination api data-----------*/
-  origin_data = [
-    {
-      value: 'location-1',
-      displayName: 'location-1',
-    },
-    {
-      value: 'location-2',
-      displayName: 'location-2',
-    },
-  ];
-  destination_data = [
-    {
-      value: 'location-destination-1',
-      displayName: 'location-destination-1',
-    },
-    {
-      value: 'location-destination-2',
-      displayName: 'location-destination-2',
-    },
-  ];
   /*----Main Carosel Items---------*/
   mainCaroselItems = [
     {
@@ -103,19 +56,28 @@ export class HomeComponent implements OnInit {
     },
     {
       id: 2,
-      title: 'Title 2',
+      title: 'ULX',
       content:
-        'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+        'Introducing ULX, our Airport-to-Airport premium product,when speed and service matter the most!',
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
     {
       id: 3,
-      title: 'Title 3',
+      title: 'Handling of perishables',
       content:
-        'At SriLankan we combines the fascination of an authentic service with segment-specific techcnology & high practically',
+        'Our team of experts ensures that your perishable shipments arrive in the freshest form',
       image: 'assets/images/main-carousel/img-1.jpg',
+      btnOneText: 'Explore',
+      btnOneDisplay: '',
+    },
+    {
+      id: 4,
+      title: 'Handling of temperature controlled cargo',
+      content:
+        'Our cool room facilities at the Bandaranaike International Airport are fully equipped to handle your temperature sensitive shipments',
+      image: 'assets/images/main-carousel/img-4.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
     },
@@ -168,6 +130,30 @@ export class HomeComponent implements OnInit {
       shedule_title: 'Flight Schedule',
       shedule_btnTxt: 'Find Schedule',
       shedule_btnUrl: '#',
+    },
+  ];
+
+
+  
+  /*--------Origin and Destination api data-----------*/
+  origin_data = [
+    {
+      value: 'location-1',
+      displayName: 'location-1',
+    },
+    {
+      value: 'location-2',
+      displayName: 'location-2',
+    },
+  ];
+  destination_data = [
+    {
+      value: 'location-destination-1',
+      displayName: 'location-destination-1',
+    },
+    {
+      value: 'location-destination-2',
+      displayName: 'location-destination-2',
     },
   ];
 
@@ -315,7 +301,40 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-  /*-----Worldwide office Section----*/
+
+
+ /*-----Worldwide office Section----*/
+ sla_locations = [
+  {
+    id: '1',
+    locationName: 'Colombo',
+    locationAddress:
+      'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
+    exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
+    reservationsExtension:
+      '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
+    importsExtension: '<b>Imports</b> - 3281 , 3280',
+    fax: '<b>Fax</b> - 00 941 9733 5313',
+    email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
+    locationImage: 'assets/images/worldwide-offices/map-colombo.png',
+  },
+  {
+    id: '2',
+    locationName: 'London',
+    locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
+    exportsExtension: '<b>Exports</b> - Exports London',
+    reservationsExtension: '<b>Reservations</b> - Reservations London',
+    importsExtension: '<b>Imports</b> - Imports London',
+    fax: '<b>Fax</b> - 123456',
+    email: '<b>E-mail</b> - testing.1@srilankan.com',
+    locationImage: 'assets/images/worldwide-offices/map-london.jpg',
+  },
+];
+
+
+
+
+
   worldwide_office_countries = [
     {
       country_code: '1064',

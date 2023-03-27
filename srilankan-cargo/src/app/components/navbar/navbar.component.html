@@ -20,56 +20,17 @@
                   <div class="main-menu" [class.main-menu-3]="header__white">
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
-                           <li>
-                              <a [routerLink]="['/home']">Home</a>
-                           </li>
-                           <li>
-                              <a style="cursor:pointer;">About Us</a>
+                           <li *ngFor="let navItem of navBar_data">
+                              <a [routerLink]="[navItem.mainNavLink]" style="cursor:pointer;">{{navItem.mainNavName}}</a>
                               <ul class="submenu">
-                                 <li><a [routerLink]="['/about-us/about-cargo']">About Srilankan cargo</a></li>
-                                 <li><a [routerLink]="['/about-us/our-network']">Our network</a></li>
-                                 <li><a [routerLink]="['/about-us/flight-schedule']">Flight schedule</a></li>
-                                 <li><a [routerLink]="['/about-us/our-fleet']">Fleet</a></li>
-                                 <li><a [routerLink]="['/about-us/ulds']">ULDs</a></li>
-                                 <li><a [routerLink]="['/about-us/news-highlights']">News highlights</a></li>
-                                 <li><a [routerLink]="['/about-us/gsa-advertisement']">GSA advertisements</a></li>
-                              </ul>
-                           </li>
-                           <li>
-                              <!-- request-quote -->
-                              <a style="cursor:pointer;">Products</a>
-                              <ul class="submenu">
-                                 <li><a [routerLink]="['/products/product-categories']">Product categories</a></li>
-                                 <li><a [routerLink]="['/products/special-services']">Special Services</a></li>
-                                 <li><a [routerLink]="['/products/request-quote']">Request a quote</a></li>
-                              </ul>
-                           </li>
-                           <li>
-                              <a style="cursor:pointer;">Ground Handling</a>
-                              <ul class="submenu">
-                                 <li><a [routerLink]="['/ground-handling/cargo-center']">cargo center</a></li>
-                                 <li><a [routerLink]="['/ground-handling/facilities']">Facilities</a></li>
-                                 <li><a [routerLink]="['/ground-handling/handling-reliability']">handling
-                                       reliability</a></li>
-                                 <li><a [routerLink]="['/ground-handling/charges']">charges</a></li>
-                                 <li><a [routerLink]="['/ground-handling/statistics']">statistics</a></li>
-
-                              </ul>
-                           </li>
-                           <li>
-                              <a style="cursor:pointer;">Help & Support</a>
-                              <ul class="submenu">
-                                 <li><a [routerLink]="['/help-support/volume-calculator']">volume calculator</a></li>
-                                 <li><a [routerLink]="['/help-support/restricted-commodities']">restricted commodities</a></li>
-                                 <li><a [routerLink]="['/help-support/conditions']">conditions of carriage</a></li>
-
-
+                                 <li *ngFor="let subLinks of navItem.subNavs"><a [routerLink]="[subLinks.subNavLink]">{{subLinks.subNavName}}</a></li>
+                                 
                               </ul>
                            </li>
                            <li>
                               <div class="header__btn ml-20 d-none d-sm-block">
-                                 <button class="btn-login" mat-raised-button>
-                                    <i class="bi bi-person-fill"></i> LOGIN
+                                 <button (click)="navBarButtonRedirectionHandler(navbar_button[0].mainNavLink)" class="btn-login" mat-raised-button>
+                                    <i class="bi bi-person-fill"></i> {{navbar_button[0].mainNavName}}
                                  </button>
 
                               </div>

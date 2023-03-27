@@ -12,6 +12,8 @@ export class SpecialServiceItemComponent implements OnInit {
   @Input() special_service_data:any;
   @Output() selectedIndex:any;
 
+  
+
   constructor(private router: Router,private contentService: ContentServices) { }
 
   ngOnInit(): void {

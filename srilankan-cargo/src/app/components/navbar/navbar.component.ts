@@ -10,6 +10,8 @@ import { NavigationEnd, Router } from '@angular/router';
 })
 export class NavbarComponent implements OnInit {
   @Input() latest_news_data:any
+
+  @Input() navBar_data:any
  
   @Input () header__white : string | undefined
 
@@ -83,6 +85,24 @@ export class NavbarComponent implements OnInit {
     ///this.currentUrl=this.router.url
     ////console.log(this.currentUrl)
   }
+
+
+
+
+ /**----login button link details------- */
+ navbar_button=[
+  {
+    id:"4",
+    mainNavName:"Login",
+    mainNavLink:"http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login",
+  }
+ ]
+
+ navBarButtonRedirectionHandler(url:string){
+  /**----open the link in a new window------ */
+  window.open(url,"_blank")
+ }
+
 
   
 
