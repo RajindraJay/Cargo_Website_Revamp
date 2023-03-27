@@ -51,69 +51,7 @@ export class FlightScheduleComponent implements AfterViewInit {
   ];
 
   /*----find schedule-----------*/
-  states = [
-    'Alabama',
-    'Alaska',
-    'American Samoa',
-    'Arizona',
-    'Arkansas',
-    'California',
-    'Colorado',
-    'Connecticut',
-    'Delaware',
-    'District Of Columbia',
-    'Federated States Of Micronesia',
-    'Florida',
-    'Georgia',
-    'Guam',
-    'Hawaii',
-    'Idaho',
-    'Illinois',
-    'Indiana',
-    'Iowa',
-    'Kansas',
-    'Kentucky',
-    'Louisiana',
-    'Maine',
-    'Marshall Islands',
-    'Maryland',
-    'Massachusetts',
-    'Michigan',
-    'Minnesota',
-    'Mississippi',
-    'Missouri',
-    'Montana',
-    'Nebraska',
-    'Nevada',
-    'New Hampshire',
-    'New Jersey',
-    'New Mexico',
-    'New York',
-    'North Carolina',
-    'North Dakota',
-    'Northern Mariana Islands',
-    'Ohio',
-    'Oklahoma',
-    'Oregon',
-    'Palau',
-    'Pennsylvania',
-    'Puerto Rico',
-    'Rhode Island',
-    'South Carolina',
-    'South Dakota',
-    'Tennessee',
-    'Texas',
-    'Utah',
-    'Vermont',
-    'Virgin Islands',
-    'Virginia',
-    'Washington',
-    'West Virginia',
-    'Wisconsin',
-    'Wyoming',
-  ];
-
-  countries: {
+  flightData: {
     dateOfOperation: any;
     flightNumber: any;
     flightType: any;
@@ -171,10 +109,10 @@ export class FlightScheduleComponent implements AfterViewInit {
   modelDatePicker: any;
 
   /*------API Flight Data----*/
-  flightdata: any = {
+  flightapidata: any = {
     depatureAiport: 'CMB',
-    arrivalAirport: 'MEL',
-    date: '2023-01-30',
+    arrivalAirport: 'PEK',
+    date: '2023-04-20',
   };
 
   //Flight schedule data
@@ -243,7 +181,7 @@ export class FlightScheduleComponent implements AfterViewInit {
     },
   ];
  
-  dataSource = new MatTableDataSource(this.flight_schedule);
+  dataSource = new MatTableDataSource(this.flightData);
   displayedColumns: string[] = ['dateOfOperation', 'flightNumber', 'flightType', 'flightRegistration','depatureAirportCode','arrivalAirportCode','scheduleTimeOfDepature','scheduleTimeOfArrival'];
   
   origin: string = '';
@@ -264,9 +202,9 @@ export class FlightScheduleComponent implements AfterViewInit {
 
   async ngOnInit(): Promise<void> {
 
-    this.origin = this.route.snapshot.params['variable1'];
-    this.destination = this.route.snapshot.params['variable2'];
-    this.shdate = this.route.snapshot.params['variable3'];
+    this.origin = this.route.snapshot.params['origin'];
+    this.destination = this.route.snapshot.params['destination'];
+    this.shdate = this.route.snapshot.params['date'];
 
 
     const date = new Date(this.shdate);
@@ -280,10 +218,6 @@ export class FlightScheduleComponent implements AfterViewInit {
       this.modelOrigin = this.origin;
       this.get_arrivalairports(this.origin);
       this.modelDestination = this.destination;
-      // this.modelDatePicker = { year: 2023, month: 3, day: 30 };
-      // this.modelDatePicker = { year: 2023, month: 3, day: 28 };
-      // this.modelDatePicker=this.shdate;
-      // this.modelDatePicker=this.date;
     }
     else{
       console.log("Origin Empty");
@@ -298,10 +232,73 @@ export class FlightScheduleComponent implements AfterViewInit {
     $.getScript('../assets/scripts/flightSchedule-tb-config.js');
 
     if (local_token != null) {
+      // this.contentService
+      //   .getFlightShedule(this.flightapidata, local_token)
+      //   .subscribe((result) => {
+      //     this.flightData = result.map(
+      //       (val: {
+      //         dateOfOperation: any;
+      //         flightNumber: any;
+      //         flightType: any;
+      //         flightRegistration: any;
+      //         depatureAirportCode: any;
+      //         arrivalAirportCode: any;
+      //         scheduleTimeOfDepature: any;
+      //         scheduleTimeOfArrival: any;
+      //       }) => ({
+      //         dateOfOperation: val.dateOfOperation,
+      //         flightNumber: val.flightNumber,
+      //         flightType: val.flightType,
+      //         flightRegistration: val.flightRegistration,
+      //         depatureAirportCode: val.depatureAirportCode,
+      //         arrivalAirportCode: val.arrivalAirportCode,
+      //         scheduleTimeOfDepature: val.scheduleTimeOfDepature,
+      //         scheduleTimeOfArrival: val.scheduleTimeOfArrival,
+      //       })
+      //     );
+      //     console.log(this.flightData);
+      //   });
+    }
+  }
+
+  get_arrivalairports(depcode: any) {
+    
+    var departSplitArr=depcode.split(" (");
+    if(departSplitArr[1]!=null){
+      this.arival_airports = getarrivalairports(departSplitArr[1].substr(0,3));
+    }
+  }
+
+  async findShedule(): Promise<void> {
+
+    console.log(this.modelOrigin);
+    console.log(this.modelDestination);
+    console.log(this.modelDatePicker);
+
+    let token: any;
+    token = await this.contentService.requestToken();
+
+    let local_token = localStorage.getItem('token');
+    console.log(local_token);
+    let fromatedDate=this.modelDatePicker.year+"-"+this.modelDatePicker.month+"-"+this.modelDatePicker.day;
+
+    const date = new Date(this.modelDatePicker.year, this.modelDatePicker.month - 1, this.modelDatePicker.day);
+    
+    console.log(date); 
+
+
+    if (local_token != null) {
+      this.flightapidata={
+        arrivalAirport: this.get_airportcode(this.modelDestination),
+        depatureAiport: this.get_airportcode(this.modelOrigin),
+        date: date,// YYYY-MM-DD
+      };
+
+      console.log(this.flightapidata);
       this.contentService
-        .getFlightShedule(this.flightdata, local_token)
+        .getFlightShedule(this.flightapidata, local_token)
         .subscribe((result) => {
-          this.countries = result.map(
+          this.flightData = result.map(
             (val: {
               dateOfOperation: any;
               flightNumber: any;
@@ -322,25 +319,25 @@ export class FlightScheduleComponent implements AfterViewInit {
               scheduleTimeOfArrival: val.scheduleTimeOfArrival,
             })
           );
-          console.log(result);
-          console.log(this.countries);
+          console.log(this.flightData);         
+          this.dataSource = new MatTableDataSource(this.flightData);
         });
     }
   }
 
-  get_arrivalairports(depcode: any) {
-    // console.log(depcode)
-    
-    var departSplitArr=depcode.split(" (");
-    if(departSplitArr[1]!=null){
-      // console.log(departSplitArr[1].substr(0,3));
-      this.arival_airports = getarrivalairports(departSplitArr[1].substr(0,3));
-      // console.log(this.arival_airports)
-    }
-  }
 
   applyFilter(event: Event) {
     const filterValue = (event.target as HTMLInputElement).value;
     this.dataSource.filter = filterValue.trim().toLowerCase();
+  }
+
+  get_airportcode(text: any):string {    
+    var departSplitArr=text.split(" (");
+    var airportCode="";
+    if(departSplitArr[1]!=null){
+      airportCode=departSplitArr[1].substr(0,3);
+      console.log(airportCode);
+    }
+    return airportCode;
   }
 }

@@ -139,9 +139,9 @@ const routes: Routes = [
                   url:''
                 }
               ],
-              variable1: 'value1',
-              variable2: 'value2',
-              variable3: 'value3'
+              origin: 'value1',
+              destination: 'value2',
+              date: 'value3'
             }
           },
           {
