@@ -2,7 +2,6 @@ import { Component, Input, OnInit, ViewChild } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { valHooks } from 'jquery';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
-import { Router } from '@angular/router';
 //get departure airport details
 declare function gettdepartureairports(): any;
 

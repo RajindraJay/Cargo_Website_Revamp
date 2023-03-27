@@ -210,3 +210,4 @@ getTopNews(){
     $.getScript('assets/scripts/commonScript.js');
 
 }
+}
