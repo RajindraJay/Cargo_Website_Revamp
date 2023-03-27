@@ -32,7 +32,7 @@ export class NavbarComponent implements OnInit {
 // sticky nav
   @HostListener('window:scroll',['$event']) onscroll () {
     // this.headerSticky = true
-    if(window.scrollY >90){
+    if(window.scrollY >99){
       this.headerSticky = true
     }
     else{
