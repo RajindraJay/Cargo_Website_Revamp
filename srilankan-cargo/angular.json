@@ -33,9 +33,9 @@
               "src/assets/css/yearpicker.css",
               "src/assets/css/jquery.dataTables.min.css",
               "src/assets/css/socialSharing.css",
+              "src/styles.scss",
               "src/assets/vendors/animate/animate.css",
-              "src/assets/vendors/revolution/css/settings.css",
-              "src/styles.scss"
+              "src/assets/vendors/revolution/css/settings.css"
             ],
             "scripts": [
               "./node_modules/jquery/dist/jquery.min.js",
