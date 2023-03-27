@@ -9,7 +9,10 @@
                <div class="header__left d-flex">
                   <div class="logo">
                      <a [routerLink]="['/']">
-                        <img src="assets/images/Cargo-logo.png" alt="logo" width="266" height="50">
+                        <img *ngIf="headerSticky; else elseblock" src="assets/images/Cargo-logo.png" alt="logo" width="266" height="50">
+
+                        <!-- <img #elseblock src="assets/images/Cargo-logo.png" alt="logo" width="266" height="50"> -->
+                        <ng-template #elseblock><img src="assets/images/logo-white.png" alt="logo" width="266" height="50"></ng-template>
                      </a>
                   </div>
 
@@ -21,7 +24,8 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li *ngFor="let navItem of navBar_data">
-                              <a [routerLink]="[navItem.mainNavLink]" style="cursor:pointer;">{{navItem.mainNavName}}</a>
+                              <a  [routerLink]="[navItem.mainNavLink]" [ngStyle]="{'color':fontColor}">{{navItem.mainNavName}}</a>
+                            
                               <ul class="submenu">
                                  <li *ngFor="let subLinks of navItem.subNavs"><a [routerLink]="[subLinks.subNavLink]">{{subLinks.subNavName}}</a></li>
                                  

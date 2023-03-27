@@ -142,9 +142,11 @@ $dark:#212121;
 		right: 0;
 		width: 100%;
 		z-index: 11;
+		background: rgb(0,0,0);
+		background: linear-gradient(180deg, rgba(0,0,0,0.5158438375350141) 0%, rgba(0,0,0,0) 90%, rgba(0,0,0,0) 100%);
 	}
 	&__white{
-		& .cat-menu {
+		& .cat-menu {	
 			color: $white;
 			& svg{
 				& .cat-dot{
@@ -532,7 +534,8 @@ $dark:#212121;
 				display: inline-block;
 				font-size: 16px;
 				font-weight: 400;
-				color:$light-blue;
+				color: white;
+				// color:$light-blue;
 				padding:20px 0;
 				text-transform: capitalize;
 				

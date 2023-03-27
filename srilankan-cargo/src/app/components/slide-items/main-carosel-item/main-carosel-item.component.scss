@@ -5,10 +5,12 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    // background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
     z-index: 10;
-
+    // background: linear-gradient(0deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25));
     //linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5))
+    background: rgb(28,49,68);
+    background: linear-gradient(86deg, rgba(28,49,68,0.7147233893557423) 4%, rgba(28,49,68,0.45702030812324934) 55%, rgba(232,195,169,0.15449929971988796) 79%);
 }
 
 .main-carousel-slide{
