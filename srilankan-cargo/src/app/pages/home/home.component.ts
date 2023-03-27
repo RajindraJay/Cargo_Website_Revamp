@@ -25,7 +25,6 @@ import {
 } from '@ng-bootstrap/ng-bootstrap';
 
 import { ProductCategoryModalComponent } from 'src/app/components/product-category-modal/product-category-modal.component';
-
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 declare let $:any
@@ -423,6 +422,7 @@ export class HomeComponent implements OnInit {
       // console.log( this.mainCaroselItems);
 
     });
+    $.getScript('../assets/scripts/commonScript.js');
   }
 }
 //data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);

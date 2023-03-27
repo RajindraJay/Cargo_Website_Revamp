@@ -52,7 +52,8 @@
               "src/assets/vendors/revolution/js/extensions/revolution.extension.parallax.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.video.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.navigation.min.js",
-              "src/assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js"
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js",
+              "node_modules/wowjs/dist/wow.min.js"
             ]
           },
           "configurations": {

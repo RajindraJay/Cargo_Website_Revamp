@@ -1,5 +1,5 @@
 $(document).ready(function(){
-  
+  new WOW().init();
 
     $(".yearpicker").yearpicker({
         startYear: new Date().getFullYear() - 20,
