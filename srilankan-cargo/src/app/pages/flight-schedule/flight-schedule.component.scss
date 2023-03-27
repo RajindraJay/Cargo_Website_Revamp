@@ -4,12 +4,19 @@ $dark-blue: #153d8a;
   min-height: 75vh;
   .schedule-search-bar {
     div {
-      margin-right: 1rem;
+      
       .origin-field,
       .destination-field,
       .date-field {
         font-size: small !important;
       }
+      @media (max-width:768px) {
+        .origin-field,
+      .destination-field,
+      .date-field {
+        margin-bottom: 1rem;
+      }
+    }
     }
   }
   .input-field-frame {
@@ -23,6 +30,8 @@ $dark-blue: #153d8a;
     color: white;
     font-size: 15px !important;
   }
+
+
 
   ::ng-deep {
     .mat-form-field-appearance-outline .mat-form-field-infix {

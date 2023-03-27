@@ -15,9 +15,42 @@
     <div class="row d-flex justify-content-center align-items-center">
         <div  class="col-6">
             <hr style="border-top:2px solid ;">
-        </div> 
+        </div>
     </div>
 </div>
 
 <!--Cargo Tab Section 2-->
-<app-vertical-material-tab style="margin-top: 5rem;" [verticalTabData]="cargoCenterTab_two"></app-vertical-material-tab>
+<!-- <app-vertical-material-tab style="margin-top: 5rem;" [verticalTabData]="cargoCenterTab_two"></app-vertical-material-tab> -->
+
+<div class="container mt-4">
+    <mat-tab-group [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
+        <mat-tab *ngFor="let item of cargoCenterTab_two">
+            <ng-template mat-tab-label >
+                {{item.thumb_title}}
+            </ng-template>
+            <!-- PDF Gallery------------------>
+            <div class="container">
+              <div class="row">
+                <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
+                  <ngx-extended-pdf-viewer
+                    *ngIf="item === activePdfFile && pdfView"
+                    [src]="activePdfFile.pdf_link!"
+                    [showHandToolButton]="true"
+                    [showPresentationModeButton]="true"
+                    [showDownloadButton]="false"
+                    zoom="page-width"
+                    [useBrowserLocale]="true"
+                    class="pdf-statistics {{item.pdf_visibility}}"
+
+
+                  >
+                  </ngx-extended-pdf-viewer>
+                </div>
+              </div>
+
+                <div class="mt-4" [innerHTML]="item.thumb_content"></div>
+            </div>
+        </mat-tab>
+
+    </mat-tab-group>
+</div>

@@ -1,4 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-recentnews-highlight-item',
@@ -8,9 +9,12 @@ import { Component, Input, OnInit } from '@angular/core';
 export class RecentnewsHighlightItemComponent implements OnInit {
 
   @Input() recentNewsHighlight:any
-  constructor() { }
+  constructor(private router:Router) { }
 
   ngOnInit(): void {
   }
 
+  viewRecentNews(newsId:string){
+    this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId}});
+  }
 }

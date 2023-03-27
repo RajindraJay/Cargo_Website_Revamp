@@ -1,6 +1,6 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
-
+import lgZoom from 'lightgallery/plugins/zoom';
 import {
   ModalDismissReasons,
   NgbActiveModal,
@@ -16,6 +16,8 @@ import SwiperCore, {
   Thumbs,
 } from 'swiper';
 import { SeatMapModalComponent } from '../../seat-map-modal/seat-map-modal.component';
+import { BeforeSlideDetail } from 'lightgallery/lg-events';
+import { Router } from '@angular/router';
 // install Swiper modules
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
@@ -27,6 +29,15 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
 })
 export class ThumbsGalleryViewerComponent implements OnInit {
   @Input() thumbGalleryData: any;
+  settings = {
+    counter: false,
+    plugins: [lgZoom]
+  };
+
+  onBeforeSlide = (detail: BeforeSlideDetail): void => {
+    const { index, prevIndex } = detail;
+    console.log(index, prevIndex);
+  };
 
   //control the thumb events
   thumbsSwiper: any;
@@ -37,7 +48,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     navigation: true,
   };
 
-  constructor(config: NgbModalConfig, private modalService: NgbModal) {
+  constructor(config: NgbModalConfig, private modalService: NgbModal,private router:Router) {
     config.backdrop = 'static';
     config.keyboard = false;
   }
@@ -60,7 +71,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
   thumbImagesStatus='';
 
   ngOnInit(): void { 
-    console.log(this.thumbGalleryData.thumb_images.length)
+    
     if(this.thumbGalleryData.thumb_images.length==0){
       this.thumbImagesStatus='d-none';
     }else{
@@ -75,5 +86,15 @@ export class ThumbsGalleryViewerComponent implements OnInit {
       this.thumbRedirectType=true;
     }
     
+  }
+
+
+  redirectTo(url:string){
+    console.log(url)
+    if(url.includes("http")){
+      window.location.replace(url)
+    }else{
+      this.router.navigate([url])
+    }
   }
 }

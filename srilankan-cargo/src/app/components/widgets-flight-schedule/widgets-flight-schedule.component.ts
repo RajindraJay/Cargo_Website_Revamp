@@ -2,7 +2,7 @@ import { Component, Input, OnInit, ViewChild } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { valHooks } from 'jquery';
 import { debounceTime, distinctUntilChanged, filter, map, merge, Observable, OperatorFunction, Subject } from 'rxjs';
-
+import { Router } from '@angular/router';
 //get departure airport details
 declare function gettdepartureairports(): any;
 
@@ -37,7 +37,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
       const clicksWithClosedPopup$ = this.originClick$.pipe(filter(() => !this.instanceOrigin.isPopupOpen()));
       const inputFocus$ = this.originFocus$;
-    
+
       return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
         map((term) =>
           (term === '' ? this.departure_airports.map(d => d.name + ' (' + d.code + ')') :
@@ -47,7 +47,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       );
     };
 
-    
+
      /*-----destination dropdown handler-------*/
      modelDestination:any
      @ViewChild('instance', { static: true }) instanceDestination:any;
@@ -58,7 +58,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
     const debouncedText$ = text$.pipe(debounceTime(200), distinctUntilChanged());
     const clicksWithClosedPopup$ = this.destinationClick$.pipe(filter(() => !this.instanceDestination.isPopupOpen()));
     const inputFocus$ = this.destinationFocus$;
-  
+
     return merge(debouncedText$, inputFocus$, clicksWithClosedPopup$).pipe(
       map((term) =>
         (term === '' ? this.arival_airports.map(d => d.name + ' (' + d.code + ')') :
@@ -67,7 +67,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       ),
     );
   };
-  
+
    /*---------Date picker handlers----*/
    modelDatePicker:any
 
@@ -80,7 +80,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
 
   ngOnInit(): void {
     this.findScheduleBtn=this.flightScheduleChangeBtnLabel();
-   
+
   }
 
   get_arrivalairports(depcode: any) {    
@@ -107,5 +107,21 @@ export class WidgetsFlightScheduleComponent implements OnInit {
       return "Find Schedule"
     }
   }
-  
+
+
+  /**-----Redirect buttons for button widgets at the home  page---------*/
+  redirectTo(route:string){
+   
+    if(typeof route !== "undefined"){
+      if(route.includes("http")){
+        //window.location.replace(route)
+        window.open(route,"_blank");
+
+      }else{
+        this.router.navigate([route])
+      }
+      
+    }
+  }
+
 }

@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { ContentServices } from 'src/content.service';
 import {
   FormControl,
   FormGroup,
@@ -35,6 +36,7 @@ interface CountryCodes {
   styleUrls: ['./request-quote.component.scss'],
 })
 export class RequestQuoteComponent implements OnInit {
+  clicked = false;
   bg: string = 'assets/images/request-quote/request-img.jpg';
   requestQuoteData!: FormGroup;
   //inqType = new FormControl('');
@@ -1265,9 +1267,15 @@ export class RequestQuoteComponent implements OnInit {
       code: 'ZW',
     },
   ];
+  requestTypes = [
+    { id : '1', reqName: 'Option 1'},
+    { id : '2', reqName: 'Option 2'},
+    { id : '3', reqName: 'Option 3'},
+    { id : '4', reqName: 'Option 4'}
+  ];
   formBuilder: any;
 
-  constructor() {
+  constructor(private contentServices: ContentServices) {
     this.filteredCountryCodes = this.countycode.valueChanges.pipe(
       startWith(''),
       map((country) =>
@@ -1282,7 +1290,26 @@ export class RequestQuoteComponent implements OnInit {
       country.name.toLocaleLowerCase().includes(filterValue)
     );
   }
+  selected(data:any){
 
+  }
+  getInquiryFormData(data:any,event:any){
+    this.clicked=!this.clicked;
+    this.contentServices.saveUserData(data).subscribe(
+      result => {
+        this.output = result;
+        const user_data = JSON.stringify(data)
+
+    const msg = 'Inquiry Submitted! Kindly check your email shortly.'
+    //this.toast(TYPE.SUCCESS,false,msg)
+    setTimeout(
+      function(){ 
+      location.reload(); 
+      }, 1000*5);
+    this.requestQuoteData.reset()
+      }
+    )
+}
   // Sweet Alert
   // toast(typeIcon: any, timerProgressBar: boolean, msg : string) {
   //   Swal.fire({

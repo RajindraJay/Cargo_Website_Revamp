@@ -10,17 +10,35 @@
 </div>
 <!-- Cargo Charges Tab section -->
 <div class="container mb-4">
-    <mat-tab-group [@.disabled]="true">
+    <mat-tab-group [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
         <mat-tab *ngFor="let item of cargoCharges_Tab">
-            <ng-template mat-tab-label>
+            <ng-template mat-tab-label >
                 {{item.tab_label}}
             </ng-template>
             <!-- PDF Gallery------------------>
             <div class="container">
-                <pdf-viewer [src]="item.pdf_url" [render-text]="true" [original-size]="false"
-                    class="pdfViewer {{item.pdf_visibility}}"></pdf-viewer>
+              <div class="row">
+                <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
+                  <ngx-extended-pdf-viewer
+                    *ngIf="item === activePdfFile && pdfView"
+                    [src]="item.pdf_url"
+                    [showHandToolButton]="true"
+                    [showPresentationModeButton]="true"
+                    [showDownloadButton]="false"
+                    zoom="page-width"
+                    [useBrowserLocale]="true"
+                    class="pdf-statistics {{item.pdf_visibility}}"
+
+
+                  >
+                  </ngx-extended-pdf-viewer>
+                </div>
+              </div>
+<!--                <pdf-viewer [src]="item.pdf_url" [render-text]="true" [original-size]="false"-->
+<!--                    class="pdfViewer {{item.pdf_visibility}}"></pdf-viewer>-->
                 <div class="mt-2" [innerHTML]="item.content"></div>
             </div>
         </mat-tab>
+
     </mat-tab-group>
 </div>

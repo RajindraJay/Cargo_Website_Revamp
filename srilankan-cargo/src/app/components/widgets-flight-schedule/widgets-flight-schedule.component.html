@@ -5,7 +5,15 @@
         <div class="col-md-12">
           <div class="row d-flex justify-content-evenly">
             <div *ngFor="let widget of button_data" class="col-md-4 col-sm-4 col-4">
-              <button class="booking-widget-btn">
+              <!-- <a class="booking-widget-btn">
+                <span class="widget-body-large"><i class="{{ widget.widgetbtn_icon }}"></i>&nbsp;&nbsp;{{
+                  widget.widgetbtn_name
+                  }}</span>
+                <span class="widget-body-mobile">{{
+                  widget.widgetbtn_mobile
+                  }}</span>
+              </a> -->
+              <button (click)="redirectTo(widget.widgetbtn_url)" class="booking-widget-btn">
                 <span class="widget-body-large"><i class="{{ widget.widgetbtn_icon }}"></i>&nbsp;&nbsp;{{
                   widget.widgetbtn_name
                   }}</span>

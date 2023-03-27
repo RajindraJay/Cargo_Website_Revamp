@@ -25,9 +25,9 @@ export class AboutSrilankanCargoComponent implements OnInit {
   mainBannerData = [
     {
       id: '1',
-      banner_heading: 'About SriLankan Airlines Offline',
+      banner_heading: 'About SriLankan Cargo',
       banner_desc:
-        'Launched in 1979, Sri Lanka’s National Carrier is an award winning airline with a solid reputation for service, comfort, safety, reliability, and punctuality.',
+        'SriLankan Cargo is the Cargo Arm of SriLankan Airlines - The National Carrier of Sri Lanka.',
       banner_image: 'assets/images/about-srilankan-cargo/intro-image.jpg',
     },
   ];
@@ -37,7 +37,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '1',
       news_title: 'Our Story',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'Connecting Sri Lanka to the World and Bringing the World to Sri Lanka.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-1.png',
       news_btnTxt: 'Find Out More',
@@ -47,7 +47,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '2',
       news_title: 'Our Fleet',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'An All-Airbus Widebody and Narrowbody Fleet.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-2.png',
       news_btnTxt: 'Find Out More',
@@ -57,7 +57,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '3',
       news_title: 'Our Network',
       news_desc:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.',
+        'We Carry Your Goods to the world.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-3.png',
       news_btnTxt: 'Find Out More',
@@ -92,51 +92,81 @@ export class AboutSrilankanCargoComponent implements OnInit {
   recentNewsHeaderItems = [
     {
       id: '1',
-      recentNewsHeader_Caption: 'Recent News Highlights of',
+      recentNewsHeader_Caption: 'Recent News Highlights',
       recentNewsHeader_Details:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.app-recentnews-highlight-item',
+        "What We've Been Doing Lately",
     },
   ];
 
   /*------recent news highlight section-----*/
-  recentNewsHighlights = [
+  // recentNewsHighlights = [
+  //   {
+  //     recent_news_id: '1',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-1.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '2',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-2.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '3',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-3.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  //   {
+  //     recent_news_id: '4',
+  //     recent_news_image:
+  //       'assets/images/about-srilankan-cargo/view-more/img-4.png',
+  //     recent_news_desc:
+  //       'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
+  //     recent_news_btnTxt: 'Find out more',
+  //     recent_news_btnURL: '#',
+  //   },
+  // ];
+
+  recentNewsHighlights =  [
     {
-      recent_news_id: '1',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-1.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
+      id:"1",
+      image_url:"assets/images/news-highlights/news-1.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
+      news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
+      news_pin:"on",
+      news_uploader:"Theruni Alles"
     },
     {
-      recent_news_id: '2',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-2.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     },
     {
-      recent_news_id: '3',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-3.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
-    },
-    {
-      recent_news_id: '4',
-      recent_news_image:
-        'assets/images/about-srilankan-cargo/view-more/img-4.png',
-      recent_news_desc:
-        'SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most.',
-      recent_news_btnTxt: 'Find out more',
-      recent_news_btnURL: '#',
-    },
-  ];
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    }
+  ]
 
   /*---recent news highlight config-----*/
   recentNewsHightlightConfig: SwiperOptions = {
@@ -162,20 +192,27 @@ export class AboutSrilankanCargoComponent implements OnInit {
   /*------Environment site srilankan-----*/
   environmentSiteData = [
     {
-      bottom_banner_header: 'Planet Friendly Srilankan of',
+      bottom_banner_header: 'The logical gateway in Asia',
       bottom_banner_desc:
-        'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
+        'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network',
       bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
-      bottom_banner_btnTxt:'Find out more o',
-      bottom_banner_btnURL:''
+      bottom_banner_btnTxt:'Find out more',
+      bottom_banner_btnURL:'https://www.srilankan.com/environment/'
     },
   ];
+
 
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP007',
     CompoentList: ['COM023', 'COM024', 'COM026', 'COM028', 'COM031'],
+    LanguageCode: 'CLG001',
+  };
+  datas: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP007',
+    CompoentList: ['COM054'],
     LanguageCode: 'CLG001',
   };
   constructor(private contentService: ContentServices) {}
@@ -185,8 +222,14 @@ export class AboutSrilankanCargoComponent implements OnInit {
       this.mainBannerData = JSON.parse(result[0].subComponent);
       this.newsHighlightItems = JSON.parse(result[1].subComponent);
       this.recentNewsHeaderItems= JSON.parse(result[2].subComponent);
-      this.recentNewsHighlights=JSON.parse(result[3].subComponent);
+      //this.recentNewsHighlights=JSON.parse(result[3].subComponent);
       this.environmentSiteData= JSON.parse(result[4].subComponent);
     });
+    this.contentService.getAllComponents(this.datas).subscribe((result) => {
+      this.recentNewsHighlights= JSON.parse(result[0].subComponent);
+    });
   }
+
+
+
 }

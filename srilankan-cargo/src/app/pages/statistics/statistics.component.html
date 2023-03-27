@@ -20,21 +20,23 @@
       <input
         type="number"
         class="yearpicker form-control yearpicker-styles"
+        id="datePicker"
         value=""
         placeholder="Select Year"
       />
     </div>
     <div class="col-md-5">
       
-      <select class="form-select select-docType" name="" id="">
-        <option disabled selected>Select Document Type</option>
+      <select class="form-select select-docType" name="" id="docTypeId">
+        <option *ngFor="let doc of documentTypes" [value]="doc.id">{{doc.docName}}</option>
+        <!-- <option disabled selected>Select Document Type</option>
         <option value="1">One</option>
         <option value="2">Two</option>
-        <option value="3">Three</option>
+        <option value="3">Three</option> -->
       </select>
     </div>
     <div class="col-md-2">
-      <button mat-raised-button class="view-doc w-100">View</button>
+      <button mat-raised-button class="view-doc w-100" (click)="loadDocument()">View</button>
     </div>
   </div>
 </div>
@@ -42,13 +44,15 @@
   <div class="row">
     <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
       <ngx-extended-pdf-viewer
-        [src]="'assets/pdf/statistics/sample.pdf'"
+        src= {{pdfurl}}
         [showHandToolButton]="true"
         [showPresentationModeButton]="true"
-        [(page)]="page"
-        [(pageLabel)]="pageLabel"
         [showDownloadButton]="false"
         zoom="page-width"
+        [useBrowserLocale]="true"
+        class="pdf-statistics"
+        *ngIf="pdfView"
+
       >
       </ngx-extended-pdf-viewer>
     </div>

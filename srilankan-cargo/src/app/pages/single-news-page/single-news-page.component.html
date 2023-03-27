@@ -1,0 +1,34 @@
+<div class="container-fluid">
+    <div class="banner-wrapper">
+        <div style="--background-image:url({{newsItem.image_url}})" class="single-news-banner"></div>
+    </div>
+
+    <div class="row d-flex justify-content-center">
+        <div class="news-content-section">
+            <div class="news-info d-flex justify-content-between">
+                <p>{{newsItem.news_uploader}}</p>
+                <p>{{newsItem.news_date}}</p>
+            </div>
+            <h1 class="text-center p-4">{{newsItem.news_header}}</h1>
+
+            <div class="row d-flex justify-content-center">
+                <div class="col-lg-10 image-wrapper">
+                    <img class="img-fluid" src="{{newsItem.image_url}}" alt="newImage">
+                </div>
+            </div>
+
+            <div class="desc-wrapper">
+                <p class="p-4" [innerHTML]="newsItem.news_content">
+                </p>
+            </div>
+
+            <div class="social-share m-4"></div>
+        </div>
+    </div>
+
+
+
+
+
+
+</div>
