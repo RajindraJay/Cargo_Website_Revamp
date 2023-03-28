@@ -34,7 +34,6 @@
               "src/assets/css/jquery.dataTables.min.css",
               "src/assets/css/socialSharing.css",
               "src/styles.scss",
-              "./node_modules/wowjs/css/libs/animate.css",
               "src/assets/vendors/revolution/css/settings.css"
             ],
             "scripts": [
@@ -52,8 +51,7 @@
               "src/assets/vendors/revolution/js/extensions/revolution.extension.parallax.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.video.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.navigation.min.js",
-              "src/assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js",
-              "./node_modules/wowjs/dist/wow.js"
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js"
               
             ]
           },
