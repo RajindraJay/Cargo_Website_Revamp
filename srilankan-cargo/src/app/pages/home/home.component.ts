@@ -27,7 +27,6 @@ import { ProductCategoryModalComponent } from 'src/app/components/product-catego
 import { NavigationEnd, Router } from '@angular/router';
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
-declare let $:any
 
 @Component({
   selector: 'app-home',
@@ -391,7 +390,7 @@ export class HomeComponent implements OnInit {
     private router: Router,
     config: NgbModalConfig,
     private modalService: NgbModal,
-    private contentService: ContentServices,
+    private contentService: ContentServices
   ) {
     config.backdrop = 'static';
     config.keyboard = false;
@@ -423,7 +422,8 @@ export class HomeComponent implements OnInit {
       // console.log( this.mainCaroselItems);
 
     });
-    $.getScript('../assets/scripts/commonScript.js');
+   
   }
+
 }
 //data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);
