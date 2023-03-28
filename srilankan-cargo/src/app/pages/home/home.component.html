@@ -1,6 +1,6 @@
 <!-- Main Carosel Section -->
 <div class="main-carousel-section">
-  <swiper [config]="mainCarouselConfig" class="mySwiper">
+  <swiper  #swiperContainer [config]="mainCarouselConfig" class="mySwiper">
     <ng-template swiperSlide *ngFor="let image of mainCaroselItems">
       <app-main-carosel-item class="d-flex main-carousel" [data]="image"></app-main-carosel-item>
     </ng-template>
@@ -20,7 +20,7 @@
     <div class="p-1">
       <swiper [config]="productCategoryConfig" class="mySwiper">
         <ng-template swiperSlide *ngFor="let item of product_category">
-          <app-product-category-item style="min-height:100px;cursor: pointer;" [product_data]='item'
+          <app-product-category-item  style="min-height:100px;cursor: pointer;" [product_data]='item'
             (click)="openMoreDetailModal(item)"></app-product-category-item>
         </ng-template>
       </swiper>
@@ -28,7 +28,7 @@
   </div>
 </div>
 <!-- special services section -->
-<div wow fadeInUp class="special-services-section mt-2">
+<div class="special-services-section mt-2">
   <div class="container">
     <h2>Special Services</h2>
     <hr> 

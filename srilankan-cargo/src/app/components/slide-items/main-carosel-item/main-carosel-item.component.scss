@@ -21,6 +21,13 @@
     -o-object-fit: cover;
     object-position: center;
     position: absolute;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -webkit-animation: zoomin 42s ease-in infinite;
+    animation: zoomin 42s ease-in infinite;
+    transition: all 1s ease-in-out;
+    overflow: hidden;
 }
 
 .container{
@@ -48,3 +55,28 @@
     }
 
 }
+
+
+/* Zoom in Keyframes */
+@-webkit-keyframes zoomin {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+@keyframes zoomin {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+} /*End of Zoom in Keyframes */

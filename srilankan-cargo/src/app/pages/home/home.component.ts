@@ -3,6 +3,7 @@ import {
   OnInit,
   ViewEncapsulation,
   ElementRef,
+  ViewChild,
 } from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
 
@@ -13,6 +14,7 @@ import SwiperCore, {
   Pagination,
   Navigation,
   SwiperOptions,
+  Swiper,
 } from 'swiper';
 import { auto } from '@popperjs/core';
 
@@ -25,6 +27,7 @@ import {
 } from '@ng-bootstrap/ng-bootstrap';
 import { ProductCategoryModalComponent } from 'src/app/components/product-category-modal/product-category-modal.component';
 import { NavigationEnd, Router } from '@angular/router';
+declare let $: any;
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 
@@ -35,11 +38,7 @@ SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
   encapsulation: ViewEncapsulation.None,
 })
 export class HomeComponent implements OnInit {
-
-
-  dataFromAPI: {title: any, content:any}[]=[];
-
- 
+  dataFromAPI: { title: any; content: any }[] = [];
 
   /*----Main Carosel Items---------*/
   mainCaroselItems = [
@@ -87,13 +86,19 @@ export class HomeComponent implements OnInit {
     effect: 'fade',
     centeredSlides: true,
     autoplay: {
-      delay: 3500,
+      delay: 5500,
       disableOnInteraction: false,
     },
     pagination: {
       clickable: true,
     },
     navigation: true,
+    on:{
+      slideChange:()=>{
+        console.log("slide changed");
+        $.getScript('../assets/scripts/mainCaroselAnimation.js');
+      }
+    }
   };
 
   /*------Booking widget dynamic data----*/
@@ -103,21 +108,23 @@ export class HomeComponent implements OnInit {
       widgetbtn_icon: 'bi bi-card-text',
       widgetbtn_name: 'Request Quote',
       widgetbtn_mobile: 'Request',
-      widgetbtn_url:'/products/request-quote'
+      widgetbtn_url: '/products/request-quote',
     },
     {
       id: 2,
       widgetbtn_icon: 'bi bi-hand-index',
       widgetbtn_name: 'Book Now',
       widgetbtn_mobile: 'Book',
-      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
+      widgetbtn_url:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
     },
     {
       id: 3,
       widgetbtn_icon: 'bi bi-globe-americas',
       widgetbtn_name: 'Track Shipment',
       widgetbtn_mobile: 'Track',
-      widgetbtn_url:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login'
+      widgetbtn_url:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
     },
   ];
 
@@ -131,8 +138,6 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-
-  
   /*--------Origin and Destination api data-----------*/
   origin_data = [
     {
@@ -204,8 +209,7 @@ export class HomeComponent implements OnInit {
     {
       category_id: '5',
       category_name: 'Valuables',
-      category_desc:
-        'We ensure the highest security for your valuables',
+      category_desc: 'We ensure the highest security for your valuables',
       category_image: 'assets/images/product-categories/product-5.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -215,8 +219,7 @@ export class HomeComponent implements OnInit {
     {
       category_id: '6',
       category_name: 'Vulnerables',
-      category_desc:
-        "We're specialists in moving vulnerable items",
+      category_desc: "We're specialists in moving vulnerable items",
       category_image: 'assets/images/product-categories/product-6.png',
       category_btn1txt: 'Book Now',
       category_btn1txtURL: '',
@@ -299,39 +302,33 @@ export class HomeComponent implements OnInit {
     },
   ];
 
-
-
- /*-----Worldwide office Section----*/
- sla_locations = [
-  {
-    id: '1',
-    locationName: 'Colombo',
-    locationAddress:
-      'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
-    exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
-    reservationsExtension:
-      '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
-    importsExtension: '<b>Imports</b> - 3281 , 3280',
-    fax: '<b>Fax</b> - 00 941 9733 5313',
-    email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
-    locationImage: 'assets/images/worldwide-offices/map-colombo.png',
-  },
-  {
-    id: '2',
-    locationName: 'London',
-    locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
-    exportsExtension: '<b>Exports</b> - Exports London',
-    reservationsExtension: '<b>Reservations</b> - Reservations London',
-    importsExtension: '<b>Imports</b> - Imports London',
-    fax: '<b>Fax</b> - 123456',
-    email: '<b>E-mail</b> - testing.1@srilankan.com',
-    locationImage: 'assets/images/worldwide-offices/map-london.jpg',
-  },
-];
-
-
-
-
+  /*-----Worldwide office Section----*/
+  sla_locations = [
+    {
+      id: '1',
+      locationName: 'Colombo',
+      locationAddress:
+        'No 10-12,SriLankan Airlines Ltd,Sir Baron Jayathilake Mawatha,Colombo 01,Sri Lanka',
+      exportsExtension: '<b>Exports</b> - 0094 19733 3279 / 3259 / 3284',
+      reservationsExtension:
+        '<b>Reservations</b> - 3261 / 3283 / 1358 / 3276 / 3286',
+      importsExtension: '<b>Imports</b> - 3281 , 3280',
+      fax: '<b>Fax</b> - 00 941 9733 5313',
+      email: '<b>E-mail</b> - clifford.rodrigo@srilankan.com',
+      locationImage: 'assets/images/worldwide-offices/map-colombo.png',
+    },
+    {
+      id: '2',
+      locationName: 'London',
+      locationAddress: '9138 Bow Ridge Street,Oak Park, MI 48237',
+      exportsExtension: '<b>Exports</b> - Exports London',
+      reservationsExtension: '<b>Reservations</b> - Reservations London',
+      importsExtension: '<b>Imports</b> - Imports London',
+      fax: '<b>Fax</b> - 123456',
+      email: '<b>E-mail</b> - testing.1@srilankan.com',
+      locationImage: 'assets/images/worldwide-offices/map-london.jpg',
+    },
+  ];
 
   worldwide_office_countries = [
     {
@@ -346,43 +343,54 @@ export class HomeComponent implements OnInit {
 
   worldwide_office_branches = [
     {
-      "ComponentCode": "COM033",
-      "SequenceNo": 1,
-      "station_address": "SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia",
-      "station_email": "donna@gsacargo.com.au",
-      "country_name": "Australia",
-      "country_code": "1064",
-      "station_active": "1",
-      "station_fax": "00 617 3860 6755",
-      "station_telephone": "00 617 3860 6700",
-      "station_location": "assets/images/worldwide-offices/map-colombo.png",
-      "station_title": " Brisbane ",
-      "station_mobile": "",
-      "station_sita": "",
-      "station_operationHours": ""
-  },
-  {
-    "ComponentCode": "COM033",
-    "SequenceNo": 1,
-    "station_address": "SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia",
-    "station_email": "donna@gsacargo.com.au",
-    "country_name": "Australia",
-    "country_code": "1064",
-    "station_active": "1",
-    "station_fax": "00 617 3860 6755",
-    "station_telephone": "00 617 3860 6700",
-    "station_location": "assets/images/worldwide-offices/map-colombo.png",
-    "station_title": " Brisbane ",
-    "station_mobile": "6556465",
-    "station_sita": "",
-    "station_operationHours": ""
-}
+      ComponentCode: 'COM033',
+      SequenceNo: 1,
+      station_address:
+        'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+      station_email: 'donna@gsacargo.com.au',
+      country_name: 'Australia',
+      country_code: '1064',
+      station_active: '1',
+      station_fax: '00 617 3860 6755',
+      station_telephone: '00 617 3860 6700',
+      station_location: 'assets/images/worldwide-offices/map-colombo.png',
+      station_title: ' Brisbane ',
+      station_mobile: '',
+      station_sita: '',
+      station_operationHours: '',
+    },
+    {
+      ComponentCode: 'COM033',
+      SequenceNo: 1,
+      station_address:
+        'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+      station_email: 'donna@gsacargo.com.au',
+      country_name: 'Australia',
+      country_code: '1064',
+      station_active: '1',
+      station_fax: '00 617 3860 6755',
+      station_telephone: '00 617 3860 6700',
+      station_location: 'assets/images/worldwide-offices/map-colombo.png',
+      station_title: ' Brisbane ',
+      station_mobile: '6556465',
+      station_sita: '',
+      station_operationHours: '',
+    },
   ];
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP006',
-    CompoentList: ['COM009', 'COM014', 'COM013', 'COM010', 'COM011', 'COM012', 'COM032', 'COM033'],
+    CompoentList: [
+      'COM009',
+      'COM014',
+      'COM013',
+      'COM010',
+      'COM011',
+      'COM012',
+      'COM032',
+      'COM033',
+    ],
     LanguageCode: 'CLG001',
   };
 
@@ -407,23 +415,31 @@ export class HomeComponent implements OnInit {
   }
 
   ngOnInit(): void {
-
     this.contentService.getAllComponents(this.data).subscribe((result) => {
-        console.log("connection success");
+      console.log('connection success');
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
       this.product_category = JSON.parse(result[3].subComponent); //Comment due to JSOM Size Isuue In API
       this.special_services = JSON.parse(result[4].subComponent);
       this.our_network = JSON.parse(result[5].subComponent);
-      this.worldwide_office_countries= JSON.parse(result[6].subComponent);
-      this.worldwide_office_branches=JSON.parse(result[7].subComponent);
-      this.dataFromAPI=JSON.parse(result[0].subComponent).map((val: { title: any; content: any; }) => ({title:val.title,content:val.content}));
+      this.worldwide_office_countries = JSON.parse(result[6].subComponent);
+      this.worldwide_office_branches = JSON.parse(result[7].subComponent);
+      this.dataFromAPI = JSON.parse(result[0].subComponent).map(
+        (val: { title: any; content: any }) => ({
+          title: val.title,
+          content: val.content,
+        })
+      );
       // console.log( this.mainCaroselItems);
-
     });
+  }
+ 
+  ngAfterViewInit() {
+    $.getScript('../assets/scripts/commonScript.js');
+   
    
   }
-
+  
 }
 //data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);
