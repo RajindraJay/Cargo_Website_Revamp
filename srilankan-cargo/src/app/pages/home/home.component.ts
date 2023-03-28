@@ -23,8 +23,8 @@ import {
   NgbModal,
   NgbModalConfig,
 } from '@ng-bootstrap/ng-bootstrap';
-
 import { ProductCategoryModalComponent } from 'src/app/components/product-category-modal/product-category-modal.component';
+import { NavigationEnd, Router } from '@angular/router';
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 declare let $:any
@@ -388,9 +388,10 @@ export class HomeComponent implements OnInit {
   };
 
   constructor(
+    private router: Router,
     config: NgbModalConfig,
     private modalService: NgbModal,
-    private contentService: ContentServices
+    private contentService: ContentServices,
   ) {
     config.backdrop = 'static';
     config.keyboard = false;

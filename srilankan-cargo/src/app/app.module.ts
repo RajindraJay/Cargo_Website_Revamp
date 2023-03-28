@@ -75,6 +75,7 @@ import { GsaAdvertisementsComponent } from './pages/gsa-advertisements/gsa-adver
 import { UldsTabComponent } from './pages/ulds-pg/ulds-tab/ulds-tab.component';
 import { LightgalleryModule } from 'lightgallery/angular';
 import { SingleNewsPageComponent } from './pages/single-news-page/single-news-page.component';
+import { NgwWowModule } from 'ngx-wow';
 @NgModule({
     declarations: [
         AppComponent,
@@ -159,7 +160,8 @@ import { SingleNewsPageComponent } from './pages/single-news-page/single-news-pa
         MatCheckboxModule,
         NgxExtendedPdfViewerModule,
         MatTableModule,
-        LightgalleryModule
+        LightgalleryModule,
+        NgwWowModule
     ]
 })
 export class AppModule { }
