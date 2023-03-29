@@ -23,20 +23,29 @@ export class NavbarComponent implements OnInit {
   showBlogDropdown : boolean = false;
   showPagesDropdown : boolean = false;
   showHelpSupport:boolean=false;
+  fontColor:string="white"
 
   // cart quantity
   count = 1;
   countTwo = 1;
   countThree = 1;
 
+  sidebarButtonColor="white"
+
 // sticky nav
   @HostListener('window:scroll',['$event']) onscroll () {
     // this.headerSticky = true
-    if(window.scrollY >90){
+    if(window.scrollY >99){
       this.headerSticky = true
+      
+      this.fontColor="#0088DD"
+    
+      this.sidebarButtonColor="white"
     }
     else{
       this.headerSticky = false
+      this.fontColor="white"
+      this.sidebarButtonColor="black"
     }
   }
 

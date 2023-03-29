@@ -11,13 +11,13 @@
 <div  class="flight-schedule-table-section mt-4">
   <!-- Find schedule -->
   <div class="container mb-4">
-    <div class="row d-flex justify-content-center align-items-center">
-      <div class="col-md-12 schedule-search-bar row">
-        <div class="col-md-3">
+    <div class="row">
+      <div class="col-md-10 d-flex schedule-search-bar">
+        <div class="w-25">
           <input id="typeahead-focus" type="text" class="form-control origin-field" [(ngModel)]="modelOrigin"
-            [ngbTypeahead]="searchOrigin" (focus)="originFocus$.next($any($event).target.value)"
-            (click)="originClick$.next($any($event).target.value)" #instance="ngbTypeahead"
-            placeholder="Select Origin" />
+                        [ngbTypeahead]="searchOrigin" (focus)="originFocus$.next($any($event).target.value)"
+                        (click)="originClick$.next($any($event).target.value)"  #instance="ngbTypeahead"
+                        placeholder="Select Origin" (ngModelChange)="get_arrivalairports($event)"/>
 
           <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
         </div>
@@ -34,9 +34,9 @@
             #d="ngbDatepicker" (click)="d.toggle()" />
           <!-- <button class="btn btn-outline-secondary bi bi-calendar3" (click)="d.toggle()" type="button"></button> -->
         </div>
-        <div class="col-md-3">
-          <button class="form-control find-schedule-btn w-100" mat-raised-button>Find Schedule</button>
-        </div>
+      </div>
+      <div class="col-md-2 d-flex justify-content-end">
+        <button class="form-control find-schedule-btn" (click)="findShedule()" mat-raised-button>Find Schedule</button>
       </div>
       
     </div>

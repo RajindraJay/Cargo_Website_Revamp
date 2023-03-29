@@ -44,15 +44,15 @@
                       <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelOrigin"
                         [ngbTypeahead]="searchOrigin" (focus)="originFocus$.next($any($event).target.value)"
                         (click)="originClick$.next($any($event).target.value)"  #instance="ngbTypeahead"
-                        placeholder="Select Origin" (ngModelChange)="get_arrivalairports($event)"/>
+                        placeholder="Select Origin" (ngModelChange)="get_arrivalairports($event)" required/>
   
                       <!-- <pre>Model: {{ modelOrigin | json }}</pre> -->
                     </div>
                     <div class="col-md-4 col-12">
-                      <input id="typeahead-focus" type="text" class="form-control" [(ngModel)]="modelDestination"
-                        [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
-                        (click)="destinationClick$.next($any($event).target.value)"  #instance="ngbTypeahead"
-                        placeholder="Select Destination" />
+                      <input id="typeahead-focus" type="text" class="form-control destination-field" [(ngModel)]="modelDestination"
+            [ngbTypeahead]="searchDestination" (focus)="destinationFocus$.next($any($event).target.value)"
+            (click)="destinationClick$.next($any($event).target.value)" #instance="ngbTypeahead"
+            placeholder="Select Destination" required/>
   
                       <!-- <pre>Model: {{ modelDestination | json }}</pre> -->
                     </div>
@@ -77,7 +77,7 @@
                   </div>
                 </div>
                 <div class="col-md-2 d-flex justify-content-end">
-                  <button  class="form-control find-schedule-btn mt-0" mat-raised-button>{{findScheduleBtn}}</button>
+                  <button [disabled]="!modelOrigin || !modelDestination || !modelDatePicker" (click)="findSchedule()" class="form-control find-schedule-btn mt-0" mat-raised-button>{{findScheduleBtn}}</button>
                 </div>
               </div>
             </div>

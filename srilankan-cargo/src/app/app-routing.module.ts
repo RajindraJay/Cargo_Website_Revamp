@@ -140,7 +140,10 @@ const routes: Routes = [
                   label:'About Us / Flight Schedule',
                   url:''
                 }
-              ]
+              ],
+              origin: 'value1',
+              destination: 'value2',
+              date: 'value3'
             }
           },
           {
