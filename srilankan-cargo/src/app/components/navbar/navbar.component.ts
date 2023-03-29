@@ -30,6 +30,8 @@ export class NavbarComponent implements OnInit {
   countTwo = 1;
   countThree = 1;
 
+  sidebarButtonColor="white"
+
 // sticky nav
   @HostListener('window:scroll',['$event']) onscroll () {
     // this.headerSticky = true
@@ -37,11 +39,13 @@ export class NavbarComponent implements OnInit {
       this.headerSticky = true
       
       this.fontColor="#0088DD"
-
+    
+      this.sidebarButtonColor="white"
     }
     else{
       this.headerSticky = false
       this.fontColor="white"
+      this.sidebarButtonColor="black"
     }
   }
 

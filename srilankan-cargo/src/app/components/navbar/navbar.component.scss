@@ -6,6 +6,13 @@
 $light-blue:#0088DD;
 $dark-blue:#153D8A;
 $dark:#212121;
+.black{
+	background-color: black !important;
+}
+
+.white{
+	background-color: white !important;
+}
 .header{
 	&__padding{
 		padding-left: 245px;
@@ -130,7 +137,8 @@ $dark:#212121;
 			}
 			& .sidebar-toggle-btn{
 				& .line{
-					background-color:$dark;
+					background-color:white;
+					//background-color: white !important;
 				}
 			}
         }
@@ -177,7 +185,8 @@ $dark:#212121;
 		}
 		& .sidebar-toggle-btn{
 			& .line{
-				background-color: $white;
+				background-color:black;
+				
 			}
 		}
 		
@@ -758,7 +767,7 @@ $dark:#212121;
     }
 	&-white{
 		& .line{
-			background: $white;
+			background:white;
 		}
 	}
     &:hover{
