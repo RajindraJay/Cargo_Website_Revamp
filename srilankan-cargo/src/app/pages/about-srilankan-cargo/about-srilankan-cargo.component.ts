@@ -165,6 +165,24 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
       news_pin:"off",
       news_uploader:"Theruni Alles"
+    },
+    {
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
+    },
+    {
+      id:"2",
+      image_url:"assets/images/news-highlights/news-2.jpg",
+      news_date:"12/02/2023",
+      news_header:"SriLankan Cargo launch a new mobile application",
+      news_content:"As an Airline SriLankan is continuously seeking ways to innovate and stay on par with industry trends with the objective of offering a superior service to its customers. Marking yet another initiative taken to enhance customer convinience, SriLankan cargo launched a new mobile app to eneble the accessing of real time information on customers' smart phones and tabs where ever they may be in the world.",
+      news_pin:"off",
+      news_uploader:"Theruni Alles"
     }
   ]
 
@@ -212,7 +230,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   datas: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP007',
-    CompoentList: ['COM054'],
+    CompoentList: ['COM055'],
     LanguageCode: 'CLG001',
   };
   constructor(private contentService: ContentServices) {}
@@ -227,7 +245,18 @@ export class AboutSrilankanCargoComponent implements OnInit {
     });
     this.contentService.getAllComponents(this.datas).subscribe((result) => {
       this.recentNewsHighlights= JSON.parse(result[0].subComponent);
+      // const currentDate = new Date();
+      // var startDate = new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, currentDate.getDate());
+      // var endDate = new Date();
+      // this.recentNewsHighlights = $.grep(this.recentNewsHighlights, function(a:any){
+      //   var aDate = new Date(a.news_date);
+      //   return aDate >= startDate && aDate <= endDate;
+      // });
+      var length = this.recentNewsHighlights.length;
+      this.recentNewsHighlights = this.recentNewsHighlights.slice(length - 4, length);
     });
+      var length = this.recentNewsHighlights.length;
+      this.recentNewsHighlights = this.recentNewsHighlights.slice(length - 4, length);
   }
 
 
