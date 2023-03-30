@@ -9,10 +9,12 @@
                <div class="header__left d-flex">
                   <div class="logo">
                      <a [routerLink]="['/']">
-                        <img *ngIf="headerSticky; else elseblock" src="assets/images/Cargo-logo.png" alt="logo" width="266" height="50">
+                        <img *ngIf="headerSticky; else elseblock" src="assets/images/Cargo-logo.png" alt="logo"
+                           width="266" height="50">
 
                         <!-- <img #elseblock src="assets/images/Cargo-logo.png" alt="logo" width="266" height="50"> -->
-                        <ng-template #elseblock><img src="assets/images/logo-white.png" alt="logo" width="266" height="50"></ng-template>
+                        <ng-template #elseblock><img src="assets/images/logo-white.png" alt="logo" width="266"
+                              height="50"></ng-template>
                      </a>
                   </div>
 
@@ -24,16 +26,19 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li *ngFor="let navItem of navBar_data">
-                              <a  [routerLink]="[navItem.mainNavLink]" [ngStyle]="{'color':fontColor}">{{navItem.mainNavName}}</a>
-                            
+                              <a [routerLink]="navItem.mainNavName=='Home'? '/':''"
+                                 [ngStyle]="{'color':fontColor}">{{navItem.mainNavName}}</a>
+
                               <ul class="submenu">
-                                 <li *ngFor="let subLinks of navItem.subNavs"><a [routerLink]="[subLinks.subNavLink]">{{subLinks.subNavName}}</a></li>
-                                 
+                                 <li *ngFor="let subLinks of navItem.subNavs"><a
+                                       [routerLink]="[subLinks.subNavLink]">{{subLinks.subNavName}}</a></li>
+
                               </ul>
                            </li>
                            <li>
                               <div class="header__btn ml-20 d-none d-sm-block">
-                                 <button (click)="navBarButtonRedirectionHandler(navbar_button[0].mainNavLink)" class="btn-login" mat-raised-button>
+                                 <button (click)="navBarButtonRedirectionHandler(navbar_button[0].mainNavLink)"
+                                    class="btn-login" mat-raised-button>
                                     <i class="bi bi-person-fill"></i> {{navbar_button[0].mainNavName}}
                                  </button>
 
@@ -47,8 +52,8 @@
                   <div class="sidebar__menu d-xl-none">
                      <div (click)="handleSidebar()" class="sidebar-toggle-btn ml-30" id="sidebar-toggle">
                         <span [ngClass]="headerSticky ?'black':'white'" class="line"></span>
-                        <span [ngClass]="headerSticky ?'black':'white'"  class="line"></span>
-                        <span [ngClass]="headerSticky ?'black':'white'"  class="line"></span>
+                        <span [ngClass]="headerSticky ?'black':'white'" class="line"></span>
+                        <span [ngClass]="headerSticky ?'black':'white'" class="line"></span>
                      </div>
                   </div>
                </div>
@@ -85,21 +90,25 @@
 
             <ul>
                <li [class.active]="showHomeDropdown">
-<!--                 (click)="homeDropdown()"-->
-                  <a [routerLink]="['/home']"  (click)="handleSidebarClose()">Home</a>
+                  <!--                 (click)="homeDropdown()"-->
+                  <a [routerLink]="['/home']" (click)="handleSidebarClose()">Home</a>
 
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showCoursesDropdown">
                   <a (click)="coursesDropdown()">About Us</a>
                   <ul class="sub-menu" [class.active]="showCoursesDropdown">
-                     <li><a [routerLink]="['/about-us/about-cargo']" (click)="handleSidebarClose()">About Srilankan cargo</a></li>
+                     <li><a [routerLink]="['/about-us/about-cargo']" (click)="handleSidebarClose()">About Srilankan
+                           cargo</a></li>
                      <li><a [routerLink]="['/about-us/our-network']" (click)="handleSidebarClose()">Our network</a></li>
-                     <li><a [routerLink]="['/about-us/flight-schedule']" (click)="handleSidebarClose()">Flight schedule</a></li>
+                     <li><a [routerLink]="['/about-us/flight-schedule']" (click)="handleSidebarClose()">Flight
+                           schedule</a></li>
                      <li><a [routerLink]="['/about-us/our-fleet']" (click)="handleSidebarClose()">Fleet</a></li>
                      <li><a [routerLink]="['/about-us/ulds']" (click)="handleSidebarClose()">ULDs</a></li>
-                     <li><a [routerLink]="['/about-us/news-highlights']" (click)="handleSidebarClose()">News highlights</a></li>
-                     <li><a [routerLink]="['/about-us/gsa-advertisement']" (click)="handleSidebarClose()">GSA advertisements</a></li>
+                     <li><a [routerLink]="['/about-us/news-highlights']" (click)="handleSidebarClose()">News
+                           highlights</a></li>
+                     <li><a [routerLink]="['/about-us/gsa-advertisement']" (click)="handleSidebarClose()">GSA
+                           advertisements</a></li>
                   </ul>
                </li>
 
@@ -107,40 +116,50 @@
 
                   <a (click)="blogDropdown()">Products</a>
                   <ul class="sub-menu" [class.active]="showBlogDropdown">
-                     <li><a [routerLink]="['/products/product-categories']" (click)="handleSidebarClose()">Product categories</a></li>
-                     <li><a [routerLink]="['/products/special-services']" (click)="handleSidebarClose()">Special Services</a></li>
-                     <li><a [routerLink]="['/products/request-quote']" (click)="handleSidebarClose()">Request a quote</a></li>
+                     <li><a [routerLink]="['/products/product-categories']" (click)="handleSidebarClose()">Product
+                           categories</a></li>
+                     <li><a [routerLink]="['/products/special-services']" (click)="handleSidebarClose()">Special
+                           Services</a></li>
+                     <li><a [routerLink]="['/products/request-quote']" (click)="handleSidebarClose()">Request a
+                           quote</a></li>
                   </ul>
                </li>
 
                <li class="menu-item-has-children has-droupdown" [class.active]="showPagesDropdown">
                   <a (click)="pagesDropDown()">Ground Handling</a>
                   <ul class="sub-menu" [class.active]="showPagesDropdown">
-                     <li><a [routerLink]="['/ground-handling/cargo-center']" (click)="handleSidebarClose()">cargo center</a></li>
-                     <li><a [routerLink]="['/ground-handling/facilities']" (click)="handleSidebarClose()">Facilities</a></li>
-                     <li><a [routerLink]="['/ground-handling/handling-reliability']" (click)="handleSidebarClose()">handling reliability</a></li>
+                     <li><a [routerLink]="['/ground-handling/cargo-center']" (click)="handleSidebarClose()">cargo
+                           center</a></li>
+                     <li><a [routerLink]="['/ground-handling/facilities']" (click)="handleSidebarClose()">Facilities</a>
+                     </li>
+                     <li><a [routerLink]="['/ground-handling/handling-reliability']"
+                           (click)="handleSidebarClose()">handling reliability</a></li>
                      <li><a [routerLink]="['/ground-handling/charges']" (click)="handleSidebarClose()">charges</a></li>
-                     <li><a [routerLink]="['/ground-handling/statistics']" (click)="handleSidebarClose()">statistics</a></li>
+                     <li><a [routerLink]="['/ground-handling/statistics']" (click)="handleSidebarClose()">statistics</a>
+                     </li>
                   </ul>
                </li>
                <li class="menu-item-has-children has-droupdown" [class.active]="showHelpSupport">
                   <a (click)="helpSupportDropDown()">Help & Support</a>
                   <ul class="sub-menu" [class.active]="showHelpSupport">
-                     <li><a [routerLink]="['/help-support/volume-calculator']" (click)="handleSidebarClose()">volume calculator</a></li>
-                     <li><a [routerLink]="['/help-support/restricted-commodities']" (click)="handleSidebarClose()">restricted commodities</a></li>
-                     <li><a [routerLink]="['/help-support/conditions']" (click)="handleSidebarClose()">conditions of carriage</a></li>
+                     <li><a [routerLink]="['/help-support/volume-calculator']" (click)="handleSidebarClose()">volume
+                           calculator</a></li>
+                     <li><a [routerLink]="['/help-support/restricted-commodities']"
+                           (click)="handleSidebarClose()">restricted commodities</a></li>
+                     <li><a [routerLink]="['/help-support/conditions']" (click)="handleSidebarClose()">conditions of
+                           carriage</a></li>
                   </ul>
                </li>
                <div class="header__btn">
                   <div class="row">
-                     <button class="btn-login mt-2" mat-raised-button>
+                     <button (click)="navBarButtonRedirectionHandler(navbar_button[0].mainNavLink)"
+                        class="btn-login mt-2" mat-raised-button>
                         <i class="bi bi-person-fill"></i> LOGIN
                      </button>
                   </div>
 
 
                </div>
-
 
             </ul>
 
