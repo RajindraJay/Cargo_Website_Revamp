@@ -24,7 +24,7 @@ export class UldsPgComponent implements OnInit {
          {
           label:"LD9 (AMF Series)",
           desc:"Full width container suitable for wide-bodied aircraft",
-          uld_img:"assets/images/product-categories-page/product-3.jpg",
+          uld_img:"assets/images/ulds-page/product-3.png",
           volume_val:"14.5 cubic metres",
           stw_val:"275 kgs",
           mgw_val:"5,000 kgs"
@@ -32,7 +32,7 @@ export class UldsPgComponent implements OnInit {
          {
           label:"LD3 (AKE Series)",
           desc:"Half width lower deck container suitable for wide-bodied aircraft (A340, A330)",
-          uld_img:"",
+          uld_img:"assets/images/ulds-page/product-4.png",
           volume_val:"4.3 cubic metres",
           stw_val:"80 kgs",
           mgw_val:"1,587 kgs"
@@ -40,7 +40,7 @@ export class UldsPgComponent implements OnInit {
          {
           label:"LD6 (ALF Series)",
           desc:"Full width lower deck container for wide-bodied aircraft (A340, A330)",
-          uld_img:"",
+          uld_img:"assets/images/ulds-page/product-5.png",
           volume_val:"8.7 cubic metres",
           stw_val:"160 kgs",
           mgw_val:"3,174 kgs"
@@ -48,7 +48,7 @@ export class UldsPgComponent implements OnInit {
          {
           label:"PMC",
           desc:"Full width pallet with net, suitable for wide-bodied aircraft(A340, A330, AN12F, Light Cargo up to 92)",
-          uld_img:"",
+          uld_img:"assets/images/ulds-page/product-6.png",
           volume_val:"10.9 cubic metres",
           stw_val:"115 kgs",
           mgw_val:"5,103 kgs"
