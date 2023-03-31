@@ -77,10 +77,4 @@ export class ChargesComponent implements OnInit {
   }
 
 
-
-
-
-
-
-
 }
