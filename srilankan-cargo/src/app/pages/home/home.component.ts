@@ -62,7 +62,7 @@ export class HomeComponent implements OnInit {
     },
     {
       id: 3,
-      title: 'Handling of perishables',
+      title: 'Handling of Perishables',
       content:
         'Our team of experts ensures that your perishable shipments arrive in the freshest form',
       image: 'assets/images/main-carousel/img-1.jpg',
