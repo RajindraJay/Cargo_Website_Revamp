@@ -26,7 +26,7 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li *ngFor="let navItem of navBar_data">
-                              <a [routerLink]="navItem.mainNavName=='Home'? '/':''"
+                              <a [routerLink]="navItem.mainNavLink"
                                  [ngStyle]="{'color':fontColor}">{{navItem.mainNavName}}</a>
 
                               <ul class="submenu">
@@ -48,7 +48,7 @@
                         </ul>
                      </nav>
                   </div>
-
+ 
                   <div class="sidebar__menu d-xl-none">
                      <div (click)="handleSidebar()" class="sidebar-toggle-btn ml-30" id="sidebar-toggle">
                         <span [ngClass]="headerSticky ?'black':'white'" class="line"></span>

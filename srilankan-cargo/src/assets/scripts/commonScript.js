@@ -23,8 +23,15 @@ $(document).ready(function(){
 
       var location=window.location.hash;
       if(location=='#appbanner'){
-      
-        document.querySelector(".mobile-banner-left").scrollIntoView();
+        var target = document.querySelector('.mobile-app-banner');
+        window.scrollTo({
+          top: target.offsetTop - (window.innerHeight - target.offsetHeight) / 2,
+          behavior: 'smooth'
+      });
+        //document.querySelector(".mobile-app-banner").scrollIntoView();
+      //   $('html, body').animate({
+      //     scrollTop: $('.mobile-banner-lefts').offset().top
+      // }, 1000);
       }else{
         
       }
