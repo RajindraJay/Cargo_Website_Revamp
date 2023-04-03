@@ -1,8 +1,7 @@
 $light-blue: #0088dd;
 
-
-.document-selector-frame{
-    background-color: #F4F4F4 !important;
+.document-selector-frame {
+    background-color: #f4f4f4 !important;
     padding: 1rem 0.8rem 1rem 0.8rem;
     border-radius: 8px;
     .yearpicker-styles,
@@ -10,7 +9,7 @@ $light-blue: #0088dd;
         font-size: 15px;
         color: #545454;
     }
-    
+
     .select-docType {
         option .form-control {
             padding: 1rem;
@@ -22,43 +21,32 @@ $light-blue: #0088dd;
         color: white;
     }
 
-    @media(max-width:769px){
+    @media (max-width: 769px) {
         .yearpicker-styles,
         .select-docType {
             margin-bottom: 0.5rem;
         }
-        
-      
-    
+
         .view-doc {
             margin-bottom: 0.5rem;
-        }      
-    }
-}
-
-.pdf-frame{
-    margin-bottom:5rem;
-    background-color: #E8E8E8 !important;
-    padding-bottom: 1.5rem;
-    border-radius: 8px;
-    .pdf-viewer-section{
-        ::ng-deep{
-            ngx-extended-pdf-viewer #toolbarContainer{
-                background-color: #E8E8E8 !important;
-                padding:1rem 0rem 1rem 0rem;
-            }
-            ngx-extended-pdf-viewer #mainContainer {
-               
-                min-width: 269px;
-            }
-
-           
         }
     }
-   
-    
 }
 
-
-
-
+.pdf-frame {
+    margin-bottom: 5rem;
+    background-color: #e8e8e8 !important;
+    padding-bottom: 1.5rem;
+    border-radius: 8px;
+    .pdf-viewer-section {
+        ::ng-deep {
+            ngx-extended-pdf-viewer #toolbarContainer {
+                background-color: #e8e8e8 !important;
+                padding: 1rem 0rem 1rem 0rem;
+            }
+            ngx-extended-pdf-viewer #mainContainer {
+                min-width: 269px;
+            }
+        }
+    }
+}
