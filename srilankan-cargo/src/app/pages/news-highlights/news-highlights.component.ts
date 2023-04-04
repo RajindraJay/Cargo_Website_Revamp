@@ -218,7 +218,7 @@ getTopNews(){
     /**---------------Redirect detailed news page-------- */
     moreNewsDetails(newsId:any){
       console.log(newsId)
-      this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId}});
+      this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId.SequenceNo}});
       this.contentServices.setMessage(newsId);
     }
   ngOnInit(): void {
