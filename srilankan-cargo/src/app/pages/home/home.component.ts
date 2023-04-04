@@ -333,11 +333,11 @@ export class HomeComponent implements OnInit {
   worldwide_office_countries = [
     {
       country_code: '1064',
-      country_name: 'Australia offline',
+      country_name: 'Australia',
     },
     {
       country_code: '1071',
-      country_name: 'Bahrains offline',
+      country_name: 'Bahrains',
     },
   ];
 

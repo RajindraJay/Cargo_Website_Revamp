@@ -134,4 +134,10 @@ body {
     border-radius: 15px !important;
   }
 
+  ::-webkit-scrollbar-thumb:horizontal{
+    background: #000;
+    border-radius: 10px;
+    height: 0.1rem;
+}
+
   
