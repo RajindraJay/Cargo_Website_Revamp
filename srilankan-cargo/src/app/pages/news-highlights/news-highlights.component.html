@@ -1,3 +1,5 @@
+<!-- Main Banner -->
+<app-page-banner [banner_data]="newsHighlightBanner[0]"></app-page-banner>
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
   <div class="container ps-0">
@@ -58,7 +60,8 @@
         </div>
 
         <div class="recent-news-list">
-          <div
+          <div *ngIf="Isvisible; else elseBlock">
+            <div
             *ngFor="
               let newsItems of recentNewsData | slice : lowValue : highValue
             "
@@ -67,7 +70,9 @@
               [newsItem]="newsItems"
             ></app-news-highlight-card>
           </div>
+          
         </div>
+        <ng-template #elseBlock><p>No recent news available</p></ng-template>
       </div>
     </div>
   </div>
@@ -115,7 +120,7 @@
           "
           class="col-md-6"
         >
-          <div (click)="moreNewsDetails(allNewsItem.SequenceNo)" class="card d-flex flex-row mb-3 p-2" style="width: 100%">
+          <div (click)="moreNewsDetails(allNewsItem)" class="card d-flex flex-row mb-3 p-2" style="width: 100%">
             <div class="news-card-image-wrapper">
               <img
                 src="{{ allNewsItem.image_url }}"
@@ -128,8 +133,8 @@
               <h5 class="card-title m-0">
                 {{
                   allNewsItem.news_header.length > 40
-                    ? (allNewsItem.news_uploader | slice : 0 : 40) + "..."
-                    : allNewsItem.news_uploader
+                    ? (allNewsItem.news_header | slice : 0 : 40) + "..."
+                    : allNewsItem.news_header
                 }}
               </h5>
               <p

@@ -6,6 +6,13 @@
 $light-blue:#0088DD;
 $dark-blue:#153D8A;
 $dark:#212121;
+.black{
+	background-color: black !important;
+}
+
+.white{
+	background-color: white !important;
+}
 .header{
 	&__padding{
 		padding-left: 245px;
@@ -54,6 +61,7 @@ $dark:#212121;
             top: 0;
             left: 0;
             width: 100%;
+			
             background: $white;
             z-index: 99;
             animation: 300ms ease-in-out 0s normal none 1 running fadeInDown;
@@ -129,7 +137,8 @@ $dark:#212121;
 			}
 			& .sidebar-toggle-btn{
 				& .line{
-					background-color:$dark;
+					background-color:white;
+					//background-color: white !important;
 				}
 			}
         }
@@ -141,9 +150,11 @@ $dark:#212121;
 		right: 0;
 		width: 100%;
 		z-index: 11;
+		background: rgb(0,0,0);
+		background: linear-gradient(180deg, rgba(0,0,0,0.5158438375350141) 0%, rgba(0,0,0,0) 90%, rgba(0,0,0,0) 100%);
 	}
 	&__white{
-		& .cat-menu {
+		& .cat-menu {	
 			color: $white;
 			& svg{
 				& .cat-dot{
@@ -174,7 +185,8 @@ $dark:#212121;
 		}
 		& .sidebar-toggle-btn{
 			& .line{
-				background-color: $white;
+				background-color:black;
+				
 			}
 		}
 		
@@ -471,6 +483,7 @@ $dark:#212121;
 }
 
 .scrolled {
+	
     background-color: #fff !important;
     box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .2);
     transition: background-color 100ms linear;
@@ -530,7 +543,8 @@ $dark:#212121;
 				display: inline-block;
 				font-size: 16px;
 				font-weight: 400;
-				color:$light-blue;
+				color: white;
+				// color:$light-blue;
 				padding:20px 0;
 				text-transform: capitalize;
 				
@@ -753,7 +767,7 @@ $dark:#212121;
     }
 	&-white{
 		& .line{
-			background: $white;
+			background:white;
 		}
 	}
     &:hover{

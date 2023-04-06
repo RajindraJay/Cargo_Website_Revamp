@@ -51,10 +51,23 @@
         zoom="page-width"
         [useBrowserLocale]="true"
         class="pdf-statistics"
-        *ngIf="pdfView"
+        *ngIf="pdfurl ;else emptyUI"
 
       >
+     
       </ngx-extended-pdf-viewer>
+      <ng-template #emptyUI>
+        <div class="empty-section">
+          <div class="row">
+            <div style="height: 80vh;" class="col-md-12 d-flex flex-column justify-content-center align-items-center">
+              <div style="width:250px;" class="empty-status-wrapper">
+                <img class="img-fluid" src="assets/images/statistics/empty-ui.png" alt="empty image">
+              </div>
+              <p style="color: darkgrey;font-weight:500;" class="text-center mt-4">Select Year & Document Type</p>
+            </div>
+          </div>
+        </div>
+      </ng-template>
     </div>
   </div>
 </div>

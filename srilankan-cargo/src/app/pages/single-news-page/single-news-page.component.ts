@@ -32,14 +32,15 @@ export class SingleNewsPageComponent implements OnInit {
    var newsId=window.location.href.split("newsId=")[1]
    console.log(newsId)
    $.getScript('../assets/scripts/commonScript.js');
-   this.contentServices.getAllComponents(this.data).subscribe((result) => {
-    this.allNewsItems = JSON.parse(result[0].subComponent);
-    for(var news of this.allNewsItems){
-      if(news.SequenceNo == newsId){
-         this.newsItem = news;
-      }
-    }
-  });
+   this.newsItem = this.contentServices.getMessage();
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+     this.allNewsItems = JSON.parse(result[0].subComponent);
+     for(var news of this.allNewsItems){
+       if(news.SequenceNo == newsId){
+          this.newsItem = news;
+       }
+     }
+   });
   }
 
 }

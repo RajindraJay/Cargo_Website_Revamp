@@ -2,6 +2,20 @@ $light-blue: #0088dd;
 $dark-blue: #153d8a;
 .flight-schedule-table-section {
   min-height: 75vh;
+  input,button{
+    font-size: small;
+  }
+  input{
+    padding:0.53rem;
+  }
+
+
+  @media (max-width:768px) {
+    input,button{
+      margin-bottom: 0.4rem;
+    }
+}
+  
   .schedule-search-bar {
     div {
       
@@ -28,7 +42,8 @@ $dark-blue: #153d8a;
   .find-schedule-btn {
     background-color: $light-blue;
     color: white;
-    font-size: 15px !important;
+    font-size: small !important;
+    
   }
 
 

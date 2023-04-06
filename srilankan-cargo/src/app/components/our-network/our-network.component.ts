@@ -58,6 +58,7 @@ export class OurNetworkComponent implements OnInit {
     this.selectedItemCountry = trim(code) ;
     this.officeBranches=[];
     this.officeLocations=[];
+    this.selectedItem=this.selectedItemCountry
    
     for (var i = 0; i < this.wolrdwideofficeofficeBranches.length; i++) {
       if (this.wolrdwideofficeofficeBranches[i].country_name == this.selectedItemCountry) { 

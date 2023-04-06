@@ -2,7 +2,18 @@ $light-blue: #0088dd;
 $dark-blue: #153d8a;
 $dark:#212121;
 
-
+.preloader-section{
+    height: 100vh;
+    position: relative;
+    background-color: #fcf7fc10;
+    .img-wrapper{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        z-index: -1;
+    }
+}
 
 
 
