@@ -21,7 +21,7 @@ export class MasterPageComponent implements OnInit {
     {
       id:"2",
       mainNavName:"About Us",
-      mainNavLink:"",
+      mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
@@ -57,7 +57,7 @@ export class MasterPageComponent implements OnInit {
     {
       id:"2",
       mainNavName:"Products",
-      mainNavLink:"",
+      mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
@@ -78,7 +78,7 @@ export class MasterPageComponent implements OnInit {
     {
       id:"3",
       mainNavName:"Ground Handling",
-      mainNavLink:"",
+      mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
@@ -107,7 +107,7 @@ export class MasterPageComponent implements OnInit {
     {
       id:"4",
       mainNavName:"Help & Support",
-      mainNavLink:"",
+      mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {

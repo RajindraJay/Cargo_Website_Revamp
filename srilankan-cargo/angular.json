@@ -33,15 +33,30 @@
               "src/assets/css/yearpicker.css",
               "src/assets/css/jquery.dataTables.min.css",
               "src/assets/css/socialSharing.css",
-              "src/styles.scss"
+              "./node_modules/animate.css/animate.min.css",
+              "src/styles.scss",
+              "src/assets/vendors/revolution/css/settings.css"
             ],
             "scripts": [
               "./node_modules/jquery/dist/jquery.min.js",
               "./node_modules/jquery-peek-a-bar/dist/js/jquery.peekabar.min.js",
+              "./node_modules/wowjs/dist/wow.min.js",
               "src/assets/scripts/jquery.dataTables.min.js",
               "src/assets/scripts/yearpicker.js",
               "src/assets/scripts/socialSharing.js",
-              "src/assets/scripts/localdata.js"]
+              "src/assets/scripts/localdata.js",
+              "src/assets/vendors/revolution/js/jquery.themepunch.tools.min.js",
+              "src/assets/vendors/revolution/js/jquery.themepunch.revolution.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.slideanims.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.actions.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.layeranimation.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.parallax.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.video.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.navigation.min.js",
+              "src/assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js"
+           
+              
+            ]
           },
           "configurations": {
             "production": {

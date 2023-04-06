@@ -10,9 +10,12 @@ import { environment } from './environments/environment';
 export class ContentServices {
 
     // baseUrl: string = 'http://localhost:5268/'
-    //  baseUrl: string = 'http://192.168.3.81/server/'
-    baseUrl: string = 'http://cargotest.srilankan.com/server/'
-    cargoAPIURL: string = 'https://localhost:7082/'
+      //baseUrl: string = 'http://192.168.3.82/CubeAPI/'
+      baseUrl: string = 'http://192.168.3.81/Server/'
+    //baseUrl: string = 'http://cargotest.srilankan.com/server/'
+    //cargoAPIURL: string = 'https://localhost:7082/'
+    cargoAPIURL: string = 'http://192.168.3.81/CargoAPI/'
+    //cargoAPIURL: string = 'http://192.168.3.81/server/'
     token: string = ''
     constructor(private http: HttpClient) { }
 
@@ -41,7 +44,7 @@ export class ContentServices {
     }
 
     public saveUserData(data : any): Observable<any>{
-        return this.http.post(this.baseUrl + 'api/RequestQuote/SaveUserDetails', data)
+        return this.http.post(this.cargoAPIURL + 'api/RequestQuote/SaveUserDetails', data)
     }
 
     async requestToken() {

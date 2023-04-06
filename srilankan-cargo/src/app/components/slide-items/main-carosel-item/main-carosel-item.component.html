@@ -2,8 +2,8 @@
 <img src="{{data.image}}" alt="srilankan engineering" class="main-carousel-slide">
 <div class="container content d-flex justify-content-start align-items-center">
     <div>
-        <h1>{{data.title}}</h1>
-        <p>{{data.content}}</p>
-        <button mat-raised-button class="btn-primary-dark me-2 mb-2 {{data.btnOneDisplay}}" >{{data.btnOneText}}&nbsp;&nbsp;<i class="bi bi-chevron-double-right"></i></button>
+        <h1 class="sliderAnimation fadeInUp" data-wow-delay="0.5s">{{data.title}}</h1>
+        <p class="sliderAnimation fadeInUp" data-wow-delay="1s">{{data.content}}</p>
+        <button data-wow-delay="1.5s" mat-raised-button class="btn-primary-dark me-2 mb-2 sliderAnimation fadeInUp {{data.btnOneDisplay}}" >{{data.btnOneText}}&nbsp;&nbsp;<i class="bi bi-chevron-double-right"></i></button>
     </div>
 </div>
