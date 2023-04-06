@@ -218,47 +218,23 @@ export class FlightScheduleComponent implements AfterViewInit {
       this.modelOrigin = this.origin;
       this.get_arrivalairports(this.origin);
       this.modelDestination = this.destination;
+      this.findShedule();
     }
     else{
       console.log("Origin Empty");
     }
 
     
-    let token: any;
-    token = await this.contentService.requestToken();
+    // let token: any;
+    // token = await this.contentService.requestToken();
 
-    let local_token = localStorage.getItem('token');
+    // let local_token = localStorage.getItem('token');
 
-    $.getScript('../assets/scripts/flightSchedule-tb-config.js');
+    // $.getScript('../assets/scripts/flightSchedule-tb-config.js');
 
-    if (local_token != null) {
-      // this.contentService
-      //   .getFlightShedule(this.flightapidata, local_token)
-      //   .subscribe((result) => {
-      //     this.flightData = result.map(
-      //       (val: {
-      //         dateOfOperation: any;
-      //         flightNumber: any;
-      //         flightType: any;
-      //         flightRegistration: any;
-      //         depatureAirportCode: any;
-      //         arrivalAirportCode: any;
-      //         scheduleTimeOfDepature: any;
-      //         scheduleTimeOfArrival: any;
-      //       }) => ({
-      //         dateOfOperation: val.dateOfOperation,
-      //         flightNumber: val.flightNumber,
-      //         flightType: val.flightType,
-      //         flightRegistration: val.flightRegistration,
-      //         depatureAirportCode: val.depatureAirportCode,
-      //         arrivalAirportCode: val.arrivalAirportCode,
-      //         scheduleTimeOfDepature: val.scheduleTimeOfDepature,
-      //         scheduleTimeOfArrival: val.scheduleTimeOfArrival,
-      //       })
-      //     );
-      //     console.log(this.flightData);
-      //   });
-    }
+    // if (local_token != null) {
+
+    // }
   }
 
   get_arrivalairports(depcode: any) {
