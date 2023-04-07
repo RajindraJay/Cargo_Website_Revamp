@@ -4,6 +4,7 @@ import {
   NavigationStart,
   NavigationCancel,
   NavigationEnd,
+  NavigationError,
 } from '@angular/router';
 import {
   Location,
@@ -48,29 +49,13 @@ export class AppComponent {
           $('app-preloader').fadeOut('slow');
           $('.outlet-wrapper').css('visibility','visible');
         }
+
+
+       
+       
       }
     )
-    // this.router.events.subscribe((event) => {
-    //   if (event instanceof NavigationStart) {
-    //     $('.preloader').fadeIn('slow');
-    //   }
-    // });
-    // this.routerSubscription = this.router.events
-    //   .pipe(
-    //     filter(
-    //       (event) =>
-    //         event instanceof NavigationEnd || event instanceof NavigationCancel
-    //     )
-    //   )
-    //   .subscribe((event) => {
-    //     $.getScript('../assets/js/custom.js');
-    //     $('.preloader').fadeOut('slow');
-    //     this.location = this.router.url;
-    //     if (!(event instanceof NavigationEnd)) {
-    //       return;
-    //     }
-    //     window.scrollTo(0, 0);
-    //     console.log(event);
-    //   });
+  
+    
   }
 }
