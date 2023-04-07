@@ -38,24 +38,16 @@ export class AppComponent {
   }
 
   recallJsFuntions() {
-    this.router.events.subscribe(
-      (event)=>{
-        if(event instanceof NavigationStart){
-          console.log("navigation start")
-          $('app-preloader').fadeIn('slow');
-        }
-        if(event instanceof NavigationEnd){
-          console.log("navigation end");
-          $('app-preloader').fadeOut('slow');
-          $('.outlet-wrapper').css('visibility','visible');
-        }
-
-
-       
-       
+    this.router.events.subscribe((event) => {
+      if (event instanceof NavigationStart) {
+        console.log('navigation start');
+        $('app-preloader').fadeIn('slow');
       }
-    )
-  
-    
+      if (event instanceof NavigationEnd) {
+        console.log('navigation end');
+        $('app-preloader').fadeOut('slow');
+        $('.outlet-wrapper').css('visibility', 'visible');
+      }
+    });
   }
 }
