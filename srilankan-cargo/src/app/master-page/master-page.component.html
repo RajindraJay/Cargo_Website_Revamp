@@ -1,13 +1,11 @@
-<div class="master-wrapper">
-    <!-- Navbar -->
-    <app-navbar [latest_news_data]="latestNewsItems" [navBar_data]="navLinks"></app-navbar>
+<!-- Navbar -->
+<app-navbar [latest_news_data]="latestNewsItems" [navBar_data]="navLinks"></app-navbar>
 
-    <!-- Floating button -->
-    <app-floating-button></app-floating-button>
+<!-- Floating button -->
+<app-floating-button></app-floating-button>
 
-    <!-- Body -->
-    <router-outlet></router-outlet>
+<!-- Body -->
+<router-outlet></router-outlet>
 
-    <!-- footer section -->
-    <app-footer [footer_data]="navLinks"></app-footer>
-</div>
+<!-- footer section -->
+<app-footer [footer_data]="navLinks"></app-footer>

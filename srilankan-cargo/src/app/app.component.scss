@@ -1,0 +1,14 @@
+app-preloader{
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    height:100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.outlet-wrapper{
+    visibility: hidden;
+    overflow: hidden;
+   
+}
