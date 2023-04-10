@@ -13,4 +13,9 @@ export class ProductCategoryModalComponent implements OnInit {
   ngOnInit(): void {
   }
 
+
+  redirectTo(route:string){
+    console.log(route)
+  }
+
 }
