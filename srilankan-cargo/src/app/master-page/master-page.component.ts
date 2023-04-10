@@ -178,24 +178,24 @@ subNavLink = [{
    }
 
   ngOnInit(): void {
-    // console.log(this.city);
-    // this.contentService.getAllComponents(this.datas).subscribe((result) => {
-    //   this.navLinks = JSON.parse(result[0].subComponent);
-    //   this.subNavLink = JSON.parse(result[1].subComponent);
-    //   //this.navLinks.push(this.subNavLink)
-    //   //this.navLinks[1].subNavs.push(this.subNavLink);
-    //   var obj = {};
-    //   for(var i = 0; i < this.subNavLink.length; i++){
-    //     this.subNavLink.push({subNavLink:this.subNavLink[i].subNavLink,subNavName:this.subNavLink[i].subNavName})
-    //     //this.navLinks[1].subNavs.push({subNavName:this.subNavLink[i].subNavLink,subNavLink:this.subNavLink[i].subNavName})
-    //     this.navLinks[1].subNavs[1]["subNavLink"]= this.subNavLink[i].subNavLink;
-    //     this.navLinks[1].subNavs[1]["subNavName"] = this.subNavLink[i].subNavName;
-    //     //this.navLinks[1].subNavs.concat(this.subNavLink);
-    //   }
-      //this.navLinks[1].subNavs[0].subNavLink = this.subNavLink[0].subNavLink;
-      //this.navLinks[1].subNavs[0].subNavName = this.subNavLink[0].subNavName;
-      //this.navLinks[1].subNavs = JSON.parse(result[1].subComponent)[1];
-    //});
+  //  // console.log(this.city);
+  //   this.contentService.getAllComponents(this.datas).subscribe((result) => {
+  //     this.navLinks = JSON.parse(result[0].subComponent);
+  //     this.subNavLink = JSON.parse(result[1].subComponent);
+  //     //this.navLinks.push(this.subNavLink)
+  //     //this.navLinks[1].subNavs.push(this.subNavLink);
+  //     var obj = {};
+  //     for(var i = 0; i < this.subNavLink.length; i++){
+  //       this.subNavLink.push({subNavLink:this.subNavLink[i].subNavLink,subNavName:this.subNavLink[i].subNavName})
+  //       //this.navLinks[1].subNavs.push({subNavName:this.subNavLink[i].subNavLink,subNavLink:this.subNavLink[i].subNavName})
+  //       this.navLinks[1].subNavs[1]["subNavLink"]= this.subNavLink[i].subNavLink;
+  //       this.navLinks[1].subNavs[1]["subNavName"] = this.subNavLink[i].subNavName;
+  //       //this.navLinks[1].subNavs.concat(this.subNavLink);
+  //     }
+  //     this.navLinks[1].subNavs[0].subNavLink = this.subNavLink[0].subNavLink;
+  //     this.navLinks[1].subNavs[0].subNavName = this.subNavLink[0].subNavName;
+  //     this.navLinks[1].subNavs = JSON.parse(result[1].subComponent)[1];
+  //   });
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.latestNewsItems = JSON.parse(result[0].subComponent);
