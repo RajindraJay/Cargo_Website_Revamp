@@ -14,12 +14,14 @@ export class MasterPageComponent implements OnInit {
   navLinks=[
     {
       id:"1",
+      ComponentCode:"COM073",
       mainNavName:"Home",
       mainNavLink:"/home",
       subNavs:[],
     },
     {
       id:"2",
+      ComponentCode:"COM073",
       mainNavName:"About Us",
       mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
@@ -56,6 +58,7 @@ export class MasterPageComponent implements OnInit {
     },
     {
       id:"2",
+      ComponentCode:"COM073",
       mainNavName:"Products",
       mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
@@ -77,6 +80,7 @@ export class MasterPageComponent implements OnInit {
     },
     {
       id:"3",
+      ComponentCode:"COM073",
       mainNavName:"Ground Handling",
       mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
@@ -106,6 +110,7 @@ export class MasterPageComponent implements OnInit {
     },
     {
       id:"4",
+      ComponentCode:"COM073",
       mainNavName:"Help & Support",
       mainNavLink:"/~",
       dropDown:"menu-item-has-children has-droupdown",
@@ -127,7 +132,10 @@ export class MasterPageComponent implements OnInit {
    
    ]
 
-
+subNavLink = [{
+  subNavName:"ULDs",
+  subNavLink:"/about-us/ulds"
+}]
 
 
   // city=[];
@@ -156,6 +164,13 @@ export class MasterPageComponent implements OnInit {
     CompoentList : ["COM008"],
     LanguageCode : "CLG001",
   }
+
+  datas :any = {
+    PageCode : "PA002",
+    InnerPageCode : "IP019",
+    CompoentList : ["COM073","COM074"],
+    LanguageCode : "CLG001",
+  }
   newsHeadlineList: any;
   constructor(private contentService:ContentServices) {
     // this.city=test();
@@ -164,7 +179,23 @@ export class MasterPageComponent implements OnInit {
 
   ngOnInit(): void {
     // console.log(this.city);
-
+    // this.contentService.getAllComponents(this.datas).subscribe((result) => {
+    //   this.navLinks = JSON.parse(result[0].subComponent);
+    //   this.subNavLink = JSON.parse(result[1].subComponent);
+    //   //this.navLinks.push(this.subNavLink)
+    //   //this.navLinks[1].subNavs.push(this.subNavLink);
+    //   var obj = {};
+    //   for(var i = 0; i < this.subNavLink.length; i++){
+    //     this.subNavLink.push({subNavLink:this.subNavLink[i].subNavLink,subNavName:this.subNavLink[i].subNavName})
+    //     //this.navLinks[1].subNavs.push({subNavName:this.subNavLink[i].subNavLink,subNavLink:this.subNavLink[i].subNavName})
+    //     this.navLinks[1].subNavs[1]["subNavLink"]= this.subNavLink[i].subNavLink;
+    //     this.navLinks[1].subNavs[1]["subNavName"] = this.subNavLink[i].subNavName;
+    //     //this.navLinks[1].subNavs.concat(this.subNavLink);
+    //   }
+      //this.navLinks[1].subNavs[0].subNavLink = this.subNavLink[0].subNavLink;
+      //this.navLinks[1].subNavs[0].subNavName = this.subNavLink[0].subNavName;
+      //this.navLinks[1].subNavs = JSON.parse(result[1].subComponent)[1];
+    //});
     this.contentService.getAllComponents(this.data).subscribe(
       result=>{
         this.latestNewsItems = JSON.parse(result[0].subComponent);
