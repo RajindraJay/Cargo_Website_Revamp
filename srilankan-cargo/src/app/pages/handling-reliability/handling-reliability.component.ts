@@ -12,7 +12,7 @@ export class HandlingReliabilityComponent implements OnInit {
     handlingReliabilityBanner = [
       {
         id: '1',
-        banner_heading: 'Handling Reliability',
+        banner_heading: 'Handling Reliabilities',
         banner_desc:
           'SriLankan Cargo, the sole ground handler at the Bandaranaike International Airport, consistently maintains 99.99%+ performance reliability, ensuring fast, reliable and safe transportation of cargo.',
         banner_image: 'assets/images/cargo-center/product-banner.jpg',

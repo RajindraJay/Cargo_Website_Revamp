@@ -78,7 +78,7 @@ const routes: Routes = [
                   url: '/about-us/about-cargo'
                 },
                 {
-                  label:'our story',
+                  label:'Our Story',
                   url:''
                 }
               ]
@@ -150,14 +150,14 @@ const routes: Routes = [
             component:NewsHighlightsComponent,
             path:'news-highlights',
             data:{
-              title:'News Hightlight',
+              title:'News Highlights',
               breadcrumb:[
                 {
                   label:'Home',
                   url:'/home'
                 },
                 {
-                  label:'About Us / News Hightlights',
+                  label:'About Us / News Highlights',
                   url:''
                 }
               ]
