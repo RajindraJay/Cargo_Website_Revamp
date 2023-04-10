@@ -110,7 +110,7 @@ export class FacilitiesComponent implements OnInit {
       },
       {
         id:"1",
-        label:"Dept. of Agriculture of Srilanka",
+        label:"Dept. Of Agriculture Of Srilanka",
         tel:['+94(0) 112252575'],
         tel_visibility:'',
         fax:['+94(0) 112252575'],
@@ -122,7 +122,7 @@ export class FacilitiesComponent implements OnInit {
       },
       {
         id:"1",
-        label:"Dept. of Animal production & Health Of Srilanka",
+        label:"Dept. Of Animal Production & Health Of Srilanka",
         tel:['+94(0) 11 2263958'],
         tel_visibility:'',
         fax:['011 2253430','+94(0) 812388189 / 812388462','(Peradeniya)','','+94(0) 812389342 / 812388619'],
