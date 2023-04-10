@@ -55,7 +55,7 @@ export class HomeComponent implements OnInit {
       id: 2,
       title: 'ULX',
       content:
-        'Introducing ULX, our Airport-to-Airport premium product,when speed and service matter the most!',
+        'Introducing ULX, our Airport-to-Airport premium product, when speed and service matter the most!',
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
