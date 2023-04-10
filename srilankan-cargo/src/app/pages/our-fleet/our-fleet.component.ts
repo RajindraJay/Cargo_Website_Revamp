@@ -34,7 +34,7 @@ export class OurFleetComponent implements OnInit {
       id: '1',
       banner_heading: 'Our Fleet',
       banner_desc:
-        'SriLankan Airlines currently has an all-Airbus fleet of 23 modern, sophisticated aircraft which includes:Twelve A330 (long haul) eleven A320/A321 aircraft (medium haul) .',
+        'SriLankan Airlines currently has an all-Airbus fleet of 23 modern, sophisticated aircraft which includes:Twelve A330 (long haul) eleven A320/A321 aircraft (medium haul).',
       banner_image: 'assets/images/our-fleet/our-fleet-banner.jpg',
     },
   ];
@@ -62,7 +62,7 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of seven A330-300 aircrafts that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 15,000 kgs in Medium-haul and 10,000 kgs in Long-haul travel with a volume of 78 cubic Metres.</span></font><br></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of seven A330-300 aircraft that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 15,000 kg in Medium-haul and 10,000 kg in Long-haul travel with a volume of 78 cubic Metres.</span></font><br></p>',
     },
     {
       id: '2',
@@ -85,7 +85,7 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
       thumb_btn_two_icon_visibility:'',
-      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of five A330-200 aircrafts that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 13,000 kgs in Medium-haul and 8,000 kgs in Long-haul travel with a volume of 68 cubic Metres.</span></font><br></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our fleet consists of five A330-200 aircraft that provides customers the opportunity to securely send cargo on pallets and in containers. Each aircraft holds the capacity to carry 13,000 kg in Medium-haul and 8,000 kg in Long-haul travel with a volume of 68 cubic Metres.</span></font><br></p>',
     },
     {
       id: '1',
@@ -105,7 +105,7 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
-      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of five A320 aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kgs of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of five A320 aircraft that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kg of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
     },
     {
       id: '1',
@@ -125,7 +125,7 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
-      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of two A320-NEO aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kgs of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of two A320-NEO aircraft that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 3,000 kg of cargo with a volume of 20 cubic Metres.</span></font><br></p>',
     },
     {
       id: '1',
@@ -145,7 +145,7 @@ export class OurFleetComponent implements OnInit {
       thumb_btn_two_resources:'/assets/pdf/our-fleet/aerlingus_seat_maps.pdf',
       thumb_btn_two_redirectLink:'',
       thumb_btn_two_icon:'bi bi-info-circle',
-      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of four A321-NEO aircrafts that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 4,000 kgs of cargo with a volume of 25 cubic Metres.</span></font><br></p>',
+      thumb_content:'<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">Our narrow body fleet consists of four A321-NEO aircraft that carries cargo in the bulk cargo compartment. Each aircraft holds the capacity to carry 4,000 kg of cargo with a volume of 25 cubic Metres.</span></font><br></p>',
     },
 
   ];

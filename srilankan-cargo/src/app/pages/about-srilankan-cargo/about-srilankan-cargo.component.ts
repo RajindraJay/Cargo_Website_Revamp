@@ -57,7 +57,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_id: '3',
       news_title: 'Our Network',
       news_desc:
-        'We Carry Your Goods to the world.',
+        'We Carry Your Goods to the World.',
       news_image:
         'assets/images/about-srilankan-cargo/find-out-more/img-3.png',
       news_btnTxt: 'Find Out More',
@@ -210,7 +210,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
   /*------Environment site srilankan-----*/
   environmentSiteData = [
     {
-      bottom_banner_header: 'The logical gateway in Asia',
+      bottom_banner_header: 'The Logical Gateway In Asia',
       bottom_banner_desc:
         'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network',
       bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
