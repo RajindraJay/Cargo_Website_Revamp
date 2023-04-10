@@ -27,7 +27,7 @@ export class ChargesComponent implements OnInit {
       tab_label:"Import Charges",
       pdf_visibility:"",
       pdf_url:"/assets/pdf/our-fleet/aerlingus_seat_maps.pdf",
-      content:'<h5><span style="font-family: Roboto, &quot;Helvetica Neue&quot;, sans-serif;"><font color="#000000" style="">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellus.</font></span><br></h5>',
+      content:'',
      },
      {
       id:"1",
@@ -41,7 +41,7 @@ export class ChargesComponent implements OnInit {
       tab_label:"Export Charges",
       pdf_visibility:"d-none",
       pdf_url:"",
-      content:"<h5><span style=\"font-family: Roboto, &quot;Helvetica Neue&quot;, sans-serif;\"><font color=\"#000000\" style=\"\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellus.</font></span><br></h5>"
+      content:""
      }
     ]
 

@@ -26,7 +26,7 @@
                      <nav id="mobile-menu" class="d-none d-xl-block">
                         <ul>
                            <li *ngFor="let navItem of navBar_data">
-                              <a [routerLink]="navItem.mainNavLink"
+                              <a [ngClass]="{'disabled-stye':navItem.mainNavLink !== '/home'}"   href="{{navItem.mainNavLink}}"
                                  [ngStyle]="{'color':fontColor}">{{navItem.mainNavName}}</a>
 
                               <ul class="submenu">

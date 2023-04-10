@@ -6,6 +6,11 @@
 $light-blue:#0088DD;
 $dark-blue:#153D8A;
 $dark:#212121;
+
+.disabled-stye {
+	pointer-events: none;
+	cursor: default;
+}
 .black{
 	background-color: black !important;
 }
@@ -33,7 +38,9 @@ $dark:#212121;
 		}
 		@media #{$sm}{
 			padding: 20px;
-		}
+		} 
+
+
 		@media #{$xs}{
 			padding: 20px;
 		}
@@ -61,7 +68,6 @@ $dark:#212121;
             top: 0;
             left: 0;
             width: 100%;
-			
             background: $white;
             z-index: 99;
             animation: 300ms ease-in-out 0s normal none 1 running fadeInDown;

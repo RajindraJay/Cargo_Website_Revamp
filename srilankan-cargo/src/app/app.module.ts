@@ -76,6 +76,7 @@ import { UldsTabComponent } from './pages/ulds-pg/ulds-tab/ulds-tab.component';
 import { LightgalleryModule } from 'lightgallery/angular';
 import { SingleNewsPageComponent } from './pages/single-news-page/single-news-page.component';
 import { NgxSkeletonLoaderModule } from 'ngx-skeleton-loader';
+import { PreloaderComponent } from './components/preloader/preloader.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -125,7 +126,8 @@ import { NgxSkeletonLoaderModule } from 'ngx-skeleton-loader';
         UldsPgComponent,
         GsaAdvertisementsComponent,
         UldsTabComponent,
-        SingleNewsPageComponent
+        SingleNewsPageComponent,
+        PreloaderComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
