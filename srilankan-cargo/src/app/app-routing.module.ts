@@ -54,7 +54,7 @@ const routes: Routes = [
               breadcrumb: [
                 {
                   label: 'Home',
-                  url: 'home'
+                  url: '/home'
                 },
                 {
                   label: 'About Us / About Srilankan Cargo',
