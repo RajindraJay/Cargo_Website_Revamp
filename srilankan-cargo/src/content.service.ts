@@ -10,11 +10,11 @@ import { environment } from './environments/environment';
 export class ContentServices {
 
     // baseUrl: string = 'http://localhost:5268/'
-      //baseUrl: string = 'http://192.168.3.82/CubeAPI/'
+      baseUrl: string = 'http://192.168.3.82/CubeAPI/'
     //   baseUrl: string = 'http://192.168.3.81/Server/'
-    baseUrl: string = 'http://cargotest.srilankan.com/server/'
-    cargoAPIURL: string = 'https://localhost:7082/'
-    // cargoAPIURL: string = 'http://192.168.3.81/CargoAPI/'
+    // baseUrl: string = 'http://cargotest.srilankan.com/server/'
+    // cargoAPIURL: string = 'https://localhost:7082/'
+    cargoAPIURL: string = 'http://192.168.3.82/CargoAPI/'
     //cargoAPIURL: string = 'http://192.168.3.81/server/'
     token: string = ''
     constructor(private http: HttpClient) { }
@@ -58,13 +58,15 @@ export class ContentServices {
             // let token=response.token
             // return response;
             // localStorage.setItem('token', response['token']);
-           // const response = await this.http.post('https://localhost:7082/api/Token/requestToken', clientCredentials).toPromise();
-              const response = false;
+          const response = await this.http.post(this.cargoAPIURL+'api/Token/requestToken', clientCredentials).toPromise();
+          console.log("From API");
+          console.log(response);
+              //const response = false;
             if (response) {
                 // return response;
                 let token = (response as {token: string}).token;
                 // return token;// "token value from API"
-                 localStorage.setItem('token',token);
+                 localStorage.setItem('token',token);                 
                  return token;
             } else {
                 console.error('No response from API');
