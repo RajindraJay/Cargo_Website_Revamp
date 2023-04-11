@@ -17,7 +17,7 @@ export class FooterComponent implements OnInit {
     {
       id: '1',
       media_icon: 'bi bi-linkedin',
-      media_link: 'https://www.linkedin.com/showcase/srilankanengineering/',
+      media_link: 'https://lk.linkedin.com/company/srilankan-airlines-official',
     },
     {
       id: '2',
@@ -158,5 +158,11 @@ export class FooterComponent implements OnInit {
         }
       }
     }
+  }
+
+
+  /**----redirectto Home------ */
+  redirectByFooterLogo(){
+    this.router.navigate(['/home'])
   }
 }

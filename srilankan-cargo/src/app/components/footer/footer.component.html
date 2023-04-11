@@ -8,11 +8,13 @@
             class="col-lg-4 d-flex flex-column"
           >
             <img
+            (click)="redirectByFooterLogo()"
               class="mb-5"
               src="assets/images/logo-white.png"
               alt="footer logo"
               width="215"
               height="40"
+              style="cursor: pointer;"
             />
             <p class="mb-4">
               {{footerDescription}}
@@ -20,7 +22,7 @@
             <p>For more information, <b>Follow Us</b></p>
             <!-- Social Media Icons -->
             <div class="social-media-icons d-flex  mb-3">
-              <a *ngFor="let mediaItem of footer_socialMedia" href="{{mediaItem.media_link}}" class="me-4">
+              <a target="_blank"  *ngFor="let mediaItem of footer_socialMedia" href="{{mediaItem.media_link}}" class="me-4">
                 <i class="{{mediaItem.media_icon}}"></i>
               </a>
             </div>
