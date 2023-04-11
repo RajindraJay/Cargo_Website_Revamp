@@ -61,7 +61,7 @@ export class FacilitiesComponent implements OnInit {
         icon_type:'far fa-gem fa-2x',
         facilitiy_title:'Valuable Cargo Storage',
         facility_desc:'<p>Vaults at Imports & Exports Terminal</p>'
-      },
+      },  
       {
         id:'1',
         icon_type:'far fa-lightbulb fa-2x',
