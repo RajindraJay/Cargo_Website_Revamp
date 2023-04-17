@@ -95,7 +95,7 @@ export class HomeComponent implements OnInit {
     navigation: true,
     on:{
       slideChange:()=>{
-        console.log("slide changed");
+        //console.log("slide changed");
         $.getScript('../assets/scripts/mainCaroselAnimation.js');
       }
     }
