@@ -33,10 +33,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>All items of cargo need to be delivered to the acceptance counter at Bandaranaike International Airport, SriLankan Cargo terminal 5, Katunayake for air transportation. SriLankan Airlines is the sole ground handling agent at BIA.</p>\n' +
           '  <p>Accepting and handling of any type of cargo is done by dedicated, trained and qualified SriLankan staff at BIA. We provide 24/7 services at SriLankan Cargo terminal.</p>\n' +
@@ -65,10 +65,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>Necessary approvals must be obtained from the relevant regulatory authorities before uplifting the shipment. Regulatory approvals for special cargo (depending on the nature of commodity) must be obtained from the state authorities listed below.</p>\n' +
           '\t<ul><li>Sri Lanka Customs - <a href="http://www.customs.gov.lk" target="_blank">http://www.customs.gov.lk</a></li></ul>\n' +
@@ -89,10 +89,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>Special attention is paid when accepting, handling and storing the types of cargo listed below, in order to prevent damage, leakage, pilferage and or unlawful act/interference or theft.</p>\n' +
           '<ul><li>Dangerous Goods</li></ul>\n' +
@@ -116,10 +116,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>A shipment could be tendered to SriLankan cargo acceptance counter under e-AWB process and shipper/agent must execute the AWB through the relevant airline website or common platform (service provider). </p>\n' +
           '<p>Accurate shipment information must be updated in the system before delivering it to the cargo terminal.</p>',
@@ -135,10 +135,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>All items of cargo must be properly packed and labelled by the shipper/agent before delivering them to the acceptance counter. The types of cargo listed below must be packed appropriately in accordance with the regulations stipulated in the applicable IATA handling manuals</p>\n' +
           '\t<ul><li>Dangerous Goods Regulations - Only authorized agent could offer dangerous goods cargo for air transportation. Shipper/agent must have a license from Civil Aviation Authority of Sri Lanka to handle, pack and prepare documents in relation to Dangerous Goods.</li></ul>\n' +
@@ -156,10 +156,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<p>SriLankan Cargo maintains acceptance cut-off times based on commodities. The shipper/agent is liable to pay Delay Handling Charges (DHC) in the event of failing to handover cargo before the stipulated cutoff times.</p>\n' +
           '<table class="table table-bordered">\n' +
@@ -210,10 +210,10 @@ export class CargoCenterComponent implements OnInit {
         button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
-        thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+        thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
         thumb_btn_two_label:'Request Quote',
         thumb_btn_two_resources:'',
-        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+        thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_content:'<ul><li><b>Delay Handling charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
           '<ul><li><b>Express Handling Charges (EHS)</b> - 15% of the weight charge applicable only courier shipments.</li></ul>\n' +
@@ -239,10 +239,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<p style="text-align: justify; ">All inbound consignments arriving from other countries to Sri Lanka could be cleared from Cargo Delivery section, Cargo Terminal - 4 at BIA except unaccompanied personnel baggage. Consignee (recipient) or his authorized agent could clear the relevant items of cargo from cargo delivery section, provided that they comply with the mandatory requirement including regulatory authority approval.</p>\n' +
         '<p style="text-align: justify; ">Below government authorities are responsible for granting clearance for goods from cargo delivery section depending on the nature of the commodity.</p>\n' +
@@ -278,10 +278,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<ul><li>Original Airway bill</li></ul>\n' +
         '<ul><li>Freight Arrival Notice issued by SriLankan cargo</li></ul>\n' +
@@ -302,10 +302,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<h4><b>Customer Support Unit (CSU)</b></h4>\n' +
         '\n' +
@@ -390,10 +390,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<ul><li>Original Airway bill</li></ul>\n' +
         '<ul><li>Freight Arrival Notice issued by SriLankan cargo</li></ul>\n' +
@@ -414,10 +414,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<p style="text-align: justify; ">SriLankan Cargo handles all transit cargo which arrives from other countries/stations to be sent to various destinations via Colombo. Transferring of all commodities of cargo including Quick Ramp transfers (QRT within one hour) and transhipments which are connecting within three hours or more via Colombo to other destinations are handled as follows.</p>\n' +
         '\n' +
@@ -450,10 +450,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<p>Financial compensation being asked by a customer for mishandling that occurred during contract of carriage resulting in delay, damage and /or loss to the items carried as given on the AWB.</p>\n' +
         '<p>The liability of the carrier in respect of loss of, damage or delay to cargo, the applicable convention (Montreal or Warsaw) may be applied.</p><br>\n' +
@@ -485,10 +485,10 @@ export class CargoCenterComponent implements OnInit {
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'https://material.angular.io/guide/getting-started',
+      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       thumb_btn_two_label:'Request Quote',
       thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
+      thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
       thumb_content:'<p>It is our pleasure to inform you that the facilities have been made to pay Import warehouse charges through online with effect from 15th April for your convenience.</p>\n' +
         '<table class="table table-bordered">\n' +

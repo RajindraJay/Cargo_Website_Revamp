@@ -26,7 +26,7 @@
       </div>
       <div class="col-md-3">
         <input class="form-control date-field" placeholder="yyyy-mm-dd" name="dp" [(ngModel)]="modelDatePicker" ngbDatepicker
-        #d="ngbDatepicker" (click)="d.toggle()" />
+        #d="ngbDatepicker" (click)="d.toggle()" autocomplete="off" />
       </div>
       <div class="col-md-3">
         <button class="form-control find-schedule-btn" (click)="findShedule()" mat-raised-button>Find Schedule</button>
