@@ -247,6 +247,8 @@ export class FlightScheduleComponent implements AfterViewInit {
 
   async findShedule(): Promise<void> {
 
+    this.flightData = [];
+
     console.log(this.modelOrigin);
     console.log(this.modelDestination);
     console.log(this.modelDatePicker);
@@ -295,9 +297,10 @@ export class FlightScheduleComponent implements AfterViewInit {
               scheduleTimeOfArrival: val.scheduleTimeOfArrival,
             })
           );
-          console.log(this.flightData);         
+          console.log(this.flightData); 
           this.dataSource = new MatTableDataSource(this.flightData);
         });
+        this.dataSource = new MatTableDataSource();
     }
   }
 
