@@ -29,8 +29,8 @@ export class VolumeCalculatorComponent implements OnInit {
     newheight: any
     newpieces: any
 
-    selectedCubiccm:any
-    selectedCubicm:any
+    selectedCubiccm:any = ""
+    selectedCubicm:any = ""
  
   constructor(private contentServices: ContentServices) { }
   data: any = {
@@ -57,8 +57,11 @@ export class VolumeCalculatorComponent implements OnInit {
     if(this.value1 && this.value2 && this.value3 && this.value4){
       var inputValue = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1;
       var inputValue1 = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1000000;
-      this.selectedCubiccm = inputValue;
-      this.selectedCubicm = inputValue1;
+      if( inputValue && inputValue1){
+        this.selectedCubiccm = inputValue.toString() + ' CBCM';
+        this.selectedCubicm = inputValue1.toString() + ' CBM';
+      }
+      
     }
     else{
       this.selectedCubiccm = "";
@@ -78,8 +81,10 @@ export class VolumeCalculatorComponent implements OnInit {
   if(this.value1 && this.value2 && this.value3 && this.value4){
     var inputValue = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1;
     var inputValue1 = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1000000;
-    this.selectedCubiccm = inputValue;
-    this.selectedCubicm = inputValue1;
+    if( inputValue && inputValue1){
+      this.selectedCubiccm = inputValue.toString() + ' CBCM';
+      this.selectedCubicm = inputValue1.toString() + ' CBM';
+    }
   }
   else{
     this.selectedCubiccm = "";
@@ -99,8 +104,10 @@ export class VolumeCalculatorComponent implements OnInit {
   if(this.value1 && this.value2 && this.value3 && this.value4){
     var inputValue = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1;
     var inputValue1 = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1000000;
-    this.selectedCubiccm = inputValue;
-    this.selectedCubicm = inputValue1;
+    if( inputValue && inputValue1){
+      this.selectedCubiccm = inputValue.toString() + ' CBCM';
+      this.selectedCubicm = inputValue1.toString() + ' CBM';
+    }
   }
   else{
     this.selectedCubiccm = "";
@@ -120,8 +127,10 @@ export class VolumeCalculatorComponent implements OnInit {
   if(this.value1 && this.value2 && this.value3 && this.value4){
     var inputValue = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1;
     var inputValue1 = (this.newwidth*this.newlenght*this.newheight*this.newpieces)/1000000;
-    this.selectedCubiccm = inputValue;
-    this.selectedCubicm = inputValue1;
+    if( inputValue && inputValue1){
+      this.selectedCubiccm = inputValue.toString() + ' CBCM';
+      this.selectedCubicm = inputValue1.toString() + ' CBM';
+    }
   }
   else{
     this.selectedCubiccm = "";
