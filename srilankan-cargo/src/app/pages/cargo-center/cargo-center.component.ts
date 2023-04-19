@@ -225,7 +225,7 @@ export class CargoCenterComponent implements OnInit {
     // Cargo Center Tabs Section Two
 
 
-   
+
   cargoCenterTab_two=[
     {
       id: '1',
@@ -395,12 +395,61 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
-      thumb_content:'<ul><li>Original Airway bill</li></ul>\n' +
-        '<ul><li>Freight Arrival Notice issued by SriLankan cargo</li></ul>\n' +
-        '<ul><li>Bank endorsement when consignment addressed to the Bank</li></ul>\n' +
-        '<ul><li>Invoice</li></ul>\n' +
-        '<ul><li>Packing list</li></ul>\n' +
-        '<ul><li>Any regulatory approvals-import permit etc.</li></ul>',
+      thumb_content:'<br><br><h4><b>Delivery timing of special cargo</b></h4>\n' +
+        '<br>\n' +
+        '\n' +
+        '<table class="table table-bordered">\n' +
+        '  <tbody>\n' +
+        '    <tr><td style="text-align: center; "><b>Type of commodity</b></td>\n' +
+        '      <td style="text-align: center; "><b>Documents to be ready (ATA+mnts)</b></td>\n' +
+        '      <td style="text-align: center; "><b>Cargo to be kept/stored at relevant locations (ATA+mnts)</b></td>\n' +
+        '      <td style="text-align: center; "><b>Ready for Delivery (ATA+mnts)</b></td></tr>\n' +
+        '    <tr><td>Live animals (AVI)</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>45</td></tr>\n' +
+        '    <tr><td>Live chicks (AVI)</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>45</td></tr>\n' +
+        '    <tr><td>Live fish (AVI)</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>90</td>\n' +
+        '      <td>90</td></tr>\n' +
+        '    <tr><td>Urgent aircraft spares (AOG)</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>60</td></tr>\n' +
+        '    <tr><td>Human remains (HUM)</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>60</td></tr>\n' +
+        '    <tr><td>Valuable cargo (VAL)</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>120</td></tr>\n' +
+        '    <tr><td>Perishable cargo</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>90</td>\n' +
+        '      <td>90</td></tr>\n' +
+        '    <tr><td>Temperature-conttrolled cargo</td>\n' +
+        '      <td>45</td>\n' +
+        '      <td>90</td>\n' +
+        '      <td>90</td></tr>\n' +
+        '    <tr><td>Courier</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>120</td>\n' +
+        '      <td>120</td></tr>\n' +
+        '    <tr><td>Security items</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>60</td>\n' +
+        '      <td>120</td></tr>\n' +
+        '    <tr><td>General cargo (GEN)</td>\n' +
+        '      <td>360</td>\n' +
+        '      <td>360</td>\n' +
+        '      <td>360</td></tr>\n' +
+        '  </tbody>\n' +
+        '</table>',
     },
     {
       id: '1',

@@ -50,7 +50,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
-      btnUrl: '',
+      btnUrl:""
     },
     {
       id: 2,
@@ -60,7 +60,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl: '',
+      btnUrl:"/products/special-services"
     },
     {
       id: 3,
@@ -70,7 +70,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl: '',
+      btnUrl:"/products/product-categories"
     },
     {
       id: 4,
@@ -80,7 +80,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-4.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl: '',
+      btnUrl:"/ground-handling/facilities"
     },
   ];
 
