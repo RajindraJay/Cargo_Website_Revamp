@@ -13,7 +13,7 @@ export class UldsPgComponent implements OnInit {
         id: '1',
         banner_heading: 'ULDs',
         banner_desc:
-          '<p>SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.<br></p>',
+          '<p>Our Unit Loading Devices (ULDs) ensure  that your cargo arrive safely and in good shape.<br></p>',
         banner_image: 'assets/images/ulds-page/product-banner.jpg',
       },
     ];
