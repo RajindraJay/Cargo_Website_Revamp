@@ -49,7 +49,7 @@ export class FooterComponent implements OnInit {
     },
     {
       id: '2',
-      label: 'Bag it',
+      label: 'Bag It',
       link: '/products/special-services#0',
     },
     {

@@ -27,11 +27,11 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
-          subNavName:"About Srilankan cargo",
+          subNavName:"About Srilankan Cargo",
           subNavLink:"/about-us/about-cargo"
         },
         {
-          subNavName:"Our network",
+          subNavName:"Our Network",
           subNavLink:"/about-us/our-network"
         },
         {
@@ -47,11 +47,11 @@ export class MasterPageComponent implements OnInit {
           subNavLink:"/about-us/ulds"
         },
         {
-          subNavName:"News highlights",
+          subNavName:"News Highlights",
           subNavLink:"/about-us/news-highlights"
         },
         {
-          subNavName:"GSA advertisements",
+          subNavName:"GSA Advertisements",
           subNavLink:"/about-us/gsa-advertisement"
         }
       ],
@@ -64,7 +64,7 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
-          subNavName:"Product categories",
+          subNavName:"Product Categories",
           subNavLink:"/products/product-categories"
         },
         {
@@ -72,7 +72,7 @@ export class MasterPageComponent implements OnInit {
           subNavLink:"/products/special-services"
         },
         {
-          subNavName:"Request a quote",
+          subNavName:"Request A Quote",
           subNavLink:"/products/request-quote"
         },
        
@@ -86,7 +86,7 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
-          subNavName:"cargo center",
+          subNavName:"Cargo Center",
           subNavLink:"/ground-handling/cargo-center"
         },
         {
@@ -116,15 +116,15 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
-          subNavName:"volume calculator",
+          subNavName:"Volume Calculator",
           subNavLink:"/help-support/volume-calculator"
         },
         {
-          subNavName:"restricted commodities",
+          subNavName:"Restricted Commodities",
           subNavLink:"/help-support/restricted-commodities"
         },
         {
-          subNavName:"conditions of carriage",
+          subNavName:"Conditions Of Carriage",
           subNavLink:"/help-support/conditions"
         }
       ],

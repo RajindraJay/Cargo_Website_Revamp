@@ -30,7 +30,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'',
+        button_visibility:'d-none',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -47,7 +47,7 @@ export class CargoCenterComponent implements OnInit {
           '\n' +
           '\t\t<ul><li style="margin-left: 50px;">AWB number</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Shipper’s/agent’s name</li></ul>\n' +
-          '\t\t<ul><li style="margin-left: 50px;">Shipper’s/agents contact number</li></ul>\n' +
+          "\t\t<ul><li style='margin-left: 50px;'>Shipper’s/agent's contact number</li></ul>\n" +
           '\t\t<ul><li style="margin-left: 50px;">Number of pieces and weight</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Dimension and volume of the package/s</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Flight information (flight no/date, final destination, transfer point etc.)</li></ul>\n' +
@@ -215,9 +215,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
-        thumb_content:'<ul><li><b>Delay Handling charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
+        thumb_content:'<ul><li><b>Delay Handling Charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
           '<ul><li><b>Express Handling Charges (EHS)</b> - 15% of the weight charge applicable only courier shipments.</li></ul>\n' +
-          '<ul><li><b>Security screening charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
+          '<ul><li><b>Security Screening Charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
       }
     ]
 
@@ -506,7 +506,8 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_two_icon:'',
       thumb_content:'<p>Financial compensation being asked by a customer for mishandling that occurred during contract of carriage resulting in delay, damage and /or loss to the items carried as given on the AWB.</p>\n' +
         '<p>The liability of the carrier in respect of loss of, damage or delay to cargo, the applicable convention (Montreal or Warsaw) may be applied.</p><br>\n' +
-        '<p><b>Following documents must be forwarded to Senior Manager Cargo Revenue Management to process SriLankan cargo related claims by the claimant</b>.Claim letter.</p>\n' +
+        '<p><b>Following documents must be forwarded to Senior Manager Cargo Revenue Management to process SriLankan cargo related claims by the claimant</b>.</p>\n' +
+        '\t<ul><li>Claim letter.</li></ul>\n' +
         '\t<ul><li>Copy of the AWB.</li></ul>\n' +
         '\t<ul><li>Invoice copies relevant to cargo</li></ul>\n' +
         '\t<ul><li>Copy of packing list.</li></ul>\n' +
