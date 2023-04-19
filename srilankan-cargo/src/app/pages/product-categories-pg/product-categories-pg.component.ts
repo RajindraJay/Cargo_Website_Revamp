@@ -20,7 +20,7 @@ export class ProductCategoriesPgComponent implements OnInit {
         id: '1',
         banner_heading: 'Product Categories',
         banner_desc:
-          '<p>SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.<br></p>',
+          '<p>SriLankan Cargo team of experts, advanced equipment, and storage facilities allow us to handle any type of cargo quickly, reliably and safely<br></p>',
         banner_image: 'assets/images/product-categories-page/product-banner.jpg',
       },
     ];
