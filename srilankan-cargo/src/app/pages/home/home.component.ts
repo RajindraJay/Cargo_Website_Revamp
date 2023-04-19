@@ -50,6 +50,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
+      btnUrl: '',
     },
     {
       id: 2,
@@ -59,6 +60,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
+      btnUrl: '',
     },
     {
       id: 3,
@@ -68,6 +70,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
+      btnUrl: '',
     },
     {
       id: 4,
@@ -77,6 +80,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-4.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
+      btnUrl: '',
     },
   ];
 
