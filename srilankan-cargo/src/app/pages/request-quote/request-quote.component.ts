@@ -1329,6 +1329,10 @@ export class RequestQuoteComponent implements OnInit {
   checkedAOG: any = '';
   checkedGen: any = '';
 
+
+  
+  
+  optionType:any
   ngOnInit(): void {
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
@@ -1342,6 +1346,14 @@ export class RequestQuoteComponent implements OnInit {
       terms:new FormControl(false,[Validators.requiredTrue])
       //'agree' : this.agree
     });
+
+  
+    if(localStorage.getItem('option')){
+      this.optionType=localStorage.getItem('option')
+     
+    }
+   
+ 
 
   }
 

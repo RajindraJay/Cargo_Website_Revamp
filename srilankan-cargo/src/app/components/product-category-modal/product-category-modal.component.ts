@@ -13,10 +13,12 @@ export class ProductCategoryModalComponent implements OnInit {
 
   ngOnInit(): void {}
 
-  redirectTo(route: string) {
+  redirectTo(route: string,optionName:string) {
     if (typeof route !== 'undefined') {
+      localStorage.setItem('option',optionName);
       window.open(route, '_blank');
     } else {
+      localStorage.setItem('option',optionName);
       this.router.navigate([route]);
     }
   }
