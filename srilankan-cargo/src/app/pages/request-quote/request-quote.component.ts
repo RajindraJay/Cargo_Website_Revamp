@@ -1268,10 +1268,12 @@ export class RequestQuoteComponent implements OnInit {
     },
   ];
   requestTypes = [
-    { id : '1', reqName: 'Option 1'},
-    { id : '2', reqName: 'Option 2'},
-    { id : '3', reqName: 'Option 3'},
-    { id : '4', reqName: 'Option 4'}
+    { id : '1', reqName: 'General Cargo'},
+    { id : '2', reqName: 'Dangerous Goods'},
+    { id : '3', reqName: 'Live Animals'},
+    { id : '4', reqName: 'Perishables'},
+    { id : '4', reqName: 'Valuables'},
+    { id : '4', reqName: 'Vulnerables'},
   ];
   formBuilder: any;
 
