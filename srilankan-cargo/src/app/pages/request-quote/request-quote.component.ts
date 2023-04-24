@@ -36,24 +36,10 @@ interface CountryCodes {
   styleUrls: ['./request-quote.component.scss'],
 })
 export class RequestQuoteComponent implements OnInit {
+  /**----click event button------ */
   clicked = false;
+  /**----Background image----------- */
   bg: string = 'assets/images/request-quote/request-img.jpg';
-  requestQuoteData!: FormGroup;
-  //inqType = new FormControl('');
-  requestType = new FormControl('', [Validators.required]);
-  requestBrief=new FormControl('', [Validators.required]);
-  organization = new FormControl('', [Validators.required]);
-  contactPerson = new FormControl('', [Validators.required]);
-  phoneno = new FormControl('', [Validators.required]);
-  countycode = new FormControl('', [Validators.required]);
-  email = new FormControl('', [
-    Validators.required,
-    Validators.email,
-    Validators.pattern('^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$'),
-  ]);
-  //agree = new FormControl(false, [Validators.required]);
-  filteredCountryCodes: Observable<CountryCodes[]> | undefined;
-  matcher = new MyErrorStateMatcher();
 
   countries: CountryCodes[] = [
     {
@@ -1275,7 +1261,25 @@ export class RequestQuoteComponent implements OnInit {
     { id : '4', contentDetail: 'Valuables'},
     { id : '4', contentDetail: 'Vulnerables'},
   ];
+
+  /**------form related stuff-------- */
   formBuilder: any;
+  requestQuoteData!: FormGroup;
+  inqType = new FormControl('');
+  requestType = new FormControl('', [Validators.required]);
+  requestBrief = new FormControl('', [Validators.required]);
+  organization = new FormControl('', [Validators.required]);
+  contactPerson = new FormControl('', [Validators.required]);
+  phoneno = new FormControl('', [Validators.required]);
+  countycode = new FormControl('', [Validators.required]);
+  email = new FormControl('', [
+    Validators.required,
+    Validators.email,
+    Validators.pattern('^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$'),
+  ]);
+  agree = new FormControl(false, [Validators.required]);
+  filteredCountryCodes: Observable<CountryCodes[]> | undefined;
+  matcher = new MyErrorStateMatcher();
 
   constructor(private contentServices: ContentServices) {
     this.filteredCountryCodes = this.countycode.valueChanges.pipe(
@@ -1284,6 +1288,7 @@ export class RequestQuoteComponent implements OnInit {
         country ? this._filterCountries(country) : this.countries.slice()
       )
     );
+
   }
 
   private _filterCountries(value: string): CountryCodes[] {
@@ -1292,38 +1297,22 @@ export class RequestQuoteComponent implements OnInit {
       country.name.toLocaleLowerCase().includes(filterValue)
     );
   }
-  selected(data:any){
 
+  /**----------submit data--------- */
+  getInquiryFormData(data: any, event: any) {
+    this.clicked = !this.clicked;
+    this.contentServices.saveUserData(data).subscribe((result) => {
+      this.output = result;
+      const user_data = JSON.stringify(data);
+
+      const msg = 'Inquiry Submitted! Kindly check your email shortly.';
+      //this.toast(TYPE.SUCCESS,false,msg)
+      setTimeout(function () {
+        location.reload();
+      }, 1000 * 5);
+      this.requestQuoteData.reset();
+    });
   }
-  getInquiryFormData(data:any,event:any){
-    this.clicked=!this.clicked;
-    this.contentServices.saveUserData(data).subscribe(
-      result => {
-        this.output = result;
-        const user_data = JSON.stringify(data)
-
-    const msg = 'Inquiry Submitted! Kindly check your email shortly.'
-    //this.toast(TYPE.SUCCESS,false,msg)
-    setTimeout(
-      function(){ 
-      location.reload(); 
-      }, 1000*5);
-    this.requestQuoteData.reset()
-      }
-    )
-}
-  // Sweet Alert
-  // toast(typeIcon: any, timerProgressBar: boolean, msg : string) {
-  //   Swal.fire({
-  //     toast: true,
-  //     position: 'top',
-  //     showConfirmButton: false,
-  //     icon: typeIcon,
-  //     timerProgressBar,
-  //     timer: 5000,
-  //     title: msg
-  //   })
-  // }
 
   output: any = '';
   checkedAOG: any = '';
@@ -1333,23 +1322,27 @@ export class RequestQuoteComponent implements OnInit {
     "contentDetail": "string"
   };
   ngOnInit(): void {
+
+
+    const storedValue=localStorage.getItem('option');
+    console.log(storedValue)
+    
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
-      requestType: this.requestType,
-      requestBrief:this.requestBrief,
+      requestType:new FormControl(''),
+      requestBrief: new FormControl(''),
       organization: this.organization,
       contactPerson: this.contactPerson,
       phoneno: this.phoneno,
       countycode: this.countycode,
       email: this.email,
-      terms:new FormControl(false,[Validators.requiredTrue])
+      terms: new FormControl(false, [Validators.requiredTrue]),
       //'agree' : this.agree
     });
     this.contentServices.getRequestTypes(this.data).subscribe((result) => {
       this.requestTypes = result;
     });
   }
-
 
   onSubmit() {
     if (this.requestQuoteData.valid) {

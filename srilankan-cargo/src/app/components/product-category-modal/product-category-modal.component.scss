@@ -43,9 +43,11 @@ $orange: #f26122;
                         background-color: $dark-blue;
                     }
                     .btn-request {
-                        background-color: white !important;
-                        color: $dark;
-                        border: 3px solid $light-blue;
+                        background-color:$light-blue;
+                        transition: all 0.3s;
+                    }
+                    .btn-request:hover{
+                        background-color: $dark-blue;
                     }
                 }
             }

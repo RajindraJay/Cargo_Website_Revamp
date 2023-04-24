@@ -9,9 +9,9 @@
             <div class="col-lg-5 col-md-12 col-sm-12 col-12 d-flex justify-content-start align-items-center right">
                 <div class="form-area bg-white">
                     <form [formGroup]="requestQuoteData">
-                        <!-- Inquiry Type -->
+                       
                         <div class="row inq-typ mb-2">
-                            <!-- <label for="" class="inq-label mb-4">Type of inquiry</label> -->
+                           
                             <div>
                                 <mat-form-field appearance="outline" class="w-100">
                                     <mat-label>Select your request type</mat-label>
@@ -21,17 +21,11 @@
                                             [value]="req.id">
                                             {{req.contentDetail}}
                                         </mat-option>
-                                        <!-- <mat-option value="option">Option -1</mat-option>
-                                      <mat-option value="option">Option -2</mat-option>
-                                      <mat-option value="option">Option -3</mat-option>
-                                      <mat-option value="option">Option -4</mat-option> -->
                                     </mat-select>
-
                                 </mat-form-field>
-
                             </div>
                         </div>
-                        <!-- Brief Inquiry -->
+                       
                         <div class="row req-brief">
                             <mat-form-field class="example-full-width w-100" appearance="outline">
                                 <mat-label>Brief of the request</mat-label>
@@ -41,7 +35,7 @@
                                 <mat-hint align="end">{{message.value.length}} / 256</mat-hint>
                             </mat-form-field>
                         </div>
-                        <!-- Organization Name -->
+                      
                         <div class="row org-name">
                             <mat-form-field appearance="outline">
                                 <mat-label>Organization Name</mat-label>
@@ -49,7 +43,7 @@
                                     name="organization" placeholder="Type your organization name here...">
                             </mat-form-field>
                         </div>
-                        <!-- Contact person -->
+                        
                         <div class="row cont-person">
                             <mat-form-field appearance="outline">
                                 <mat-label>Contact Person</mat-label>
@@ -58,7 +52,7 @@
                                     placeholder="Who is the contact person?">
                             </mat-form-field>
                         </div>
-                        <!-- Contact country code -->
+                       
                         <div class="row cont-num">
                             <mat-form-field class="col-md-4" appearance="outline">
                                 <mat-label>Code</mat-label>
@@ -80,7 +74,7 @@
                                     name="phoneno" placeholder="Type your contact number">
                             </mat-form-field>
                         </div>
-                        <!-- Email Address -->
+                      
                         <div class="row email-sec">
                             <mat-form-field appearance="outline">
                                 <mat-label>Email Address</mat-label>
@@ -89,20 +83,20 @@
                             </mat-form-field>
                         </div>
                         <div class="row d-flex justify-content-between align-items-center btm-rw">
-                            <!-- Terms & Conditions context -->
+                            
                             <div class="col d-flex justify-content-start align-items-center terms-div">
                                 <mat-checkbox class="example-margin" formControlName="terms" name="terms">I understand
                                     and accept the <span class="terms"><a
                                             href="https://www.srilankan.com/en_uk/Corporate/legal-notice"
                                             target="_blank">Terms & Conditions</a></span></mat-checkbox>
                             </div>
-                            <!-- Submit Button -->
+                           
                             <div class="col d-flex justify-content-end align-items-center submit-btnsec">
                                 <button mat-raised-button [disabled]="requestQuoteData.invalid"
                                     (click)="getInquiryFormData(requestQuoteData.value,$event); clicked = clicked;"
                                     class="btn-primary-dark me-2" type="submit">Submit&nbsp;&nbsp;<i
                                         class="bi bi-chevron-double-right"></i></button>
-                                <!-- [disabled]="requestQuoteData.invalid" -->
+                               
                             </div>
                         </div>
                     </form>
