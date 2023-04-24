@@ -1289,18 +1289,6 @@ export class RequestQuoteComponent implements OnInit {
       )
     );
 
-
-
-
-
-
-
-
-
-
-
-
-
   }
 
   private _filterCountries(value: string): CountryCodes[] {
@@ -1340,7 +1328,7 @@ export class RequestQuoteComponent implements OnInit {
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
       requestType:new FormControl(''),
-      requestBrief: new FormControl(storedValue),
+      requestBrief: new FormControl(''),
       organization: this.organization,
       contactPerson: this.contactPerson,
       phoneno: this.phoneno,
@@ -1352,9 +1340,6 @@ export class RequestQuoteComponent implements OnInit {
 
     this.requestQuoteData.get('requestType')?.setValue('2')
 
-  
-
-   
   }
 
   onSubmit() {
