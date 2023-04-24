@@ -1366,7 +1366,7 @@ export class RequestQuoteComponent implements OnInit {
         ?.setValue(result[10]['contentDetail']);
       if (localStorage.getItem('option')) {
         var storageValue = localStorage.getItem('option');
-        localStorage.removeItem('option');
+        // localStorage.removeItem('option');
         for (let eachResult of result) {
           if (eachResult['contentDetail'] == storageValue) {
             console.log('available');

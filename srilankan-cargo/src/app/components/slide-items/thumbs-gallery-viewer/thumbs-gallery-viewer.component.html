@@ -39,9 +39,10 @@
                     class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
         <div *ngIf="thumbRedirectType==true" class="button-section {{thumbGalleryData.button_visibility}}">
-            <a (click)="redirectTo(thumbGalleryData.thumb_btn_one_redirectLink)" class="me-4"
+            <a class="me-4" (click)="redirectTo(thumbGalleryData.thumb_btn_two_redirectLink,thumbGalleryData.thumb_title)" mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
+            <a (click)="redirectTo(thumbGalleryData.thumb_btn_one_redirectLink,thumbGalleryData.thumb_title)" 
                 mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</a>
-            <a (click)="redirectTo(thumbGalleryData.thumb_btn_two_redirectLink)" mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
+            
         </div>
     </div>
 </div>
