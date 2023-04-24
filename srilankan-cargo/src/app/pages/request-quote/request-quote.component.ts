@@ -1268,12 +1268,12 @@ export class RequestQuoteComponent implements OnInit {
     },
   ];
   requestTypes = [
-    { id : '1', reqName: 'General Cargo'},
-    { id : '2', reqName: 'Dangerous Goods'},
-    { id : '3', reqName: 'Live Animals'},
-    { id : '4', reqName: 'Perishables'},
-    { id : '4', reqName: 'Valuables'},
-    { id : '4', reqName: 'Vulnerables'},
+    { id : '1', contentDetail: 'General Cargo'},
+    { id : '2', contentDetail: 'Dangerous Goods'},
+    { id : '3', contentDetail: 'Live Animals'},
+    { id : '4', contentDetail: 'Perishables'},
+    { id : '4', contentDetail: 'Valuables'},
+    { id : '4', contentDetail: 'Vulnerables'},
   ];
   formBuilder: any;
 
@@ -1328,7 +1328,10 @@ export class RequestQuoteComponent implements OnInit {
   output: any = '';
   checkedAOG: any = '';
   checkedGen: any = '';
-
+  data: any = {
+    "id": 0,
+    "contentDetail": "string"
+  };
   ngOnInit(): void {
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
@@ -1342,7 +1345,9 @@ export class RequestQuoteComponent implements OnInit {
       terms:new FormControl(false,[Validators.requiredTrue])
       //'agree' : this.agree
     });
-
+    this.contentServices.getRequestTypes(this.data).subscribe((result) => {
+      this.requestTypes = result;
+    });
   }
 
 

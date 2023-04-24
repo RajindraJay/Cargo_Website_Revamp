@@ -17,8 +17,9 @@
                                     <mat-label>Select your request type</mat-label>
                                     <mat-select formControlName="requestType" name="requestType"
                                         [errorStateMatcher]="matcher" (change)="selected($event)">
-                                        <mat-option *ngFor="let req of requestTypes" [value]="req.id">
-                                            {{req.reqName}}
+                                        <mat-option *ngFor="let req of requestTypes" 
+                                            [value]="req.id">
+                                            {{req.contentDetail}}
                                         </mat-option>
                                         <!-- <mat-option value="option">Option -1</mat-option>
                                       <mat-option value="option">Option -2</mat-option>

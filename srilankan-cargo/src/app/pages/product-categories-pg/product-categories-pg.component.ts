@@ -109,7 +109,7 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_btn_two_icon_visibility:'',
-        thumb_content:'<p>Our team of experts world wide is fully-equipped, end-to-end, to ensure that your perishables, including fish, meat, dairy, fruit, vegetables and more, arrive in the freshest form.&nbsp;<br></p>',
+        thumb_content:'<p>Our team of experts worldwide is fully-equipped, end-to-end, to ensure that your perishables, including fish, meat, dairy, fruit, vegetables and more, arrive in the freshest form.&nbsp;<br></p>',
       },
       {
         id: '1',

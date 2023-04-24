@@ -105,7 +105,7 @@ export class FacilitiesComponent implements OnInit {
         fax_visibility:'',
         email:['slcdgc@slt.lk'],
         email_visibility:'',
-        web:['www.customs.gov.lk'],
+        web:['https://www.customs.gov.lk'],
         web_visibility:'',
       },
       {
@@ -117,7 +117,7 @@ export class FacilitiesComponent implements OnInit {
         fax_visibility:'',
         email:['npqs@doa.gov.lk'],
         email_visibility:'',
-        web:['www.agridept.gov.lk'],
+        web:['http://www.agridept.gov.lk'],
         web_visibility:'',
       },
       {
@@ -129,7 +129,7 @@ export class FacilitiesComponent implements OnInit {
         fax_visibility:'',
         email:[''],
         email_visibility:'d-none',
-        web:['www.daph.gov.lk'],
+        web:['http://www.daph.gov.lk'],
         web_visibility:'',
       },
 
