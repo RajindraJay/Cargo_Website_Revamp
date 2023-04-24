@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 import {
   FormControl,
@@ -1254,12 +1254,9 @@ export class RequestQuoteComponent implements OnInit {
     },
   ];
   requestTypes = [
-    { id : '1', contentDetail: 'General Cargo'},
-    { id : '2', contentDetail: 'Dangerous Goods'},
-    { id : '3', contentDetail: 'Live Animals'},
-    { id : '4', contentDetail: 'Perishables'},
-    { id : '4', contentDetail: 'Valuables'},
-    { id : '4', contentDetail: 'Vulnerables'},
+    { id: '1', contentDetail: 'General Cargo' },
+    { id: '2', contentDetail: 'Dangerous Goods' },
+    { id: '3', contentDetail: 'Live Animals' },
   ];
 
   /**------form related stuff-------- */
@@ -1281,14 +1278,16 @@ export class RequestQuoteComponent implements OnInit {
   filteredCountryCodes: Observable<CountryCodes[]> | undefined;
   matcher = new MyErrorStateMatcher();
 
-  constructor(private contentServices: ContentServices) {
+  constructor(
+    private contentServices: ContentServices,
+    private cdRef: ChangeDetectorRef
+  ) {
     this.filteredCountryCodes = this.countycode.valueChanges.pipe(
       startWith(''),
       map((country) =>
         country ? this._filterCountries(country) : this.countries.slice()
       )
     );
-
   }
 
   private _filterCountries(value: string): CountryCodes[] {
@@ -1318,18 +1317,18 @@ export class RequestQuoteComponent implements OnInit {
   checkedAOG: any = '';
   checkedGen: any = '';
   data: any = {
-    "id": 0,
-    "contentDetail": "string"
+    id: 0,
+    contentDetail: 'string',
   };
+
+  requestTypes$!: Observable<any>;
   ngOnInit(): void {
+    const storedValue = localStorage.getItem('option');
+    console.log(storedValue);
 
-
-    const storedValue=localStorage.getItem('option');
-    console.log(storedValue)
-    
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
-      requestType:new FormControl(''),
+      requestType: new FormControl(''),
       requestBrief: new FormControl(''),
       organization: this.organization,
       contactPerson: this.contactPerson,
@@ -1339,14 +1338,47 @@ export class RequestQuoteComponent implements OnInit {
       terms: new FormControl(false, [Validators.requiredTrue]),
       //'agree' : this.agree
     });
-    this.contentServices.getRequestTypes(this.data).subscribe((result) => {
+    // this.contentServices.getRequestTypes(this.data).subscribe((result) => {
+    //   this.requestTypes = result;
+
+    // });
+
+    //this.requestQuoteData.get('requestType')?.setValue('2')
+
+    this.requestTypes$ = this.contentServices.getRequestTypes(this.data);
+    this.requestTypes$.subscribe((result) => {
       this.requestTypes = result;
     });
+
+    this.getAPIResult();
   }
 
   onSubmit() {
     if (this.requestQuoteData.valid) {
       //submit form
     }
+  }
+
+  getAPIResult(): void {
+    this.requestTypes$.subscribe((result) => {
+      this.requestQuoteData
+        .get('requestType')
+        ?.setValue(result[10]['contentDetail']);
+      if (localStorage.getItem('option')) {
+        var storageValue = localStorage.getItem('option');
+        localStorage.removeItem('option');
+        for (let eachResult of result) {
+          if (eachResult['contentDetail'] == storageValue) {
+            console.log('available');
+            // this.requestQuoteData.get('requestBrief')?.setValue(eachResult['id'])
+            this.requestQuoteData
+              .get('requestType')
+              ?.setValue(eachResult['id']);
+          }
+        }
+      } else {
+        this.requestQuoteData.get('requestBrief')?.setValue('');
+      }
+    });
   }
 }
