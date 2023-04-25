@@ -20,6 +20,18 @@ $dark-blue:#153D8A;
 }
 
 
+.button-section {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 2rem;
+  button,a {
+    background-color: $light-blue;
+    color: white;
+    font-weight: 400;
+  }
+}
+
+
 
 
 

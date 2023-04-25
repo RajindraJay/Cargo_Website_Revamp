@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
+import { Router } from '@angular/router';
 @Component({
   selector: 'app-cargo-center',
   templateUrl: './cargo-center.component.html',
@@ -587,7 +588,7 @@ export class CargoCenterComponent implements OnInit {
     }, 50); // Change this delay to a value that works for your use case
   }
 
-  constructor(private contentServices: ContentServices,config: NgbModalConfig) {
+  constructor(private contentServices: ContentServices,config: NgbModalConfig,private router:Router) {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
     config.backdrop = 'static';
     config.keyboard = false;
@@ -608,6 +609,20 @@ export class CargoCenterComponent implements OnInit {
       //});
     });
     setTimeout(() => this.pdfView = true, 10);
+  }
+
+
+
+
+  redirectTo(url:string,optionName:string){
+   
+    if(url.includes("http")){
+      window.open(url,"_blank")
+    }else{
+      console.log(optionName)
+      localStorage.setItem('option',optionName);
+      this.router.navigate([url])
+    }
   }
 
 }
