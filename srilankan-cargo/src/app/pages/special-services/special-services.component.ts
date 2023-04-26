@@ -28,7 +28,7 @@ export class SpecialServicesComponent implements OnInit {
       id: '1',
       thumb_view_type:"",
       thumb_btn_redirect:"on",
-      thumb_title: 'Bag IT Services',
+      thumb_title: 'Bag It Services',
       thumb_images_visibility:'',
       thumb_images: [
         'assets/images/product-categories-page/product-1.jpg',

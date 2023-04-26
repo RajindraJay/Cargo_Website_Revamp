@@ -98,7 +98,7 @@ export class FacilitiesComponent implements OnInit {
       },
       {
         id:"1",
-        label:"SriLanka Customs",
+        label:"Sri Lanka Customs",
         tel:['+94(0) 112252812','(DC Cargo 0800-1700HRS)','','+94(0) 112253150','(24HRS Operation)'],
         tel_visibility:'',
         fax:['+94(0) 112252812'],
@@ -110,7 +110,7 @@ export class FacilitiesComponent implements OnInit {
       },
       {
         id:"1",
-        label:"Dept. Of Agriculture Of Srilanka",
+        label:"Dept. Of Agriculture Of Sri Lanka",
         tel:['+94(0) 112252575'],
         tel_visibility:'',
         fax:['+94(0) 112252575'],
@@ -122,7 +122,7 @@ export class FacilitiesComponent implements OnInit {
       },
       {
         id:"1",
-        label:"Dept. Of Animal Production & Health Of Srilanka",
+        label:"Dept. Of Animal Production & Health Of Sri Lanka",
         tel:['+94(0) 11 2263958'],
         tel_visibility:'',
         fax:['011 2253430','+94(0) 812388189 / 812388462','(Peradeniya)','','+94(0) 812389342 / 812388619'],

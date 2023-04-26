@@ -65,7 +65,7 @@ export class ChargesComponent implements OnInit {
      },
      {
       id:"1",
-      tab_label:"Transsipment Charges",
+      tab_label:"Transshipment Charges",
       pdf_visibility:"d-none",
       pdf_url:"",
       content:""
