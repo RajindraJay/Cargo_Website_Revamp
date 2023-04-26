@@ -35,7 +35,7 @@ export class MasterPageComponent implements OnInit {
           subNavLink:"/about-us/our-network"
         },
         {
-          subNavName:"Flight schedule",
+          subNavName:"Flight Schedule",
           subNavLink:"/about-us/flight-schedule"
         },
         {
@@ -75,7 +75,7 @@ export class MasterPageComponent implements OnInit {
           subNavName:"Request A Quote",
           subNavLink:"/products/request-quote"
         },
-       
+
       ],
     },
     {
@@ -105,7 +105,7 @@ export class MasterPageComponent implements OnInit {
           subNavName:"Statistics",
           subNavLink:"/ground-handling/statistics"
         },
-       
+
       ],
     },
     {
@@ -129,7 +129,7 @@ export class MasterPageComponent implements OnInit {
         }
       ],
     },
-   
+
    ]
 
 subNavLink = [{
