@@ -31,7 +31,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -63,7 +63,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -87,7 +87,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -114,7 +114,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -133,7 +133,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -154,7 +154,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -208,7 +208,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_images: [
 
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -568,7 +568,7 @@ export class CargoCenterComponent implements OnInit {
         '  <li>Customer must use Real Time payment option for on time update in banking portal.</li><br>\n' +
         '  <li>Customer should forward the online transfer advice (e- mail) to Customer Support Unit (CSU).</li></ol><br>\n' +
         '\n' +
-        '<h5 style="text-align: left;">Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play store as well.</h5>\n' +
+        '<h5 style="text-align: left;"><b>Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play store as well.</b></h5>\n' +
         '<p style="text-align: left;">Please use our mobile app and now you will be able to check your flight schedule, flight status, loadability and get the storage and other chargers before using the e-payment.</p>\n' +
         '<p style="text-align: left;">Ex. 100kg of Temperature sensitive cargo arrived on 19th Jul 2021</p>',
     },
