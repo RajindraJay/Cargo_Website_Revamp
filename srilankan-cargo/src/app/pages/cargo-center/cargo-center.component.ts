@@ -611,10 +611,19 @@ settings = {
       this.cargoCenterBanner = JSON.parse(result[0].subComponent);
       this.cargoCenterTab_one = JSON.parse(result[1].subComponent);
       this.cargoCenterTab_two = JSON.parse(result[2].subComponent);
+
+      this.cargoCenterTab_one.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
+
+      this.cargoCenterTab_two.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
       //this.cargoCenterTab_one.forEach(ele => {
        // ele.thumb_images=ele.thumb_images.toString().split(',')
       //});
     });
+    console.log(this.cargoCenterTab_one)
     setTimeout(() => this.pdfView = true, 10);
   }
 
