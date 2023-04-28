@@ -29,7 +29,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Exports',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -61,7 +61,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Regular Approvals',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -85,7 +85,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Special Handling Cargo',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -112,7 +112,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'e-AWB',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -131,7 +131,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Packing',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -152,7 +152,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -206,7 +206,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Charges',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -235,7 +235,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Imports',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -274,7 +274,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Required Documents',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -298,7 +298,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Contact Details',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -386,7 +386,7 @@ export class CargoCenterComponent implements OnInit {
       pdf_visibility:"",
       pdf_link:"/assets/pdf/cargo-center/WH-CHARGES-STRUCTURE.pdf",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -459,7 +459,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Transfer / Transit Cargo',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -495,7 +495,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Cargo Claim Procedure',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -531,7 +531,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Online Payments',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
