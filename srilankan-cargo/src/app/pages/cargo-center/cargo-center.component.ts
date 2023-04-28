@@ -3,12 +3,19 @@ import { ContentServices } from 'src/content.service';
 import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 import { Router } from '@angular/router';
+import lgZoom from 'lightgallery/plugins/zoom';
 @Component({
   selector: 'app-cargo-center',
   templateUrl: './cargo-center.component.html',
   styleUrls: ['./cargo-center.component.scss']
 })
 export class CargoCenterComponent implements OnInit {
+/**-------light gallery settings----- */
+settings = {
+  counter: false,
+  plugins: [lgZoom]
+};
+
      /*-----Main Banner-----------*/
      cargoCenterBanner = [
       {
@@ -235,7 +242,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Imports',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/product-3.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
