@@ -26,12 +26,14 @@ export class SpecialServicesComponent implements OnInit {
   specialServicesData=[
     {
       id: '1',
-      thumb_view_type:"",
+      thumb_view_type:"slider",
       thumb_btn_redirect:"on",
       thumb_title: 'Bag It Services',
       thumb_images_visibility:'',
       thumb_images: [
-        'assets/images/product-categories-page/product-1.jpg',
+        'assets/images/special-services-page/product-1.jpg',
+        'assets/images/special-services-page/product-2.jpg',
+        'assets/images/special-services-page/product-3.jpg',
       ],
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_visibility:'',
@@ -47,12 +49,14 @@ export class SpecialServicesComponent implements OnInit {
     },
     {
       id: '1',
-      thumb_view_type:"",
+      thumb_view_type:"slider",
       thumb_btn_redirect:"on",
       thumb_title: 'UL-Express (ULX)',
       thumb_images_visibility:'',
       thumb_images: [
-        'assets/images/product-categories-page/product-2.jpg',
+        'assets/images/special-services-page/product-1.jpg',
+        'assets/images/special-services-page/product-2.jpg',
+        'assets/images/special-services-page/product-3.jpg',
       ],
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_visibility:'',
@@ -68,12 +72,14 @@ export class SpecialServicesComponent implements OnInit {
     },
     {
       id: '1',
-      thumb_view_type:"",
+      thumb_view_type:"slider",
       thumb_btn_redirect:"on",
       thumb_title: 'Charter Flights',
       thumb_images_visibility:'',
       thumb_images: [
-        'assets/images/product-categories-page/product-3.jpg',
+        'assets/images/special-services-page/product-1.jpg',
+        'assets/images/special-services-page/product-2.jpg',
+        'assets/images/special-services-page/product-3.jpg',
       ],
       thumb_btn_one_label:'Book Now',
       thumb_btn_one_visibility:'',
