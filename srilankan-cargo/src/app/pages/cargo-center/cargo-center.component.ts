@@ -406,7 +406,7 @@ settings = {
       thumb_content:'<br><br><h4><b>Delivery timing of special cargo</b></h4>\n' +
         '<br>\n' +
         '\n' +
-        '<table class="table table-bordered">\n' +
+        '<table style="color:#7E7E7E !important" class="table table-bordered">\n' +
         '  <tbody>\n' +
         '    <tr><td style="text-align: center; "><b>Type of commodity</b></td>\n' +
         '      <td style="text-align: center; "><b>Documents to be ready (ATA+mnts)</b></td>\n' +
