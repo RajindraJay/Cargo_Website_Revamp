@@ -10,7 +10,7 @@
 </div>
 <!-- Cargo Charges Tab section -->
 <div class="container mb-4">
-    <mat-tab-group [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
+    <mat-tab-group #tabGroup [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
         <mat-tab *ngFor="let item of cargoCharges_Tab">
             <ng-template mat-tab-label >
                 {{item.tab_label}}
