@@ -210,9 +210,9 @@ export class AboutSrilankanCargoComponent implements OnInit {
   /*------Environment site srilankan-----*/
   environmentSiteData = [
     {
-      bottom_banner_header: 'The Logical Gateway In Asia',
+      bottom_banner_header: 'Planet Friendly SriLankan',
       bottom_banner_desc:
-        'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network',
+        'As the National Carrier of a country that thrives on tourism, we have dedicated ourselves to steer sustainable initiatives, fulfil national obligations and sensitize the community, thereby becoming an inspiration for others to follow.',
       bottom_banner_image: 'assets/images/about-srilankan-cargo/planet-friendly-srilankan/img-1.png',
       bottom_banner_btnTxt:'Find out more',
       bottom_banner_btnURL:'https://www.srilankan.com/environment/'
