@@ -22,12 +22,12 @@
                   <ngx-extended-pdf-viewer
                     *ngIf="item === activePdfFile && pdfView"
                     [src]="item.pdf_url"
-                    [showHandToolButton]="true"
+                    [showHandToolButton]="false"
                     [showPresentationModeButton]="true"
                     [showDownloadButton]="false"
                     zoom="100%"
                     [useBrowserLocale]="true"
-                    class="pdf-statistics {{item.pdf_visibility}}"
+                    class="pdf-statistics"
                   >
                   </ngx-extended-pdf-viewer>
                 </div>

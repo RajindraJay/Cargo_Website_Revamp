@@ -127,11 +127,9 @@ export class ChargesComponent implements AfterViewInit {
 
 
     this.onTabChange({index:0})
-    setTimeout(() => (this.pdfView = true), 10);
+    setTimeout(() => (this.pdfView = true), 50);
 
-
-
-    
+   
   }
 
 
