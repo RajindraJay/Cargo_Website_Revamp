@@ -14,8 +14,10 @@
   <div class="row">
     <div style="height:80vh" class="col-md-12 pdf-viewer-section mb-4">
       <ngx-extended-pdf-viewer [src]="gsaAdData[0].gsaAdertisements" [showHandToolButton]="true" [showPresentationModeButton]="true"
-        style="height: 100%;" [showDownloadButton]="false" [showDrawEditor]="false" zoom="page-fit"
-        [sidebarVisible]="true" disableHistory="true" class="pdf-gsa-advertisements" *ngIf="pdfView">
+        style="height: 100%;" 
+        [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="page-fit"
+              [useBrowserLocale]="true"  [showDrawEditor]="false" [showOpenFileButton]="false"
+              [showTextEditor]="false" [showRotateButton]="false" disableHistory="true" class="pdf-gsa-advertisements" *ngIf="pdfView">
       </ngx-extended-pdf-viewer>
     </div>
   </div>
