@@ -97,12 +97,12 @@ export class ChargesComponent implements OnInit {
 
   activePdfFile=this.cargoCharges_Tab[0]
   onTabChange(event: any) {
-    setTimeout(() => {
-      if(this.activePdfFile!=this.cargoCharges_Tab[event.index]){
-        this.activePdfFile = this.cargoCharges_Tab[event.index];
-      }
+    // setTimeout(() => {
+    //   if(this.activePdfFile!=this.cargoCharges_Tab[event.index]){
+    //     this.activePdfFile = this.cargoCharges_Tab[event.index];
+    //   }
 
-    }, 50); // Change this delay to a value that works for your use case
+    // }, 50); // Change this delay to a value that works for your use case
   }
 
 
