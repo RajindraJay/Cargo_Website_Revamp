@@ -121,14 +121,15 @@ export class ChargesComponent implements AfterViewInit {
     this.contentServices.getAllComponents(this.data).subscribe((result) => {
       this.cargoCharges_Tab = JSON.parse(result[0].subComponent);
       this.onTabChange({index:0})
+      setTimeout(() => (this.pdfView = true), 50);
       this.chargesBanner = JSON.parse(result[1].subComponent);
     },
    
     );
 
 
-    this.onTabChange({index:0})
-    setTimeout(() => (this.pdfView = true), 50);
+    // this.onTabChange({index:0})
+    // setTimeout(() => (this.pdfView = true), 50);
 
    
   }
@@ -140,6 +141,6 @@ export class ChargesComponent implements AfterViewInit {
       if (this.activePdfFile != this.cargoCharges_Tab[event.index]) {
         this.activePdfFile = this.cargoCharges_Tab[event.index];
       }
-    }, 50); // Change this delay to a value that works for your use case
+    }, 150); // Change this delay to a value that works for your use case
   }
 }
