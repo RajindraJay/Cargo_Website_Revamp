@@ -10,7 +10,7 @@
 </div>
 <!-- Cargo Charges Tab section -->
 <div class="container mb-4">
-    <mat-tab-group [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
+    <mat-tab-group #tabGroup [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
         <mat-tab *ngFor="let item of cargoCharges_Tab">
             <ng-template mat-tab-label >
                 {{item.tab_label}}
@@ -22,14 +22,12 @@
                   <ngx-extended-pdf-viewer
                     *ngIf="item === activePdfFile && pdfView"
                     [src]="item.pdf_url"
-                    [showHandToolButton]="true"
+                    [showHandToolButton]="false"
                     [showPresentationModeButton]="true"
                     [showDownloadButton]="false"
-                    zoom="page-width"
+                    zoom="100%"
                     [useBrowserLocale]="true"
-                    class="pdf-statistics {{item.pdf_visibility}}"
-
-
+                    class="pdf-statistics"
                   >
                   </ngx-extended-pdf-viewer>
                 </div>
@@ -39,6 +37,5 @@
                 <div class="mt-2" [innerHTML]="item.content"></div>
             </div>
         </mat-tab>
-
     </mat-tab-group>
 </div>

@@ -2,12 +2,20 @@ import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
+import { Router } from '@angular/router';
+import lgZoom from 'lightgallery/plugins/zoom';
 @Component({
   selector: 'app-cargo-center',
   templateUrl: './cargo-center.component.html',
   styleUrls: ['./cargo-center.component.scss']
 })
 export class CargoCenterComponent implements OnInit {
+/**-------light gallery settings----- */
+settings = {
+  counter: false,
+  plugins: [lgZoom]
+};
+
      /*-----Main Banner-----------*/
      cargoCenterBanner = [
       {
@@ -28,7 +36,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Exports',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -47,7 +55,7 @@ export class CargoCenterComponent implements OnInit {
           '\n' +
           '\t\t<ul><li style="margin-left: 50px;">AWB number</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Shipper’s/agent’s name</li></ul>\n' +
-          '\t\t<ul><li style="margin-left: 50px;">Shipper’s/agents contact number</li></ul>\n' +
+          "\t\t<ul><li style='margin-left: 50px;'>Shipper’s/agent's contact number</li></ul>\n" +
           '\t\t<ul><li style="margin-left: 50px;">Number of pieces and weight</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Dimension and volume of the package/s</li></ul>\n' +
           '\t\t<ul><li style="margin-left: 50px;">Flight information (flight no/date, final destination, transfer point etc.)</li></ul>\n' +
@@ -60,9 +68,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Regular Approvals',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -84,9 +92,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Special Handling Cargo',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -111,9 +119,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'e-AWB',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -130,9 +138,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Packing',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -151,9 +159,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -205,9 +213,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Charges',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
-        button_visibility:'d-none',
+        button_visibility:'',
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_resources:'',
         thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -215,9 +223,9 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
-        thumb_content:'<ul><li><b>Delay Handling charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
+        thumb_content:'<ul><li><b>Delay Handling Charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
           '<ul><li><b>Express Handling Charges (EHS)</b> - 15% of the weight charge applicable only courier shipments.</li></ul>\n' +
-          '<ul><li><b>Security screening charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
+          '<ul><li><b>Security Screening Charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
       }
     ]
 
@@ -234,7 +242,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Imports',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-3.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -273,7 +281,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Required Documents',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -297,7 +305,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Contact Details',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -385,7 +393,7 @@ export class CargoCenterComponent implements OnInit {
       pdf_visibility:"",
       pdf_link:"/assets/pdf/cargo-center/WH-CHARGES-STRUCTURE.pdf",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -398,7 +406,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_content:'<br><br><h4><b>Delivery timing of special cargo</b></h4>\n' +
         '<br>\n' +
         '\n' +
-        '<table class="table table-bordered">\n' +
+        '<table style="color:#7E7E7E !important" class="table table-bordered">\n' +
         '  <tbody>\n' +
         '    <tr><td style="text-align: center; "><b>Type of commodity</b></td>\n' +
         '      <td style="text-align: center; "><b>Documents to be ready (ATA+mnts)</b></td>\n' +
@@ -458,7 +466,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Transfer / Transit Cargo',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -494,7 +502,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Cargo Claim Procedure',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -506,7 +514,8 @@ export class CargoCenterComponent implements OnInit {
       thumb_btn_two_icon:'',
       thumb_content:'<p>Financial compensation being asked by a customer for mishandling that occurred during contract of carriage resulting in delay, damage and /or loss to the items carried as given on the AWB.</p>\n' +
         '<p>The liability of the carrier in respect of loss of, damage or delay to cargo, the applicable convention (Montreal or Warsaw) may be applied.</p><br>\n' +
-        '<p><b>Following documents must be forwarded to Senior Manager Cargo Revenue Management to process SriLankan cargo related claims by the claimant</b>.Claim letter.</p>\n' +
+        '<p><b>Following documents must be forwarded to Senior Manager Cargo Revenue Management to process SriLankan cargo related claims by the claimant</b>.</p>\n' +
+        '\t<ul><li>Claim letter.</li></ul>\n' +
         '\t<ul><li>Copy of the AWB.</li></ul>\n' +
         '\t<ul><li>Invoice copies relevant to cargo</li></ul>\n' +
         '\t<ul><li>Copy of packing list.</li></ul>\n' +
@@ -529,7 +538,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Online Payments',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -566,7 +575,7 @@ export class CargoCenterComponent implements OnInit {
         '  <li>Customer must use Real Time payment option for on time update in banking portal.</li><br>\n' +
         '  <li>Customer should forward the online transfer advice (e- mail) to Customer Support Unit (CSU).</li></ol><br>\n' +
         '\n' +
-        '<h5 style="text-align: left;">Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play store as well.</h5>\n' +
+        '<h5 style="text-align: left;"><b>Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play store as well.</b></h5>\n' +
         '<p style="text-align: left;">Please use our mobile app and now you will be able to check your flight schedule, flight status, loadability and get the storage and other chargers before using the e-payment.</p>\n' +
         '<p style="text-align: left;">Ex. 100kg of Temperature sensitive cargo arrived on 19th Jul 2021</p>',
     },
@@ -586,7 +595,7 @@ export class CargoCenterComponent implements OnInit {
     }, 50); // Change this delay to a value that works for your use case
   }
 
-  constructor(private contentServices: ContentServices,config: NgbModalConfig) {
+  constructor(private contentServices: ContentServices,config: NgbModalConfig,private router:Router) {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
     config.backdrop = 'static';
     config.keyboard = false;
@@ -602,11 +611,34 @@ export class CargoCenterComponent implements OnInit {
       this.cargoCenterBanner = JSON.parse(result[0].subComponent);
       this.cargoCenterTab_one = JSON.parse(result[1].subComponent);
       this.cargoCenterTab_two = JSON.parse(result[2].subComponent);
+
+      this.cargoCenterTab_one.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
+
+      this.cargoCenterTab_two.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
       //this.cargoCenterTab_one.forEach(ele => {
        // ele.thumb_images=ele.thumb_images.toString().split(',')
       //});
     });
+    console.log(this.cargoCenterTab_one)
     setTimeout(() => this.pdfView = true, 10);
+  }
+
+
+
+
+  redirectTo(url:string,optionName:string){
+   
+    if(url.includes("http")){
+      window.open(url,"_blank")
+    }else{
+      console.log(optionName)
+      localStorage.setItem('option',optionName);
+      this.router.navigate([url])
+    }
   }
 
 }

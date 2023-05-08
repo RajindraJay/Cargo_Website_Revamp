@@ -43,7 +43,7 @@ export class OurNetworkPgComponent implements OnInit {
   /*-----content dataset images---*/
   contentImages = [
     {
-      image_title: 'Air Network',
+      image_title: 'UL Network',
       image_url: 'assets/images/our-network/net-1.jpg'
     },
     {

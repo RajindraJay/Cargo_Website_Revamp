@@ -100,7 +100,7 @@ export class HomeComponent implements OnInit {
     on:{
       slideChange:()=>{
         //console.log("slide changed");
-        $.getScript('../assets/scripts/mainCaroselAnimation.js');
+        //$.getScript('../assets/scripts/mainCaroselAnimation.js');
       }
     }
   };
@@ -440,7 +440,7 @@ export class HomeComponent implements OnInit {
   }
  
   ngAfterViewInit() {
-    $.getScript('../assets/scripts/commonScript.js');
+    //$.getScript('../assets/scripts/commonScript.js');
    
    
   }

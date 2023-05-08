@@ -20,7 +20,7 @@ export class ProductCategoriesPgComponent implements OnInit {
         id: '1',
         banner_heading: 'Product Categories',
         banner_desc:
-          '<p>SriLankan cargo has the most economical global distribution cargo service for general freight. This service is available on all SriLankan Airlines flights. Registered users can make reservations online. If you are not already registered, you may register online or contact one of the SriLankan Cargo offices for further details.<br></p>',
+          '<p>SriLankan Cargo team of experts, advanced equipment, and storage facilities allow us to handle any type of cargo quickly, reliably and safely<br></p>',
         banner_image: 'assets/images/product-categories-page/product-banner.jpg',
       },
     ];
@@ -29,12 +29,14 @@ export class ProductCategoriesPgComponent implements OnInit {
     productCategoryData=[
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'General Freight',
         thumb_images_visibility:'',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -50,12 +52,14 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Dangerous Goods',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -71,11 +75,13 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Live Animals',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
           'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
@@ -92,12 +98,14 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Perishables ',
         thumb_images_visibility:'',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -109,16 +117,19 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
         thumb_btn_two_icon_visibility:'',
-        thumb_content:'<p>Our team of experts world wide is fully-equipped, end-to-end, to ensure that your perishables, including fish, meat, dairy, fruit, vegetables and more, arrive in the freshest form.&nbsp;<br></p>',
+        thumb_content:'<p>Our team of experts worldwide is fully-equipped, end-to-end, to ensure that your perishables, including fish, meat, dairy, fruit, vegetables and more, arrive in the freshest form.&nbsp;<br></p>',
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Valuables',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-3.jpg',
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
+         
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -134,11 +145,13 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Vulnerables ',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',

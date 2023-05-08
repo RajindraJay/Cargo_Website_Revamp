@@ -20,6 +20,26 @@ $dark-blue:#153D8A;
 }
 
 
+.button-section {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 2rem;
+  button,a {
+    background-color: $light-blue;
+    color: white;
+    font-weight: 400;
+  }
+}
+
+.single-image-section{
+  width:500px;
+  margin-bottom: 1rem;
+    img{
+      border-radius: 15px;
+    }
+}
+
+
 
 
 

@@ -10,7 +10,7 @@
                         <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
                         <h3 class="contact-type small">Telephone</h3>
                         <div  class="d-flex flex-column align-items-center">
-                            <p *ngFor="let teleNum of facility.tel">{{teleNum}}</p>
+                            <p *ngFor="let teleNum of facility.tel"><a href="tel:{{teleNum}}">{{teleNum}}</a></p>
 
                         </div>
                     </div>
@@ -18,7 +18,7 @@
                         <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>
                         <h3 class="contact-type small">Email</h3>
                         <div class="d-flex flex-column align-items-center">
-                            <p *ngFor="let emailAdd of facility.email">{{emailAdd}}</p>
+                            <p *ngFor="let emailAdd of facility.email"><a href="mailto:{{emailAdd}}">{{emailAdd}}</a></p>
                            
                         </div>
                     </div>
@@ -28,14 +28,14 @@
                         <div class="p-2"><i class="fas fa-fax fa-2x"></i></div>
                         <h3 class="contact-type small">Fax</h3>
                         <div class="d-flex flex-column align-items-center">
-                            <p *ngFor="let faxNum of facility.fax">{{faxNum}}</p>
+                            <p *ngFor="let faxNum of facility.fax"><a href="tel:{{faxNum}}">{{faxNum}}</a></p>
                         </div>
                     </div>
                     <div class="col-md-5 m-1 p-3 contact-box col-website d-flex flex-column align-items-center {{facility.web_visibility}}">
                         <div class="p-2"><i class="fas fa-globe-asia fa-2x"></i></div>
                         <h3 class="contact-type small">Website</h3>
                         <div class="d-flex flex-column align-items-center">
-                            <p *ngFor="let webAdd of facility.web">{{webAdd}}</p>
+                            <p *ngFor="let webAdd of facility.web"><a href="{{webAdd}}" target="_blank">{{webAdd}}</a></p>
                         </div>
                     </div>
                 </div>

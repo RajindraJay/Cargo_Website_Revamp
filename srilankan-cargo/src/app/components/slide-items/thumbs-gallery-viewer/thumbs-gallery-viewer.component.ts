@@ -89,11 +89,13 @@ export class ThumbsGalleryViewerComponent implements OnInit {
   }
 
 
-  redirectTo(url:string){
-    console.log(url)
+  redirectTo(url:string,optionName:string){
+   
     if(url.includes("http")){
       window.open(url,"_blank")
     }else{
+      console.log(optionName)
+      localStorage.setItem('option',optionName);
       this.router.navigate([url])
     }
   }

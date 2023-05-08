@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { ContentServices } from 'src/content.service';
 import {
   FormControl,
@@ -36,24 +36,10 @@ interface CountryCodes {
   styleUrls: ['./request-quote.component.scss'],
 })
 export class RequestQuoteComponent implements OnInit {
+  /**----click event button------ */
   clicked = false;
+  /**----Background image----------- */
   bg: string = 'assets/images/request-quote/request-img.jpg';
-  requestQuoteData!: FormGroup;
-  //inqType = new FormControl('');
-  requestType = new FormControl('', [Validators.required]);
-  requestBrief=new FormControl('', [Validators.required]);
-  organization = new FormControl('', [Validators.required]);
-  contactPerson = new FormControl('', [Validators.required]);
-  phoneno = new FormControl('', [Validators.required]);
-  countycode = new FormControl('', [Validators.required]);
-  email = new FormControl('', [
-    Validators.required,
-    Validators.email,
-    Validators.pattern('^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$'),
-  ]);
-  //agree = new FormControl(false, [Validators.required]);
-  filteredCountryCodes: Observable<CountryCodes[]> | undefined;
-  matcher = new MyErrorStateMatcher();
 
   countries: CountryCodes[] = [
     {
@@ -1268,16 +1254,34 @@ export class RequestQuoteComponent implements OnInit {
     },
   ];
   requestTypes = [
-    { id : '1', reqName: 'General Cargo'},
-    { id : '2', reqName: 'Dangerous Goods'},
-    { id : '3', reqName: 'Live Animals'},
-    { id : '4', reqName: 'Perishables'},
-    { id : '4', reqName: 'Valuables'},
-    { id : '4', reqName: 'Vulnerables'},
+    { id: '1', contentDetail: 'General Cargo' },
+    { id: '2', contentDetail: 'Dangerous Goods' },
+    { id: '3', contentDetail: 'Live Animals' },
   ];
-  formBuilder: any;
 
-  constructor(private contentServices: ContentServices) {
+  /**------form related stuff-------- */
+  formBuilder: any;
+  requestQuoteData!: FormGroup;
+  inqType = new FormControl('');
+  requestType = new FormControl('', [Validators.required]);
+  requestBrief = new FormControl('', [Validators.required]);
+  organization = new FormControl('', [Validators.required]);
+  contactPerson = new FormControl('', [Validators.required]);
+  phoneno = new FormControl('', [Validators.required]);
+  countycode = new FormControl('', [Validators.required]);
+  email = new FormControl('', [
+    Validators.required,
+    Validators.email,
+    Validators.pattern('^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$'),
+  ]);
+  agree = new FormControl(false, [Validators.required]);
+  filteredCountryCodes: Observable<CountryCodes[]> | undefined;
+  matcher = new MyErrorStateMatcher();
+
+  constructor(
+    private contentServices: ContentServices,
+    private cdRef: ChangeDetectorRef
+  ) {
     this.filteredCountryCodes = this.countycode.valueChanges.pipe(
       startWith(''),
       map((country) =>
@@ -1292,63 +1296,89 @@ export class RequestQuoteComponent implements OnInit {
       country.name.toLocaleLowerCase().includes(filterValue)
     );
   }
-  selected(data:any){
 
+  /**----------submit data--------- */
+  getInquiryFormData(data: any, event: any) {
+    this.clicked = !this.clicked;
+    this.contentServices.saveUserData(data).subscribe((result) => {
+      this.output = result;
+      const user_data = JSON.stringify(data);
+
+      const msg = 'Inquiry Submitted! Kindly check your email shortly.';
+      //this.toast(TYPE.SUCCESS,false,msg)
+      setTimeout(function () {
+        location.reload();
+      }, 1000 * 5);
+      this.requestQuoteData.reset();
+    });
   }
-  getInquiryFormData(data:any,event:any){
-    this.clicked=!this.clicked;
-    this.contentServices.saveUserData(data).subscribe(
-      result => {
-        this.output = result;
-        const user_data = JSON.stringify(data)
-
-    const msg = 'Inquiry Submitted! Kindly check your email shortly.'
-    //this.toast(TYPE.SUCCESS,false,msg)
-    setTimeout(
-      function(){ 
-      location.reload(); 
-      }, 1000*5);
-    this.requestQuoteData.reset()
-      }
-    )
-}
-  // Sweet Alert
-  // toast(typeIcon: any, timerProgressBar: boolean, msg : string) {
-  //   Swal.fire({
-  //     toast: true,
-  //     position: 'top',
-  //     showConfirmButton: false,
-  //     icon: typeIcon,
-  //     timerProgressBar,
-  //     timer: 5000,
-  //     title: msg
-  //   })
-  // }
 
   output: any = '';
   checkedAOG: any = '';
   checkedGen: any = '';
+  data: any = {
+    id: 0,
+    contentDetail: 'string',
+  };
 
+  requestTypes$!: Observable<any>;
   ngOnInit(): void {
+    const storedValue = localStorage.getItem('option');
+    console.log(storedValue);
+
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
-      requestType: this.requestType,
-      requestBrief:this.requestBrief,
+      requestType: new FormControl(''),
+      requestBrief: new FormControl(''),
       organization: this.organization,
       contactPerson: this.contactPerson,
       phoneno: this.phoneno,
       countycode: this.countycode,
       email: this.email,
-      terms:new FormControl(false,[Validators.requiredTrue])
+      terms: new FormControl(false, [Validators.requiredTrue]),
       //'agree' : this.agree
     });
+    // this.contentServices.getRequestTypes(this.data).subscribe((result) => {
+    //   this.requestTypes = result;
 
+    // });
+
+    //this.requestQuoteData.get('requestType')?.setValue('2')
+
+    this.requestTypes$ = this.contentServices.getRequestTypes(this.data);
+    this.requestTypes$.subscribe((result) => {
+      this.requestTypes = result;
+    });
+
+    this.getAPIResult();
   }
-
 
   onSubmit() {
     if (this.requestQuoteData.valid) {
       //submit form
     }
+  }
+
+  getAPIResult(): void {
+    this.requestTypes$.subscribe((result) => {
+      this.requestQuoteData
+        .get('requestType')
+        ?.setValue(result[10]['contentDetail']);
+      if (localStorage.getItem('option')) {
+        var storageValue = localStorage.getItem('option');
+        localStorage.removeItem('option');
+        for (let eachResult of result) {
+          if (eachResult['contentDetail'] == storageValue) {
+            console.log('available');
+            // this.requestQuoteData.get('requestBrief')?.setValue(eachResult['id'])
+            this.requestQuoteData
+              .get('requestType')
+              ?.setValue(eachResult['id']);
+          }
+        }
+      } else {
+        this.requestQuoteData.get('requestBrief')?.setValue('');
+      }
+    });
   }
 }

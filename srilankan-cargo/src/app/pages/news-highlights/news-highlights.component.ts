@@ -16,7 +16,7 @@ export class NewsHighlightsComponent implements OnInit {
         id: '1',
         banner_heading: 'News Highlights',
         banner_desc:
-          'SriLankan Airlines currently has an all-Airbus fleet of 23 modern, sophisticated aircraft which includes:Twelve A330 (long haul) eleven A320/A321 aircraft (medium haul) .',
+          '',     
         banner_image: 'assets/images/our-fleet/our-fleet-banner.jpg',
       },
     ];
