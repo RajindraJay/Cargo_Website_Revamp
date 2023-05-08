@@ -103,16 +103,8 @@ export class ChargesComponent implements AfterViewInit {
   ];
 
 
-  activePdfFile=this.cargoCharges_Tab[0]
-  onTabChange(event: any) {
-    setTimeout(() => {
-      if(this.activePdfFile!=this.cargoCharges_Tab[event.index]){
-        this.activePdfFile = this.cargoCharges_Tab[event.index];
-      }
-
-    }, 50); // Change this delay to a value that works for your use case
-  }
-
+ 
+ 
 
   constructor(private contentServices: ContentServices) {
     pdfDefaultOptions.assetsFolder = 'assets/ng-pdf-config';
@@ -128,6 +120,7 @@ export class ChargesComponent implements AfterViewInit {
   ngAfterViewInit(): void {
     this.contentServices.getAllComponents(this.data).subscribe((result) => {
       this.cargoCharges_Tab = JSON.parse(result[0].subComponent);
+      this.onTabChange({index:0})
       this.chargesBanner = JSON.parse(result[1].subComponent);
     },
    
@@ -139,7 +132,6 @@ export class ChargesComponent implements AfterViewInit {
 
    
   }
-
 
 
   onTabChange(event: any) {
