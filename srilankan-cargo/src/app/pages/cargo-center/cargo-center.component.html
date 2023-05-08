@@ -8,12 +8,13 @@
     </div>
 </div>
 <!-- Cargo Center Tab Section 1 -->
-<app-vertical-material-tab style="margin-bottom: 5rem;" [verticalTabData]="cargoCenterTab_one"></app-vertical-material-tab>
+<app-vertical-material-tab style="margin-bottom: 5rem;"
+    [verticalTabData]="cargoCenterTab_one"></app-vertical-material-tab>
 
 
 <div class="container">
     <div class="row d-flex justify-content-center align-items-center">
-        <div  class="col-6">
+        <div class="col-6">
             <hr style="border-top:2px solid ;">
         </div>
     </div>
@@ -25,44 +26,45 @@
 <div class="container mt-4">
     <mat-tab-group [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
         <mat-tab *ngFor="let item of cargoCenterTab_two">
-            <ng-template mat-tab-label >
+            <ng-template mat-tab-label>
                 {{item.thumb_title}}
             </ng-template>
             <!-- PDF Gallery------------------>
             <div class="container">
-              <div class="row">
-                <div class="col-md-12 d-flex flex-row justify-content-center">
-                    <div class="single-image-section">
-                        <!-- <img class="img-fluid"  src="assets/images/cargo-center/product-banner.jpg" alt="banner"> -->
-                        <lightgallery [settings]="settings">
-                            <a *ngFor="let eachImage of item.thumb_images" href="{{eachImage}}">
-                                <img class="img-fluid" src="{{eachImage}}" alt="" />
-                            </a>
-                        </lightgallery>
+                <div class="row">
+                    <div class="col-md-12 d-flex flex-row justify-content-center">
+                        <div class="single-image-section">
+                            <!-- <img class="img-fluid"  src="assets/images/cargo-center/product-banner.jpg" alt="banner"> -->
+                            <lightgallery [settings]="settings">
+                                <a *ngFor="let eachImage of item.thumb_images" href="{{eachImage}}">
+                                    <img class="img-fluid" src="{{eachImage}}" alt="" />
+                                </a>
+                            </lightgallery>
+                        </div>
+
                     </div>
-                    
+                    <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
+                        <ngx-extended-pdf-viewer *ngIf="item === activePdfFile && pdfView"
+                            [src]="activePdfFile.pdf_link!" [showHandToolButton]="false"
+                            [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="page-actual"
+                            [useBrowserLocale]="true" [showPrintButton]="false" [showDrawEditor]="false"
+                            [showOpenFileButton]="false" [showTextEditor]="false" [showRotateButton]="false"
+                            class="pdf-statistics {{item.pdf_visibility}}">
+                        </ngx-extended-pdf-viewer>
+                    </div>
                 </div>
-                <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
-                  <ngx-extended-pdf-viewer
-                    *ngIf="item === activePdfFile && pdfView"
-                    [src]="activePdfFile.pdf_link!"
-                    [showHandToolButton]="true"
-                    [showPresentationModeButton]="true"
-                    [showDownloadButton]="false"
-                    zoom="page-width"
-                    [useBrowserLocale]="true"
-                    class="pdf-statistics {{item.pdf_visibility}}"
-                  >
-                  </ngx-extended-pdf-viewer>
-                </div>
-              </div>
+                <div  class="row mt-4 {{item.pdf_visibility}}">
+                    <a  href="{{activePdfFile.pdf_link!}}" download>Download Document <img src="assets/images/pdf-icon.png"
+                        alt="pdfIcon"></a>
+                  </div>
 
                 <div style="color: #7E7E7E;" class="mt-4" [innerHTML]="item.thumb_content"></div>
                 <div class="button-section">
-                    <a class="me-4" (click)="redirectTo(item.thumb_btn_two_redirectLink,item.thumb_title)" mat-raised-button>&nbsp;{{item.thumb_btn_two_label}}</a>
-                    <a (click)="redirectTo(item.thumb_btn_one_redirectLink,item.thumb_title)" 
+                    <a class="me-4" (click)="redirectTo(item.thumb_btn_two_redirectLink,item.thumb_title)"
+                        mat-raised-button>&nbsp;{{item.thumb_btn_two_label}}</a>
+                    <a (click)="redirectTo(item.thumb_btn_one_redirectLink,item.thumb_title)"
                         mat-raised-button>{{item.thumb_btn_one_label}}</a>
-                    
+
                 </div>
             </div>
         </mat-tab>
