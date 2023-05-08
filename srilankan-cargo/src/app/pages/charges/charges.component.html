@@ -3,43 +3,39 @@
 
 <!-- Bread Crumb Section -->
 <div class="breadcrumb-section">
-    <div class="container ps-0">
-        <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
-            [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
-    </div>
+  <div class="container ps-0">
+    <app-ng-dynamic-breadcrumb [bgColor]="'#ffffff'" [fontSize]="'13px'" [fontColor]="'#0088dd'"
+      [lastLinkColor]="'#0088dd'"></app-ng-dynamic-breadcrumb>
+  </div>
 </div>
 <!-- Cargo Charges Tab section -->
 <div class="container mb-4">
-    <mat-tab-group #tabGroup [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
-        <mat-tab *ngFor="let item of cargoCharges_Tab">
-            <ng-template mat-tab-label >
-                {{item.tab_label}}
-            </ng-template>
-            <!-- PDF Gallery------------------>
-            <div class="container">
-              <div class="row">
-                <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
-                  <ngx-extended-pdf-viewer
-                    *ngIf="item === activePdfFile && pdfView"
-                    [src]="item.pdf_url"
-                    [showHandToolButton]="false"
-                    [showPresentationModeButton]="true"
-                    [showDownloadButton]="false"
-                    zoom="100%"
-                    [useBrowserLocale]="true"
-                    [showPrintButton]="false"
-                    [showDrawEditor]="false"
-                    [showOpenFileButton]="false"
-                    [showTextEditor]="false"
-                    class="pdf-statistics"
-                  >
-                  </ngx-extended-pdf-viewer>
-                </div>
-              </div>
-<!--                <pdf-viewer [src]="item.pdf_url" [render-text]="true" [original-size]="false"-->
-<!--                    class="pdfViewer {{item.pdf_visibility}}"></pdf-viewer>-->
-                <div class="mt-2" [innerHTML]="item.content"></div>
-            </div>
-        </mat-tab>
-    </mat-tab-group>
+  <mat-tab-group #tabGroup [@.disabled]="true" (selectedTabChange)="onTabChange($event)">
+    <mat-tab *ngFor="let item of cargoCharges_Tab">
+      <ng-template mat-tab-label>
+        {{item.tab_label}}
+      </ng-template>
+      <!-- PDF Gallery------------------>
+      <div class="container">
+        <div class="row">
+          <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
+            <ngx-extended-pdf-viewer *ngIf="item === activePdfFile && pdfView" [src]="item.pdf_url"
+              [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="100%"
+              [useBrowserLocale]="true" [showPrintButton]="false" [showDrawEditor]="false" [showOpenFileButton]="false"
+              [showTextEditor]="false" [showRotateButton]="false" class="pdf-statistics">
+            </ngx-extended-pdf-viewer>
+
+          </div>
+        </div>
+        <!--                <pdf-viewer [src]="item.pdf_url" [render-text]="true" [original-size]="false"-->
+        <!--                    class="pdfViewer {{item.pdf_visibility}}"></pdf-viewer>-->
+        <div  class="row mt-4 {{item.pdf_visibility}}">
+          <a  href="{{item.pdf_url}}" download>Download Document <img src="assets/images/pdf-icon.png"
+              alt="pdfIcon"></a>
+        </div>
+
+        <div class="mt-1" [innerHTML]="item.content"></div>
+      </div>
+    </mat-tab>
+  </mat-tab-group>
 </div>
