@@ -45,17 +45,19 @@
     <div style="height: 80vh" class="col-md-12  pdf-viewer-section">
       <ngx-extended-pdf-viewer
         src= {{pdfurl}}
-        [showHandToolButton]="true"
-        [showPresentationModeButton]="true"
-        [showDownloadButton]="false"
-        zoom="page-width"
-        [useBrowserLocale]="true"
+        [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="page-actual"
+        [useBrowserLocale]="true" [showPrintButton]="false" [showDrawEditor]="false" [showOpenFileButton]="false"
+        [showTextEditor]="false" [showRotateButton]="false"
         class="pdf-statistics"
         *ngIf="pdfurl ;else emptyUI"
 
       >
      
       </ngx-extended-pdf-viewer>
+      <div *ngIf="pdfurl ;else emptyUI"  class="row mt-4">
+        <a  href="{{pdfurl}}" download>Download Document <img class="img-fluid" src="assets/images/pdf-icon.png"
+            alt="pdfIcon"></a>
+      </div>
       <ng-template #emptyUI>
         <div class="empty-section">
           <div class="row">
@@ -68,6 +70,7 @@
           </div>
         </div>
       </ng-template>
+      
     </div>
   </div>
 </div>
