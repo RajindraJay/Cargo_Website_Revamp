@@ -133,7 +133,7 @@ export class ChargesComponent implements AfterViewInit {
   }
 
 
-  
+
   onTabChange(event: any) {
     console.log(event)
     setTimeout(() => {
