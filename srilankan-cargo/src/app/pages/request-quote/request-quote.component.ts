@@ -9,6 +9,8 @@ import {
 } from '@angular/forms';
 import { ErrorStateMatcher } from '@angular/material/core';
 import { map, Observable, startWith } from 'rxjs';
+import { TYPE } from 'src/app/values.constants';
+//import Swal from 'sweetalert2';
 
 export class MyErrorStateMatcher implements ErrorStateMatcher {
   isErrorState(
@@ -1296,7 +1298,18 @@ export class RequestQuoteComponent implements OnInit {
       country.name.toLocaleLowerCase().includes(filterValue)
     );
   }
-
+// Sweet Alert
+// toast(typeIcon: any, timerProgressBar: boolean, msg : string) {
+//   Swal.fire({
+//     toast: true,
+//     position: 'top',
+//     showConfirmButton: false,
+//     icon: typeIcon,
+//     timerProgressBar,
+//     timer: 5000,
+//     title: msg
+//   })
+// }
   /**----------submit data--------- */
   getInquiryFormData(data: any, event: any) {
     this.clicked = !this.clicked;
