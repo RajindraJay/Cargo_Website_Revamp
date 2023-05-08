@@ -20,7 +20,7 @@
         <div class="row">
           <div style="height: 80vh" class="col-md-12  pdf-viewer-section {{item.pdf_visibility}}">
             <ngx-extended-pdf-viewer *ngIf="item === activePdfFile && pdfView" [src]="item.pdf_url"
-              [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="100%"
+              [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="page-fit"
               [useBrowserLocale]="true" [showPrintButton]="false" [showDrawEditor]="false" [showOpenFileButton]="false"
               [showTextEditor]="false" [showRotateButton]="false" class="pdf-statistics">
             </ngx-extended-pdf-viewer>
