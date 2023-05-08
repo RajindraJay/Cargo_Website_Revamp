@@ -3,12 +3,19 @@ import { ContentServices } from 'src/content.service';
 import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 import { pdfDefaultOptions } from 'ngx-extended-pdf-viewer';
 import { Router } from '@angular/router';
+import lgZoom from 'lightgallery/plugins/zoom';
 @Component({
   selector: 'app-cargo-center',
   templateUrl: './cargo-center.component.html',
   styleUrls: ['./cargo-center.component.scss']
 })
 export class CargoCenterComponent implements OnInit {
+/**-------light gallery settings----- */
+settings = {
+  counter: false,
+  plugins: [lgZoom]
+};
+
      /*-----Main Banner-----------*/
      cargoCenterBanner = [
       {
@@ -29,7 +36,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Exports',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -61,7 +68,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Regular Approvals',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -85,7 +92,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Special Handling Cargo',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -112,7 +119,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'e-AWB',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -131,7 +138,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Packing',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -152,7 +159,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -206,7 +213,7 @@ export class CargoCenterComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'Charges',
         thumb_images: [
-
+          'assets/images/cargo-center/product-banner.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -235,7 +242,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Imports',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-3.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -274,7 +281,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Required Documents',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -298,7 +305,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Contact Details',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -386,7 +393,7 @@ export class CargoCenterComponent implements OnInit {
       pdf_visibility:"",
       pdf_link:"/assets/pdf/cargo-center/WH-CHARGES-STRUCTURE.pdf",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -399,7 +406,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_content:'<br><br><h4><b>Delivery timing of special cargo</b></h4>\n' +
         '<br>\n' +
         '\n' +
-        '<table class="table table-bordered">\n' +
+        '<table style="color:#7E7E7E !important" class="table table-bordered">\n' +
         '  <tbody>\n' +
         '    <tr><td style="text-align: center; "><b>Type of commodity</b></td>\n' +
         '      <td style="text-align: center; "><b>Documents to be ready (ATA+mnts)</b></td>\n' +
@@ -459,7 +466,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Transfer / Transit Cargo',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -495,7 +502,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Cargo Claim Procedure',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -531,7 +538,7 @@ export class CargoCenterComponent implements OnInit {
       thumb_title: 'Online Payments',
       pdf_visibility:"d-none",
       thumb_images: [
-
+        'assets/images/cargo-center/product-banner.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -604,10 +611,19 @@ export class CargoCenterComponent implements OnInit {
       this.cargoCenterBanner = JSON.parse(result[0].subComponent);
       this.cargoCenterTab_one = JSON.parse(result[1].subComponent);
       this.cargoCenterTab_two = JSON.parse(result[2].subComponent);
+
+      this.cargoCenterTab_one.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
+
+      this.cargoCenterTab_two.forEach(ele => {
+        ele.thumb_images=ele.thumb_images.toString().split(',')
+      });
       //this.cargoCenterTab_one.forEach(ele => {
        // ele.thumb_images=ele.thumb_images.toString().split(',')
       //});
     });
+    console.log(this.cargoCenterTab_one)
     setTimeout(() => this.pdfView = true, 10);
   }
 

@@ -29,12 +29,14 @@ export class ProductCategoriesPgComponent implements OnInit {
     productCategoryData=[
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'General Freight',
         thumb_images_visibility:'',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -50,12 +52,14 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Dangerous Goods',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -71,11 +75,13 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Live Animals',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
           'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
@@ -92,12 +98,14 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Perishables ',
         thumb_images_visibility:'',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -113,12 +121,15 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Valuables',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-3.jpg',
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
+         
         ],
         thumb_btn_one_label:'Book Now',
         thumb_btn_one_visibility:'',
@@ -134,11 +145,13 @@ export class ProductCategoriesPgComponent implements OnInit {
       },
       {
         id: '1',
-        thumb_view_type:"",
+        thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Vulnerables ',
         thumb_images_visibility:'',
         thumb_images: [
+          'assets/images/product-categories-page/product-2.jpg',
+          'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-3.jpg',
         ],
         thumb_btn_one_label:'Book Now',
