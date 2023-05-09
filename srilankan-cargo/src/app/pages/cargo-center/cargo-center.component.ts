@@ -257,9 +257,9 @@ settings = {
         '<div><br></div>\n' +
         '\t<ul><li>Sri Lanka Customs</li></ul>\n' +
         '\t<ul><li>Animal Quarantine Department</li></ul>\n' +
-        '\t<ul><li>Plant Quarantine department</li></ul>\n' +
-        '\t<ul><li>CAA of Sri Lanka</li></ul>\n' +
-        '\t<ul><li>Atomic Energy department</li></ul>\n' +
+        '\t<ul><li>Plant Quarantine Department</li></ul>\n' +
+        '\t<ul><li>Civil Aviation Authority of Sri Lanka</li></ul>\n' +
+        '\t<ul><li>Atomic Energy Department</li></ul>\n' +
         '\t<ul><li>Health Department</li></ul>\n' +
         '\n' +
         '<p><br></p>\n' +
