@@ -25,9 +25,9 @@ export class OurStoryComponent implements OnInit {
       story_content:"<p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
         "&quot;Times New Roman&quot;;color:#666666\">SriLankan Cargo, the cargo arm of SriLankan\n" +
         "Airlines, the National Carrier Sri Lanka, is rapidly expanding its modern\n" +
-        "Airbus fleet and currently operates with 23 aircrafts, comprising 7 A330-300, 5\n" +
-        "A330-200, 5 A320 and 6 A320-321 Neo aircrafts.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
-        "&quot;Times New Roman&quot;;color:#666666\">SriLankan Cargo, the ‘Hub in the Ocean”\n" +
+        "Airbus fleet and currently operates with 23 aircraft, comprising 7 A330-300, 5\n" +
+        "A330-200, 5 A320 and 6 A320-321 Neo aircraft.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
+        "&quot;Times New Roman&quot;;color:#666666\">SriLankan Cargo, the 'Hub in the Ocean'\n" +
         "provides convenient connections to its global network of 34 destinations in 21\n" +
         "countries in Europe, the Middle East, South Asia, Southeast Asia, the Far East and\n" +
         "Australia and is a vital link in the supply chain of leading brand named\n" +
@@ -45,9 +45,9 @@ export class OurStoryComponent implements OnInit {
         "&quot;Times New Roman&quot;;color:#666666\">Since the inception of the Airline in 1979,\n" +
         "SriLankan Cargo continuously supports the country’s fast growing export\n" +
         "industry.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
-        "&quot;Times New Roman&quot;;color:#666666\">We also offers a convenient one stop service\n" +
+        "&quot;Times New Roman&quot;;color:#666666\">We also offer a convenient one stop service\n" +
         "to any worldwide destination enabling customers to hand over their personal\n" +
-        "goods, sample and gift items up to 100 kgs, completing all cargo related\n" +
+        "goods, sample and gift items up to 100 kg, completing all cargo related\n" +
         "formalities, including Customs, at the&nbsp;</span><u><span style=\"font-size:\n" +
         "9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n" +
         "color:#3366FF\"><a href=\"https://www.srilankancargo.com/bag-it-by-sri-lankan-cargo/see-it-buy-it-bag-it\"><span style=\"color:#3366FF\">Bag It</span></a></span></u><span style=\"font-size:9.5pt;\n" +
@@ -82,9 +82,9 @@ export class OurStoryComponent implements OnInit {
         "\n" +
         "</p><p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
         "&quot;Times New Roman&quot;;color:#666666\">We thank you for visiting our website,\n" +
-        "www.srilankancargo.com and invite you to visit us again. Please also feel free\n" +
+        "www.srilankancargo.com and invite you to visit us again. Please feel free\n" +
         "to contact us if you have any ideas and suggestions that would help us to\n" +
-        "improve our service and serve you better in the future.<o:p></o:p></span></p>"
+        "improve our service to serve you better in the future.<o:p></o:p></span></p>"
     }
   ]
 
