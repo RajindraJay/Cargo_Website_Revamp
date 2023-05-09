@@ -110,7 +110,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">06)\n' +
-          '  &nbsp;&nbsp;&nbsp;&nbsp;Dangerous Goods<o:p></o:p></span></p>\n' +
+          '  &nbsp;&nbsp;&nbsp;&nbsp;Dangerous goods<o:p></o:p></span></p>\n' +
           '  </td>\n' +
           ' </tr>\n' +
           ' <tr>\n' +
@@ -126,7 +126,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">08)\n' +
-          '  &nbsp;&nbsp;&nbsp;&nbsp;Human Remain<o:p></o:p></span></p>\n' +
+          '  &nbsp;&nbsp;&nbsp;&nbsp;Human remain<o:p></o:p></span></p>\n' +
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">09)&nbsp;&nbsp;&nbsp;&nbsp;\n' +
