@@ -59,7 +59,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           'font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n' +
           'color:#666666;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:\n' +
           'AR-SA">No. To obtain information on the aircrafts that are eligible to carry\n' +
-          'live animals, please contact <span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: rgb(255, 255, 255);">0197333222.</span></span><br></p>'
+          'live animals, please contact <span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: rgb(255, 255, 255);"><a href="Tel:0197333222">0197333222</a>.</span></span><br></p>'
       },
       {
         inquery_index:"4",
@@ -110,7 +110,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">06)\n' +
-          '  &nbsp;&nbsp;&nbsp;&nbsp;Dangerous goods<o:p></o:p></span></p>\n' +
+          '  &nbsp;&nbsp;&nbsp;&nbsp;Dangerous Goods<o:p></o:p></span></p>\n' +
           '  </td>\n' +
           ' </tr>\n' +
           ' <tr>\n' +
@@ -126,7 +126,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">08)\n' +
-          '  &nbsp;&nbsp;&nbsp;&nbsp;Human remain<o:p></o:p></span></p>\n' +
+          '  &nbsp;&nbsp;&nbsp;&nbsp;Human Remain<o:p></o:p></span></p>\n' +
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">09)&nbsp;&nbsp;&nbsp;&nbsp;\n' +
