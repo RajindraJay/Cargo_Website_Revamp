@@ -440,7 +440,7 @@ settings = {
         '      <td>60</td>\n' +
         '      <td>90</td>\n' +
         '      <td>90</td></tr>\n' +
-        '    <tr><td>Temperature-conttrolled cargo</td>\n' +
+        '    <tr><td>Temperature-controlled cargo</td>\n' +
         '      <td>45</td>\n' +
         '      <td>90</td>\n' +
         '      <td>90</td></tr>\n' +

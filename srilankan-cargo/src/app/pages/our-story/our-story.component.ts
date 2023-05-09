@@ -50,7 +50,7 @@ export class OurStoryComponent implements OnInit {
         "goods, sample and gift items up to 100 kg, completing all cargo related\n" +
         "formalities, including Customs, at the&nbsp;</span><u><span style=\"font-size:\n" +
         "9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n" +
-        "color:#3366FF\"><a href=\"https://www.srilankancargo.com/bag-it-by-sri-lankan-cargo/see-it-buy-it-bag-it\"><span style=\"color:#3366FF\">Bag It</span></a></span></u><span style=\"font-size:9.5pt;\n" +
+        "color:#3366FF\"><a href=\"https://stg.srilankancargo.com/products/special-services\"><span style=\"color:#3366FF\">Bag It</span></a></span></u><span style=\"font-size:9.5pt;\n" +
         "font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:&quot;Times New Roman&quot;;\n" +
         "color:#666666\">&nbsp;Office in Colombo. This service is available regardless of\n" +
         "which airline they travel and to non-travellers as well. <o:p></o:p></span></p><p class=\"MsoNormal\" style=\"margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:\n" +
