@@ -47,7 +47,7 @@ export class HomeComponent implements OnInit {
       title: 'SriLankan Cargo "Bag It"',
       content:
         'SriLankan Cargo “Bag It” allows you to conveniently carry up to 100kg to over 34 destinations from Sri Lanka, when you make that decision to move overseas.',
-      image: 'assets/images/main-carousel/img-3.jpg',
+      image: 'assets/images/main-carousel/slider1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
       btnUrl:""
@@ -67,7 +67,7 @@ export class HomeComponent implements OnInit {
       title: 'Handling of Perishables',
       content:
         'Our team of experts ensures that your perishable shipments arrive in the freshest form',
-      image: 'assets/images/main-carousel/img-1.jpg',
+      image: 'assets/images/main-carousel/slider3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
       btnUrl:"/products/product-categories"
@@ -421,6 +421,7 @@ export class HomeComponent implements OnInit {
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       console.log('connection success');
+      
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
