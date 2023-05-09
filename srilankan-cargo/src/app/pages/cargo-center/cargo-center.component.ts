@@ -223,9 +223,9 @@ settings = {
         thumb_btn_two_resources:'',
         thumb_btn_two_redirectLink:'/products/request-quote',
         thumb_btn_two_icon:'',
-        thumb_content:'<ul><li><b>Delay Handling Charges (DHC)</b> - Rs.8.00 per Kg (chargeable weight)</li></ul>\n' +
+        thumb_content:'<ul><li><b>Delay Handling Charges (DHC)</b> - Rs.8.00 per kg (chargeable weight)</li></ul>\n' +
           '<ul><li><b>Express Handling Charges (EHS)</b> - 15% of the weight charge applicable only courier shipments.</li></ul>\n' +
-          '<ul><li><b>Security Screening Charges</b> - any commodity of shipment shall be checked (screened) by SriLankan security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
+          '<ul><li><b>Security Screening Charges</b> - Any commodity of shipment shall be checked (screened) by SriLankan Security before uplifting on any aircraft to any destination from BIA. Applicable charges are levied at acceptance based on commodity type.</li></ul>',
       }
     ]
 
@@ -575,7 +575,7 @@ settings = {
         '  <li>Customer must use Real Time payment option for on time update in banking portal.</li><br>\n' +
         '  <li>Customer should forward the online transfer advice (e- mail) to Customer Support Unit (CSU).</li></ol><br>\n' +
         '\n' +
-        '<h5 style="text-align: left;"><b>Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play store as well.</b></h5>\n' +
+        '<h5 style="text-align: left;"><b>Srilankan Cargo mobile app is now available to download in your smart phone using QR code displayed in our webpage. Srilankan Cargo mobile app, can be downloaded through App Store &amp; Google Play Store as well.</b></h5>\n' +
         '<p style="text-align: left;">Please use our mobile app and now you will be able to check your flight schedule, flight status, loadability and get the storage and other chargers before using the e-payment.</p>\n' +
         '<p style="text-align: left;">Ex. 100kg of Temperature sensitive cargo arrived on 19th Jul 2021</p>',
     },
