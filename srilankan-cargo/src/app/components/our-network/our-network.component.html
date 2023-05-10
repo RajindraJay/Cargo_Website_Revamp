@@ -5,14 +5,15 @@
     <!-- Our Network image starts here -->
     <div class="row">
       <div class="col-lg-12 col-md-12 position-relative">
-        <a [routerLink]="['/about-us/our-network']" class="btn-learn-more position-absolute" mat-flat-button color="primary">{{
+        <a [routerLink]="['/about-us/our-network']" class="btn-learn-more position-absolute" mat-flat-button
+          color="primary">{{
           ourNetworkImage[0].fullImageBtnTxt }}</a>
         <img class="img-fluid" src="{{ ourNetworkImage[0].fullImageURL }}"
           alt="{{ ourNetworkImage[0].fullImageBtnTxt }}" />
       </div>
     </div>
     <!-- worldwide offices section starts here -->
-    <div class="row mt-3">
+    <!-- <div class="row mt-3">
       <div class="col-lg-5 col-md-5">
         <div class="worldwide-office-section d-flex flex-column justify-content-center h-100 p-3">
           <h3>Worldwide Offices</h3>
@@ -20,21 +21,17 @@
           <p class="mt-1">
             Our global team is always here for you - Contact your nearest SriLankan Cargo Office
           </p>
-
           <div class="row">
             <div class="col-lg-12 col-md-12 col-sm-12 col-12 mt-2">
               <mat-form-field class="col-md-12" appearance="outline">
                 <mat-label>Select Country</mat-label>
-                <input matInput
-                       aria-label="State"
-                       #txtcountry
-                       oninput="this.value = this.value.toLowerCase()"
-                       [matAutocomplete]="auto"
-                       [value]=""
-                       [formControl]="countryCodeCtrl" placeholder="Search Country" (click)="onClickTxtCountrySearch()" (keyup)="onKeyUpTxtCountrySearch(txtcountry.value)">
+                <input matInput aria-label="State" #txtcountry oninput="this.value = this.value.toLowerCase()"
+                  [matAutocomplete]="auto" [value]="" [formControl]="countryCodeCtrl" placeholder="Search Country"
+                  (click)="onClickTxtCountrySearch()" (keyup)="onKeyUpTxtCountrySearch(txtcountry.value)">
                 <mat-autocomplete #auto="matAutocomplete">
-                  <mat-option (click)="onClickGetLocation($event)" *ngFor="let country of countries" value="{{country.country_name}}" >
-                    <flag code="{{country.country_code}}" [size]="'lg'"  [effect]="'wave'"></flag>
+                  <mat-option (click)="onClickGetLocation($event)" *ngFor="let country of countries"
+                    value="{{country.country_name}}">
+                    <flag code="{{country.country_code}}" [size]="'lg'" [effect]="'wave'"></flag>
                     <span>&nbsp;&nbsp;</span>
                     <small>{{country.country_name}}</small>
                   </mat-option>
@@ -48,7 +45,6 @@
         </div>
       </div>
       <div class="col-lg-7 col-md-7">
-        <!-- worldwide offices contct details view starts here -->
         <div class="contact-details-section">
           <div class="container">
             <div class="row">
@@ -87,13 +83,93 @@
                     </tr>
                   </tbody>
                 </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="worldwide-office-section mt-4">
+          <h3 class="pt-3 ps-3">Worldwide Offices</h3>
+          <hr>
+          <div class="row d-flex justify-content-between ps-4 pe-4">
+            <div class="col-md-5">
+              <p>Our global team is always here for you. Contact your nearest SriLankan Cargo Office .</p>
+            </div>
+            <div class="col-md-5">
+              <mat-form-field class="col-md-12" appearance="outline">
+                <mat-label>Select Country</mat-label>
+                <input matInput aria-label="State" #txtcountry oninput="this.value = this.value.toLowerCase()"
+                  [matAutocomplete]="auto" [value]="" [formControl]="countryCodeCtrl" placeholder="Search Country"
+                  (click)="onClickTxtCountrySearch()" (keyup)="onKeyUpTxtCountrySearch(txtcountry.value)">
+                <mat-autocomplete #auto="matAutocomplete">
+                  <mat-option (click)="onClickGetLocation($event)" *ngFor="let country of countries"
+                    value="{{country.country_name}}">
+                    <flag code="{{country.country_code}}" [size]="'lg'" [effect]="'wave'"></flag>
+                    <span>&nbsp;&nbsp;</span>
+                    <small>{{country.country_name}}</small>
+                  </mat-option>
+                </mat-autocomplete>
+              </mat-form-field>
+              <div ngbDropdown class="d-inline-block btn-select-location w-100">
+              </div>
+            </div>
+          </div>
+          <div class="row d-flex justify-content-center">
+            <div class="col-md-12">
+              <div class="map-viewer-section">
+                <div class="main-wrapper mt-1 mb-2" *ngFor="let eachLocation of officeBranches">
+                  <div class="row">
+                  
+                    <div class="col-md-3">
+                      <table class="mb-3 ms-4" >
+                        <tbody>
+                          <tr>
+                            <td style="width:60px;"><i class="bi bi-geo-alt"></i></td>
+                            <td>
+                              <p><b>{{eachLocation.station_title}}</b></p>
+                              <p [innerHTML]="eachLocation.station_address"></p>
+                            </td>
+                            
+                          </tr>
+                          <tr>
+                            <td><i class="bi bi-telephone"></i></td>
+                            <td>
+                              <p class="mb-0">{{eachLocation.station_telephone}}</p>
+                              <p class="mb-0">{{eachLocation.station_mobile}}</p>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td><i class="bi bi-printer"></i></td>
+                            <td>{{eachLocation.station_fax}}</td>
+                          </tr>
+                          <tr>
+                            <td><i class="bi bi-envelope"></i></td>
+                            <td>{{eachLocation.station_email}}</td>
+                          </tr>
+                         
+                        </tbody>
+                      </table>
+  
+                    </div>
+                    <div class="col-md-9">
+                      <div style="height: 250px;width:100%;overflow: hidden;" class="image-wrapper">
+                        <img class="img-fluid" src="{{eachLocation.station_location}}" alt="testing">
+                      </div>
+                     
+                    </div>
+                  </div>
 
+                </div>
+               
 
               </div>
             </div>
           </div>
-
-
 
         </div>
       </div>

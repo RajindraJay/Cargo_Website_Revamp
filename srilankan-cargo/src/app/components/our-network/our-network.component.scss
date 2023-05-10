@@ -22,101 +22,167 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         font-size: small;
     }
     img {
-        border-radius: 15px;
+        //border-radius: 15px;
     }
 
     /*----worldwide offices large wolrdwide map---*/
 
-    .worldwide-office-section {
-        background-color: $light-blue;
-        border-radius: 15px;
-        h3 {
-            font-size: x-large !important;
-        }
+    // .worldwide-office-section {
+    //     background-color: $light-blue;
+    //     border-radius: 15px;
+    //     h3 {
+    //         font-size: x-large !important;
+    //     }
 
-        hr {
-            color: white;
-        }
-       
-        .material-form-field-wrapper{
-            width: 100%;
-            color: white !important;
-        }
-        /*-----change border color for select country--- */
-        ::ng-deep .mat-form-field-appearance-outline .mat-form-field-outline {
-            color:white !important;
-            // opacity: 1!important;
-        }
+    //     hr {
+    //         color: white;
+    //     }
 
-        mat-label{
-            color: white;
-        }
-        .btn-select-location{
-           
-           button{
-            color: white;
-            border: 1px solid white;
-            font-size: small !important;
-           }
-           option{
-            font-size: smaller;
-           }
-        }
-    }
+    //     .material-form-field-wrapper {
+    //         width: 100%;
+    //         color: white !important;
+    //     }
 
+    //     ::ng-deep .mat-form-field-appearance-outline .mat-form-field-outline {
+    //         color: white !important;
+    //     }
+
+    //     mat-label {
+    //         color: white;
+    //     }
+    //     .btn-select-location {
+    //         button {
+    //             color: white;
+    //             border: 1px solid white;
+    //             font-size: small !important;
+    //         }
+    //         option {
+    //             font-size: smaller;
+    //         }
+    //     }
+    // }
 
     /*----worldwide offices addresses section----*/
 
-    .contact-details-section {
-        height: 100%;
+    // .contact-details-section {
+    //     height: 100%;
+    //     border-radius: 15px;
+    //     color: $dark;
+    //     box-shadow: $widget-box-shadow;
+    //     h3{
+    //         font-size:x-large;
+    //         color: $dark-blue;
+    //     }
+    //     .location-wrapper{
+    //         max-height:10rem;
+
+    //         overflow: auto;
+    //         table , td, th {
+    //             border-collapse: collapse;
+    //         }
+    //         td, th {
+    //             padding: 3px;
+    //             height: 25px;
+    //         }
+    //         th {
+    //             background: #f0e6cc;
+    //         }
+    //         .even {
+    //             background: #fbf8f0;
+    //         }
+    //         .odd {
+    //             background: #fefcf9;
+    //         }
+    //     }
+
+    // }
+
+    // .worldwide-section{
+    //     background-color: #0088dd;
+    //     border-radius: 15px;
+    //     min-height: 50vh;
+    //     h3{
+    //         font-size: 20px;
+    //     }
+    //     hr{
+    //         color: white;
+    //     }
+    //     .material-form-field-wrapper {
+    //         width: 100%;
+    //         color: white !important;
+    //     }
+
+    //     ::ng-deep .mat-form-field-appearance-outline .mat-form-field-outline {
+    //         color: white !important;
+    //     }
+
+    //     mat-label {
+    //         color: white;
+    //     }
+    //     .btn-select-location {
+    //         button {
+    //             color: white;
+    //             border: 1px solid white;
+    //             font-size: small !important;
+    //         }
+    //         option {
+    //             font-size: smaller;
+    //         }
+    //     }
+
+    //     .content-viewer{
+    //         background-color: white;
+    //         height: 0vh;
+    //     }
+    // }
+
+    .worldwide-office-section {
+        background-color: #0088dd;
+        min-height: 40vh;
         border-radius: 15px;
-        color: $dark;
-        box-shadow: $widget-box-shadow;
-        h3{
-            font-size:x-large;
-            color: $dark-blue;
+        h3 {
+            font-size: large;
         }
-        .location-wrapper{
-            max-height:10rem;
+        hr {
+            color: white;
+        }
 
+        .material-form-field-wrapper {
+            width: 100%;
+            color: white !important;
+        }
+
+        ::ng-deep .mat-form-field-appearance-outline .mat-form-field-outline {
+            color: white !important;
+        }
+
+        mat-label {
+            color: white;
+        }
+        .btn-select-location {
+            button {
+                color: white;
+                border: 1px solid white;
+                font-size: small !important;
+            }
+            option {
+                font-size: smaller;
+            }
+        }
+
+        .map-viewer-section{
+            background-color: white;
+            height: 50vh;
+            margin: 1rem;
+            border-radius: 15px;
             overflow: auto;
-            table , td, th {
-                border-collapse: collapse;
-            }
-            td, th {
-                padding: 3px;
-                height: 25px;
-            }
-            th {
-                background: #f0e6cc;
-            }
-            .even {
-                background: #fbf8f0;
-            }
-            .odd {
-                background: #fefcf9;
-            }
+            overflow-x: hidden;
+            color: #212121;
         }
-
-    
-        // box-shadow: $widget-box-shadow;
-        // border-radius: 15px;
-        // color: $dark;
-        // h3 {
-        //     color: $light-blue !important;
-        //     font-size: x-large !important;
-        // }
-        // .table-outer-frame{
-        //     overflow: auto;
-        // }
-
-        // .worldwide-location-map {
-        //     object-fit: contain;
-        //     border-top-right-radius: 15px;
-        //     border-bottom-right-radius: 15px;
-        // }
     }
 }
+
+/*----worldwide offices related media queries---------*/
 
 @media (max-width: 768px) {
     .worldwide-location-map {
@@ -124,9 +190,9 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     }
 }
 
-@media (max-width: 425px) {
-    .contact-details-section {
-        margin-top: 0.5rem;
-        margin-bottom: 0.5rem;
-    }
-}
+// @media (max-width: 425px) {
+//     .contact-details-section {
+//         margin-top: 0.5rem;
+//         margin-bottom: 0.5rem;
+//     }
+// }
