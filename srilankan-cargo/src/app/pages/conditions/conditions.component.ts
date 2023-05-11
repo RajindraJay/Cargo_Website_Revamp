@@ -250,7 +250,7 @@ export class ConditionsComponent implements OnInit {
        thumb_btn_two_resources:'',
        thumb_btn_two_redirectLink:'https://ng-bootstrap.github.io/#/home',
        thumb_btn_two_icon:'',
-       thumb_content:'<div>13.1.No Authorized Agent, servant or representative of Carrier has authority to alter modify or waive any provision of the contract of Carriage or of these Conditions of Carriage.</div><div>&nbsp;</div><div>Designator Code of SriLankan Airlines Limited&nbsp; UL</div>',
+       thumb_content:'<div>13.1.No Authorized Agent, servant or representative of Carrier has authority to alter modify or waive any provision of the contract of Carriage or of these Conditions of Carriage.</div><div>&nbsp;</div><div>Designator Code of SriLankan Airlines Limited - UL</div>',
      }
   ]
   constructor(private contentServices: ContentServices) { }
