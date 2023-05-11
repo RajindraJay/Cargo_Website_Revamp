@@ -141,11 +141,16 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
         min-height: 40vh;
         border-radius: 15px;
         h3 {
-            font-size: large;
+            font-size:x-large;
         }
         hr {
             color: white;
         }
+
+        .sub-text{
+            font-size:16px;
+        }
+
 
         .material-form-field-wrapper {
             width: 100%;
