@@ -25,24 +25,25 @@
                         <img class="img-fluid" src="{{eachImage}}" alt="" />
                     </a>
                 </lightgallery>
-
-
             </div>
         </div>
         <div style="color: #7E7E7E !important;" class="col-md-12 mt-4 flight-context" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
         <!-- Buttons Handlers -->
         <div *ngIf="thumbRedirectType==false" class="button-section {{thumbGalleryData.button_visibility}}">
-            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4 {{thumbGalleryData.thumb_btn_one_visibility}}"
+            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)"
+                class="me-4 {{thumbGalleryData.thumb_btn_one_visibility}}"
                 mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</button>
-            <button class="{{thumbGalleryData.thumb_btn_two_visibility}}"  (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i
+            <button class="{{thumbGalleryData.thumb_btn_two_visibility}}"
+                (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i
                     class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
         <div *ngIf="thumbRedirectType==true" class="button-section {{thumbGalleryData.button_visibility}}">
-            <a class="me-4" (click)="redirectTo(thumbGalleryData.thumb_btn_two_redirectLink,thumbGalleryData.thumb_title)" mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
-            <a (click)="redirectTo(thumbGalleryData.thumb_btn_one_redirectLink,thumbGalleryData.thumb_title)" 
+            <a class="me-4"
+                (click)="redirectTo(thumbGalleryData.thumb_btn_two_redirectLink,thumbGalleryData.thumb_title)"
+                mat-raised-button>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</a>
+            <a (click)="redirectTo(thumbGalleryData.thumb_btn_one_redirectLink,thumbGalleryData.thumb_title)"
                 mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</a>
-            
         </div>
     </div>
 </div>

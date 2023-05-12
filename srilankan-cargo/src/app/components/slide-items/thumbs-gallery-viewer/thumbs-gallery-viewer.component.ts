@@ -96,7 +96,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     }else{
       console.log(optionName)
       localStorage.setItem('option',optionName);
-      this.router.navigate([url])
+      this.router.navigate([url]);
     }
   }
 }

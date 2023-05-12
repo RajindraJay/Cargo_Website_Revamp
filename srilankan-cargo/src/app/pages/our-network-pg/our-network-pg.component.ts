@@ -10,6 +10,7 @@ import SwiperCore, {
   SwiperOptions,
 } from 'swiper';
 import { ContentServices } from 'src/content.service';
+import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
@@ -84,7 +85,10 @@ export class OurNetworkPgComponent implements OnInit {
     CompoentList: ['COM042', 'COM043'],
     LanguageCode: 'CLG001',
   };
-  constructor(private contentService: ContentServices) { }
+  constructor(config: NgbModalConfig, private modalService: NgbModal,private contentService: ContentServices) {
+    config.backdrop = 'static';
+    config.keyboard = false;
+   }
 
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
