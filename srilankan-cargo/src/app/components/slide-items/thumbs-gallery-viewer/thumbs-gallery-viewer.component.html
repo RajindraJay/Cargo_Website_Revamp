@@ -33,9 +33,9 @@
         "></div>
         <!-- Buttons Handlers -->
         <div *ngIf="thumbRedirectType==false" class="button-section {{thumbGalleryData.button_visibility}}">
-            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4"
+            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)" class="me-4 {{thumbGalleryData.thumb_btn_one_visibility}}"
                 mat-raised-button>{{thumbGalleryData.thumb_btn_one_label}}</button>
-            <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i
+            <button class="{{thumbGalleryData.thumb_btn_two_visibility}}"  (click)="openSeatMapModal(thumbGalleryData.thumb_btn_two_resources)" mat-raised-button><i
                     class="{{thumbGalleryData.thumb_btn_two_icon}}"></i>&nbsp;{{thumbGalleryData.thumb_btn_two_label}}</button>
         </div>
         <div *ngIf="thumbRedirectType==true" class="button-section {{thumbGalleryData.button_visibility}}">
