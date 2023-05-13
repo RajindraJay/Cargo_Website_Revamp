@@ -1,4 +1,6 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
+import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
+import { NetworkMapModalComponent } from '../../network-map-modal/network-map-modal.component';
 
 @Component({
   selector: 'app-our-network-item',
@@ -9,9 +11,23 @@ import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 export class OurNetworkItemComponent implements OnInit {
   @Input() sliderImages:any
 
-  constructor() { }
+  constructor(config: NgbModalConfig, private modalService: NgbModal) {
+    config.backdrop = 'static';
+    config.keyboard = false;
+   }
 
   ngOnInit(): void {
   }
+
+
+  /*----Onclick seat map button-----*/
+openNetworkMapModal() {
+  const modalRef = this.modalService.open(NetworkMapModalComponent, {
+    size: 'lg',
+    windowClass: 'network-map-frame',
+    centered: true,
+  });
+  //modalRef.componentInstance.fleetSeatMap = item;
+}
 
 }
