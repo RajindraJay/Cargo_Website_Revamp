@@ -45,6 +45,7 @@
               "src/assets/scripts/yearpicker.js",
               "src/assets/scripts/socialSharing.js",
               "src/assets/scripts/localdata.js",
+              "src/assets/scripts/openseadragon/openseadragon.min.js",
               "src/assets/vendors/revolution/js/jquery.themepunch.tools.min.js",
               "src/assets/vendors/revolution/js/jquery.themepunch.revolution.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.slideanims.min.js",

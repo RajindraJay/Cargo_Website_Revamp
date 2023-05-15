@@ -98,6 +98,9 @@ export class OurNetworkPgComponent implements OnInit {
       this.ourNetworkBannerData = JSON.parse(result[0].subComponent);
       this.contentDataset = JSON.parse(result[1].subComponent);
     });
+
+
+   
   }
 
 }

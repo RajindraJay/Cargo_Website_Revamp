@@ -11,6 +11,7 @@ export class NetworkMapModalComponent implements OnInit {
   constructor(public activeModal: NgbActiveModal) { }
 
   ngOnInit(): void {
+    $.getScript('../assets/scripts/ourNetworkMaps.js');
   }
 
 }
