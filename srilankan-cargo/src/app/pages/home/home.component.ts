@@ -46,7 +46,7 @@ export class HomeComponent implements OnInit {
       id: 1,
       title: 'SriLankan Cargo "Bag It"',
       content:
-        'SriLankan Cargo “Bag It” allows you to conveniently carry up to 100kg to over 34 destinations from Sri Lanka, when you make that decision to move overseas.',
+        'SriLankan Cargo “Bag It” allows you to conveniently carry up to 100kg to over 36 destinations from Sri Lanka, when you make that decision to move overseas.',
       image: 'assets/images/main-carousel/slider1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: 'd-none',
