@@ -11,8 +11,8 @@
             <p class="card-text" [innerHTML]="(newsItem.news_content.length>120)? (newsItem.news_content | slice:0:120)+'<p>...Read more <span>'+newsItem.id+'</span></p>':(newsItem.news_content)"></p>
             <div class="col-md-10 d-flex justify-content-between card-sub-details">
                 <span><i class="bi bi-clock"></i> {{newsItem.news_date}}</span>
-                <span><i class="bi bi-person"></i> {{newsItem.news_uploader}}</span>
-                <span><i class="bi bi-share"></i> Share</span>
+                <!-- <span><i class="bi bi-person"></i> {{newsItem.news_uploader}}</span> -->
+                <!-- <span><i class="bi bi-share"></i> Share</span> -->
             </div>
     
         </div>

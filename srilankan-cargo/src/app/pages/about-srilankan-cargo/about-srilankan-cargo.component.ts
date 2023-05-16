@@ -39,7 +39,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       news_desc:
         'Connecting Sri Lanka to the World and Bringing the World to Sri Lanka.',
       news_image:
-        'assets/images/about-srilankan-cargo/find-out-more/img-1.png',
+        'assets/images/about-srilankan-cargo/find-out-more/img-1.jpg',
       news_btnTxt: 'Find Out More',
       news_actionURL: 'our-story',
     },
