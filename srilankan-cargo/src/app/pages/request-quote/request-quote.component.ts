@@ -11,6 +11,7 @@ import { ErrorStateMatcher } from '@angular/material/core';
 import { map, Observable, startWith } from 'rxjs';
 import { TYPE } from 'src/app/values.constants';
 //import Swal from 'sweetalert2';
+declare let $: any;
 
 export class MyErrorStateMatcher implements ErrorStateMatcher {
   isErrorState(
@@ -1313,6 +1314,7 @@ export class RequestQuoteComponent implements OnInit {
   /**----------submit data--------- */
   getInquiryFormData(data: any, event: any) {
     this.clicked = !this.clicked;
+    $("#btnsubmit").hide();
     this.contentServices.saveUserData(data).subscribe((result) => {
       this.output = result;
       const user_data = JSON.stringify(data);

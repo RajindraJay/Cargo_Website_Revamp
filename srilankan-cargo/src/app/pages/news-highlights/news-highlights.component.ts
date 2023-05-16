@@ -26,7 +26,7 @@ export class NewsHighlightsComponent implements OnInit {
     {
       id:"1",
       image_url:"assets/images/news-highlights/news-1.jpg",
-      news_date:"12/03/2023",
+      news_date:"10/05/2023",
       news_header:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product",
       news_content:"SriLankan Airlines is proud to introduce ULX, Our airport to airport premium product, when speed and service matter the most. This product offers our customers with advantages such as late bookings, late acceptance, priority loading and guaranteed uplift basis. Contact SriLankan Cargo Sales office for further information.",
       news_pin:"on",
@@ -234,7 +234,7 @@ getTopNews(){
       const currentDate = new Date();
       var startDate = new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, currentDate.getDate());
       var endDate = new Date();
-      this.recentNewsData = $.grep(this.allNewsData, function(a:any){
+      this.recentNewsData = $.grep(this.recentNewsData, function(a:any){
         var aDate = new Date(a.news_date);
         return aDate >= startDate && aDate <= endDate;
         
@@ -242,19 +242,25 @@ getTopNews(){
     if(this.recentNewsData.length == 0){
           this.Isvisible = false;
     }
+    else{
+      this.Isvisible = true;
+    }
       this.getTopNews();
     });
     this.getTopNews();
     const currentDate = new Date();
       var startDate = new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, currentDate.getDate());
       var endDate = new Date();
-      this.recentNewsData = $.grep(this.allNewsData, function(a:any){
+      this.recentNewsData = $.grep(this.recentNewsData, function(a:any){
         var aDate = new Date(a.news_date);
         return aDate >= startDate && aDate <= endDate;
         
     });
     if(this.recentNewsData.length == 0){
       this.Isvisible = false;
+}
+else{
+  this.Isvisible = true;
 }
     
     this.getTopNews();

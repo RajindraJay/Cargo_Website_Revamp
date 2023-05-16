@@ -91,7 +91,7 @@
                             </div>
 
                             <div class="col d-flex justify-content-end align-items-center submit-btnsec">
-                                <button mat-raised-button [disabled]="requestQuoteData.invalid"
+                                <button id="btnsubmit" mat-raised-button [disabled]="requestQuoteData.invalid"
                                     (click)="getInquiryFormData(requestQuoteData.value,$event); clicked = clicked;"
                                     class="btn-primary-dark me-2" type="submit">Submit&nbsp;&nbsp;<i
                                         class="bi bi-chevron-double-right"></i></button>
