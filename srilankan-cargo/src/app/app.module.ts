@@ -77,6 +77,7 @@ import { LightgalleryModule } from 'lightgallery/angular';
 import { SingleNewsPageComponent } from './pages/single-news-page/single-news-page.component';
 import { NgxSkeletonLoaderModule } from 'ngx-skeleton-loader';
 import { PreloaderComponent } from './components/preloader/preloader.component';
+import { NetworkMapModalComponent } from './components/network-map-modal/network-map-modal.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -127,7 +128,8 @@ import { PreloaderComponent } from './components/preloader/preloader.component';
         GsaAdvertisementsComponent,
         UldsTabComponent,
         SingleNewsPageComponent,
-        PreloaderComponent
+        PreloaderComponent,
+        NetworkMapModalComponent,
     ],
     providers: [],
     bootstrap: [AppComponent],

@@ -10,6 +10,8 @@ import SwiperCore, {
   SwiperOptions,
 } from 'swiper';
 import { ContentServices } from 'src/content.service';
+import { NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
+import { NetworkMapModalComponent } from 'src/app/components/network-map-modal/network-map-modal.component';
 
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
@@ -36,7 +38,7 @@ export class OurNetworkPgComponent implements OnInit {
     {
       id: '1',
       networkcontent_title: 'Global Connectivity',
-      networkcontent_desc: '<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">SriLankan Cargo provides connectivity to its global network of 34 destinations in 21 countries across Europe, the Middle East, South Asia, Southeast Asia, the Far East and Australia. Leveraging road and partner networks, we provide our customers with the flexibility to move cargo further beyond the destinations we serve. This includes utilizing road networks to connect domestic and international destinations in Europe, the Far East, the Middle East, India and Australia. Our extensive partner network also further expands our reach, helping us to serve over 200 destinations, worldwide.</span></font><br></p>',
+      networkcontent_desc: '<p class="MsoNormal" style="margin-bottom: 7.5pt; line-height: normal; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><font color="#666666" face="Arial, sans-serif"><span style="font-size: 12.6667px;">SriLankan Cargo provides connectivity to its global network of 36 destinations in 21 countries across Europe, the Middle East, South Asia, Southeast Asia, the Far East and Australia. Leveraging road and partner networks, we provide our customers with the flexibility to move cargo further beyond the destinations we serve. This includes utilizing road networks to connect domestic and international destinations in Europe, the Far East, the Middle East, India and Australia. Our extensive partner network also further expands our reach, helping us to serve over 200 destinations, worldwide.</span></font><br></p>',
     }
   ]
 
@@ -84,13 +86,21 @@ export class OurNetworkPgComponent implements OnInit {
     CompoentList: ['COM042', 'COM043'],
     LanguageCode: 'CLG001',
   };
-  constructor(private contentService: ContentServices) { }
+  constructor(private contentService: ContentServices) {
+    
+  }
+
+
+
 
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       this.ourNetworkBannerData = JSON.parse(result[0].subComponent);
       this.contentDataset = JSON.parse(result[1].subComponent);
     });
+
+
+   
   }
 
 }
