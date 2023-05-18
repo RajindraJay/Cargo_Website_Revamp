@@ -35,7 +35,8 @@
               "src/assets/css/socialSharing.css",
               "./node_modules/animate.css/animate.min.css",
               "src/styles.scss",
-              "src/assets/vendors/revolution/css/settings.css"
+              "src/assets/vendors/revolution/css/settings.css",
+              "src/assets/scripts/leaflet/leaflet.css"
             ],
             "scripts": [
               "./node_modules/jquery/dist/jquery.min.js",
@@ -46,6 +47,7 @@
               "src/assets/scripts/socialSharing.js",
               "src/assets/scripts/localdata.js",
               "src/assets/scripts/openseadragon/openseadragon.min.js",
+              "src/assets/scripts/leaflet/leaflet.js",
               "src/assets/vendors/revolution/js/jquery.themepunch.tools.min.js",
               "src/assets/vendors/revolution/js/jquery.themepunch.revolution.min.js",
               "src/assets/vendors/revolution/js/extensions/revolution.extension.slideanims.min.js",

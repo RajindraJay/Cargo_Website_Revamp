@@ -35,6 +35,7 @@ export class OurNetworkComponent implements OnInit {
   }
 
   ngOnInit(): void {
+    $.getScript('../assets/scripts/leafletMapConfig.js');
     this.countries=this.wolrdwideofficecountries;
     this.countryCodeCtrl.setValue("Australia")
     this.fillAddress('Australia');
