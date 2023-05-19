@@ -17,4 +17,20 @@ export class FacilitiesTabComponent implements OnInit {
     
   }
 
+
+  checkIsNumber(searchParameter:any){
+    var regExp = /[a-zA-Z]/g;
+    // const regex = /^[0-9]*$/;
+    // return regex.test(searchParameter);
+    console.log(typeof searchParameter)
+    if(regExp.test(searchParameter)){
+      return false;
+    } else {
+      console.log(searchParameter + "numbers only")
+      return searchParameter;
+    }
+
+
+  }
+
 }
