@@ -31,12 +31,16 @@ declare let $: any;
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 
+
+
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
   encapsulation: ViewEncapsulation.None,
 })
+
+ 
 export class HomeComponent implements OnInit {
   dataFromAPI: { title: any; content: any }[] = [];
 
@@ -50,7 +54,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/slider1.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl:"/products/special-services"
+      btnUrl: '/products/special-services',
     },
     {
       id: 2,
@@ -60,7 +64,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-2.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl:"/products/special-services"
+      btnUrl: '/products/special-services',
     },
     {
       id: 3,
@@ -70,7 +74,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/slider3.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl:"/products/product-categories"
+      btnUrl: '/products/product-categories',
     },
     {
       id: 4,
@@ -80,7 +84,7 @@ export class HomeComponent implements OnInit {
       image: 'assets/images/main-carousel/img-4.jpg',
       btnOneText: 'Explore',
       btnOneDisplay: '',
-      btnUrl:"/ground-handling/facilities"
+      btnUrl: '/ground-handling/facilities',
     },
   ];
 
@@ -97,12 +101,12 @@ export class HomeComponent implements OnInit {
       clickable: true,
     },
     navigation: true,
-    on:{
-      slideChange:()=>{
+    on: {
+      slideChange: () => {
         //console.log("slide changed");
         //$.getScript('../assets/scripts/mainCaroselAnimation.js');
-      }
-    }
+      },
+    },
   };
 
   /*------Booking widget dynamic data----*/
@@ -173,7 +177,8 @@ export class HomeComponent implements OnInit {
         'General freight carried efficiently and reliably, worldwide',
       category_image: 'assets/images/product-categories/product-1.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -184,7 +189,8 @@ export class HomeComponent implements OnInit {
         "We're experts in carrying dangerous goods, safely and responsibly",
       category_image: 'assets/images/product-categories/product-2.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -195,7 +201,8 @@ export class HomeComponent implements OnInit {
         'We handle beloved pets, precious livestock, and live animals with care and dignity, ensuring comfort and safety',
       category_image: 'assets/images/product-categories/product-3.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -206,7 +213,8 @@ export class HomeComponent implements OnInit {
         'Your perishables will arrive fresh with us, and always on time',
       category_image: 'assets/images/product-categories/product-4.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -216,7 +224,8 @@ export class HomeComponent implements OnInit {
       category_desc: 'We ensure the highest security for your valuables',
       category_image: 'assets/images/product-categories/product-5.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -226,7 +235,8 @@ export class HomeComponent implements OnInit {
       category_desc: "We're specialists in moving vulnerable items",
       category_image: 'assets/images/product-categories/product-6.png',
       category_btn1txt: 'Book Now',
-      category_btn1txtURL: 'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+      category_btn1txtURL:
+        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
       category_btn2txt: 'Request Quote',
       category_btn2txtURL: '/products/request-quote',
     },
@@ -345,42 +355,93 @@ export class HomeComponent implements OnInit {
     },
   ];
 
+  // worldwide_office_branches = [
+  //   {
+  //     ComponentCode: 'COM033',
+  //     SequenceNo: 1,
+  //     station_address:
+  //       'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+  //     station_email: 'donna@gsacargo.com.au',
+  //     country_name: 'Australia',
+  //     country_code: '1064',
+  //     station_active: '1',
+  //     station_fax: '00 617 3860 6755',
+  //     station_telephone: '00 617 3860 6700',
+  //     station_location: 'assets/images/worldwide-offices/map-colombo.png',
+  //     station_title: ' Brisbane ',
+  //     station_mobile: '123456',
+  //     station_sita: '1111111',
+  //     station_operationHours: '22222222',
+  //   },
+  //   {
+  //     ComponentCode: 'COM033',
+  //     SequenceNo: 1,
+  //     station_address:
+  //       'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+  //     station_email: 'donna@gsacargo.com.au',
+  //     country_name: 'Australia',
+  //     country_code: '1064',
+  //     station_active: '1',
+  //     station_fax: '00 617 3860 6755',
+  //     station_telephone: '00 617 3860 6700',
+  //     station_location: 'assets/images/worldwide-offices/map-colombo.png',
+  //     station_title: ' Brisbane ',
+  //     station_mobile: '6556465',
+  //     station_sita: '',
+  //     station_operationHours: '',
+  //   },
+  // ];
+
   worldwide_office_branches = [
     {
+      country: 'Australia',
+      country_latitude: '7.0698225',
+      country_longitude: '80.0828087',
+      zoomLevel: '8',
       ComponentCode: 'COM033',
-      SequenceNo: 1,
-      station_address:
-        'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
-      station_email: 'donna@gsacargo.com.au',
-      country_name: 'Australia',
-      country_code: '1064',
-      station_active: '1',
-      station_fax: '00 617 3860 6755',
-      station_telephone: '00 617 3860 6700',
-      station_location: 'assets/images/worldwide-offices/map-colombo.png',
-      station_title: ' Brisbane ',
-      station_mobile: '',
-      station_sita: '',
-      station_operationHours: '',
-    },
-    {
-      ComponentCode: 'COM033',
-      SequenceNo: 1,
-      station_address:
-        'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
-      station_email: 'donna@gsacargo.com.au',
-      country_name: 'Australia',
-      country_code: '1064',
-      station_active: '1',
-      station_fax: '00 617 3860 6755',
-      station_telephone: '00 617 3860 6700',
-      station_location: 'assets/images/worldwide-offices/map-colombo.png',
-      station_title: ' Brisbane ',
-      station_mobile: '6556465',
-      station_sita: '',
-      station_operationHours: '',
+      locations: [
+        {
+          ComponentCode: 'COM033',
+          SequenceNo: 1,
+          station_address:
+            'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+          station_email: 'donna@gsacargo.com.au',
+          country_name: 'Australia',
+          country_code: '1064',
+          station_active: '1',
+          station_fax: '00 617 3860 6755',
+          station_telephone: '00 617 3860 6700',
+          station_location: 'assets/images/worldwide-offices/map-colombo.png',
+          station_title: ' Brisbane ',
+          city_latitude: '79.8800584',
+          city_longitude: '7.1748961',
+        },
+        {
+          ComponentCode: 'COM033',
+          SequenceNo: 1,
+          station_address:
+            'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+          station_email: 'donna@gsacargo.com.au',
+          country_name: 'Australia',
+          country_code: '1064',
+          station_active: '1',
+          station_fax: '00 617 3860 6755',
+          station_telephone: '00 617 3860 6700',
+          station_location: 'assets/images/worldwide-offices/map-colombo.png',
+          station_title: ' Brisbane ',
+          city_latitude: '79.8632075',
+          city_longitude: '7.197639',
+        },
+      ],
     },
   ];
+
+
+ 
+ 
+
+
+
   /*------API Page Data----*/
   data: any = {
     PageCode: 'PA002',
@@ -421,7 +482,7 @@ export class HomeComponent implements OnInit {
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       console.log('connection success');
-      
+
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
@@ -438,13 +499,11 @@ export class HomeComponent implements OnInit {
       );
       // console.log( this.mainCaroselItems);
     });
+
   }
- 
+
   ngAfterViewInit() {
     //$.getScript('../assets/scripts/commonScript.js');
-   
-   
   }
-  
 }
 //data.map(val => ({name:val.name,description:val.description})); JSON.parse(result[0].subComponent);
