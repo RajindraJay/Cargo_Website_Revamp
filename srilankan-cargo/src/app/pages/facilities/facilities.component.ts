@@ -152,6 +152,7 @@ export class FacilitiesComponent implements OnInit {
       this.airportFacilities = JSON.parse(result[1].subComponent);
       this.facilitiesContact= JSON.parse(result[2].subComponent);
       this.facilitiesContact.forEach(ele=>{
+        
         ele.tel=ele.tel.toString().split(',');
         ele.fax=ele.fax.toString().split(',');
         ele.email=ele.email.toString().split(',');
