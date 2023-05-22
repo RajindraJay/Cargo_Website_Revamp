@@ -10,6 +10,8 @@ interface CountryCodes {
   code: string;
 }
 
+
+
 @Component({
   selector: 'app-our-network',
   templateUrl: './our-network.component.html',
@@ -30,12 +32,12 @@ export class OurNetworkComponent implements OnInit {
   test:any
 
   countryCodeCtrl = new FormControl('');
- 
 
   constructor() {
   }
 
   ngOnInit(): void {
+
     $.getScript('../assets/scripts/leafletMapConfig.js');
     this.countries=this.wolrdwideofficecountries;
     this.countryCodeCtrl.setValue("Australia")
