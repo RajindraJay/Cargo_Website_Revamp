@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { FormControl } from '@angular/forms';
 import { trim } from 'jquery';
 import { Observable } from 'rxjs';
@@ -16,6 +16,7 @@ interface CountryCodes {
   styleUrls: ['./our-network.component.scss'],
 })
 export class OurNetworkComponent implements OnInit {
+  @ViewChild('txtcountry', { static: false }) txtcountry!: ElementRef<HTMLInputElement>;
   @Input() wolrdwideofficecountries: any;
   @Input() wolrdwideofficeofficeBranches: any;
   @Input() ourNetworkImage: any;
@@ -44,6 +45,8 @@ export class OurNetworkComponent implements OnInit {
   onClickGetLocation(event: any) {
     // console.log(event.target.innerText);
     this.fillAddress(event.target.innerText);
+    /**----Make the input field unfocus once clicked on it------ */
+    this.txtcountry.nativeElement.blur();
   }
 
   onKeyUpTxtCountrySearch(event: any){
