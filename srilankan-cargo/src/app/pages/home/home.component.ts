@@ -413,8 +413,8 @@ export class HomeComponent implements OnInit {
           station_telephone: '00 617 3860 6700',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: ' Brisbane ',
-          city_latitude: '79.8800584',
-          city_longitude: '7.1748961',
+          city_latitude: '7.1748961',
+          city_longitude: '79.8800584',
         },
         {
           ComponentCode: 'COM033',
@@ -429,11 +429,36 @@ export class HomeComponent implements OnInit {
           station_telephone: '00 617 3860 6700',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: ' Brisbane ',
-          city_latitude: '79.8632075',
-          city_longitude: '7.197639',
+          city_latitude: '7.197639',
+          city_longitude: '79.8632075',
         },
       ],
     },
+    {
+      country: 'Bahrains',
+      country_latitude: '7.0698225',
+      country_longitude: '80.0828087',
+      zoomLevel: '8',
+      ComponentCode: 'COM033',
+      locations: [
+        {
+          ComponentCode: 'COM033',
+          SequenceNo: 1,
+          station_address:
+            'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+          station_email: 'donna@gsacargo.com.au',
+          country_name: 'Bahrains',
+          country_code: '1064',
+          station_active: '1',
+          station_fax: '00 617 3860 6755',
+          station_telephone: '00 617 3860 6700',
+          station_location: 'assets/images/worldwide-offices/map-colombo.png',
+          station_title: 'Bahrains',
+          city_latitude: '26.1948076',
+          city_longitude: '50.4693318',
+        }
+      ],
+    }
   ];
 
 
