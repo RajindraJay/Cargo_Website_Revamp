@@ -124,8 +124,18 @@ $dark-blue: #153d8a;
     display: flex;
     justify-content: end;
     margin-bottom: 2rem;
+    // button,a {
+    //   background-color: $light-blue;
+    //   color: white;
+    //   font-weight: 400;
+    // }
     button,a {
       background-color: $light-blue;
+      color: white;
+      font-weight: 400;
+    }
+    button:hover,a:hover {
+      background-color:$dark-blue;
       color: white;
       font-weight: 400;
     }
