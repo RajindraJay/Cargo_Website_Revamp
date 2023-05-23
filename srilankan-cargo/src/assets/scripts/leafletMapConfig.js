@@ -5,9 +5,7 @@ $(document).ready(function () {
   var worldWideLatitude = JSON.parse(localStorage.getItem("worldWideLatitude"));
   var worldWideLongitude = JSON.parse(localStorage.getItem("worldWideLongitude"));
   var worldWideZoomlevel = JSON.parse(localStorage.getItem("worldWideZoomlevel"));
-  console.log(worldWideLatitude);
-  console.log(worldWideLongitude);
-  console.log(worldWideZoomlevel);
+  
 
   var mapDetails = JSON.parse(localStorage.getItem("mapFeature"));
 
