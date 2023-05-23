@@ -395,9 +395,9 @@ export class HomeComponent implements OnInit {
   worldwide_office_branches = [
     {
       country: 'Australia',
-      country_latitude: '7.0698225',
-      country_longitude: '80.0828087',
-      zoomLevel: '8',
+      country_latitude: '-34.0484567',
+      country_longitude: '144.0344177',
+      zoomLevel: '5',
       ComponentCode: 'COM033',
       locations: [
         {
@@ -413,8 +413,8 @@ export class HomeComponent implements OnInit {
           station_telephone: '00 617 3860 6700',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: ' Brisbane ',
-          city_latitude: '79.8800584',
-          city_longitude: '7.1748961',
+          city_latitude: '-37.7265801',
+          city_longitude: '144.7568701',
         },
         {
           ComponentCode: 'COM033',
@@ -429,11 +429,36 @@ export class HomeComponent implements OnInit {
           station_telephone: '00 617 3860 6700',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: ' Brisbane ',
-          city_latitude: '79.8632075',
-          city_longitude: '7.197639',
+          city_latitude: '-35.0832284',
+          city_longitude: '148.6241532',
         },
       ],
     },
+    {
+      country: 'Bahrains',
+      country_latitude: '26.1840256',
+      country_longitude: '50.5362329',
+      zoomLevel: '8',
+      ComponentCode: 'COM033',
+      locations: [
+        {
+          ComponentCode: 'COM033',
+          SequenceNo: 1,
+          station_address:
+            'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+          station_email: 'donna@gsacargo.com.au',
+          country_name: 'Bahrains',
+          country_code: '1064',
+          station_active: '1',
+          station_fax: '00 617 3860 6755',
+          station_telephone: '00 617 3860 6700',
+          station_location: 'assets/images/worldwide-offices/map-colombo.png',
+          station_title: 'Bahrains',
+          city_latitude: '26.1948076',
+          city_longitude: '50.4693318',
+        }
+      ],
+    }
   ];
 
 

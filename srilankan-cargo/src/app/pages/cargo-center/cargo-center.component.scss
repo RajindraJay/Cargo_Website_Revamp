@@ -29,6 +29,11 @@ $dark-blue:#153D8A;
     color: white;
     font-weight: 400;
   }
+  button:hover,a:hover {
+    background-color: $dark-blue;
+    color: white;
+    font-weight: 400;
+  }
 }
 
 .single-image-section{

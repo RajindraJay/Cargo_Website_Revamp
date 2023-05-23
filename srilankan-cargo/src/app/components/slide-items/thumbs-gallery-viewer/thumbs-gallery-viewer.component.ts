@@ -88,7 +88,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     
   }
 
-
+  
   redirectTo(url:string,optionName:string){
    
     if(url.includes("http")){
