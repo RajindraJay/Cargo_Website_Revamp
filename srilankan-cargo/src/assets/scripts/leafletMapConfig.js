@@ -2,11 +2,18 @@ $(document).ready(function () {
 
   var map = null; // Variable to hold the map object
 
+  var worldWideLatitude = JSON.parse(localStorage.getItem("worldWideLatitude"));
+  var worldWideLongitude = JSON.parse(localStorage.getItem("worldWideLongitude"));
+  var worldWideZoomlevel = JSON.parse(localStorage.getItem("worldWideZoomlevel"));
+  console.log(worldWideLatitude);
+  console.log(worldWideLongitude);
+  console.log(worldWideZoomlevel);
+
   var mapDetails = JSON.parse(localStorage.getItem("mapFeature"));
 
   function initializeMap() {
     // Initialize the map
-    map = L.map('leaf-map').setView([7.0698225, 80.0828087], 9);
+    map = L.map('leaf-map').setView([worldWideLatitude, worldWideLongitude],worldWideZoomlevel);
 
     var geojson = {
       "type": "FeatureCollection",

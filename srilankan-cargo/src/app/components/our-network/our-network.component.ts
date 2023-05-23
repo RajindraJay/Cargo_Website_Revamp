@@ -134,7 +134,12 @@ export class OurNetworkComponent implements OnInit {
       };
     });
    
-
+// console.log(JSON.stringify(this.officeBranches[0].country_latitude));
+// console.log(JSON.stringify(this.officeBranches[0].country_longitude));
+// console.log(JSON.stringify(this.officeBranches[0].zoomLevel));
+localStorage.setItem('worldWideLatitude', JSON.stringify(this.officeBranches[0].country_latitude));
+localStorage.setItem('worldWideLongitude', JSON.stringify(this.officeBranches[0].country_longitude));
+localStorage.setItem('worldWideZoomlevel', JSON.stringify(this.officeBranches[0].zoomLevel));
     localStorage.setItem('mapFeature', JSON.stringify(features));
     $.getScript('../assets/scripts/leafletMapConfig.js');
     // console.log
