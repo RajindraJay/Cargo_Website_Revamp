@@ -93,7 +93,7 @@ export class OurNetworkComponent implements OnInit {
   }
 
   onKeyUpTxtCountrySearch(event: any) {
-    this.countries = this.wolrdwideofficecountries.filter((x: { country_name: any; }) => x.country_name.toLocaleLowerCase().includes(event));
+    this.countries = this.wolrdwideofficecountries.filter((x: { country: any; }) => x.country.toLocaleLowerCase().includes(event));
 
   }
 

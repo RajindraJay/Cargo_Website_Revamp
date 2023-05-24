@@ -31,16 +31,12 @@ declare let $: any;
 // install Swiper modules
 SwiperCore.use([EffectFade, Autoplay, Pagination, Navigation]);
 
-
-
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],
   encapsulation: ViewEncapsulation.None,
 })
-
- 
 export class HomeComponent implements OnInit {
   dataFromAPI: { title: any; content: any }[] = [];
 
@@ -346,12 +342,22 @@ export class HomeComponent implements OnInit {
 
   worldwide_office_countries = [
     {
-      country_code: '1064',
       country_name: 'Australia',
+      // country_latitude: '-34.0484567',
+      // country_longitude: '144.0344177',
+      // zoomLevel: '5',
+      // ComponentCode: 'COM033',
+      country_code:'1064',
+      //locations: [],
     },
     {
-      country_code: '1071',
       country_name: 'Bahrains',
+      // country_latitude: '-34.0484567',
+      // country_longitude: '144.0344177',
+      // zoomLevel: '5',
+      // ComponentCode: 'COM033',
+      country_code:'1071',
+      //locations: [],
     },
   ];
 
@@ -391,6 +397,27 @@ export class HomeComponent implements OnInit {
   //     station_operationHours: '',
   //   },
   // ];
+
+  worldwide_office_branches_Attr_new: any;
+
+  worldwide_office_branches_Attr: any = [
+    {
+      ComponentCode: 'COM033',
+      SequenceNo: 1,
+      station_address:
+        'SriLankan Cargo<br/> C/o GSA Cargo Services<br/> P.O. Box 566<br/> Cannon Hill<br/> Brisbane QLD 4170<br/> Australia',
+      station_email: 'donna@gsacargo.com.au',
+      country_name: 'Australia',
+      country_code: '1064',
+      station_active: '1',
+      station_fax: '00 617 3860 6755',
+      station_telephone: '00 617 3860 6700',
+      station_location: 'assets/images/worldwide-offices/map-colombo.png',
+      station_title: ' Brisbane ',
+      city_latitude: '-37.7265801',
+      city_longitude: '144.7568701',
+    },
+  ];
 
   worldwide_office_branches = [
     {
@@ -456,16 +483,10 @@ export class HomeComponent implements OnInit {
           station_title: 'Bahrains',
           city_latitude: '26.1948076',
           city_longitude: '50.4693318',
-        }
+        },
       ],
-    }
+    },
   ];
-
-
- 
- 
-
-
 
   /*------API Page Data----*/
   data: any = {
@@ -479,8 +500,15 @@ export class HomeComponent implements OnInit {
       'COM011',
       'COM012',
       'COM032',
-      'COM033',
+      //'COM033',
     ],
+    LanguageCode: 'CLG001',
+  };
+
+  datas: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP006',
+    CompoentList: ['COM033'],
     LanguageCode: 'CLG001',
   };
 
@@ -507,7 +535,6 @@ export class HomeComponent implements OnInit {
   ngOnInit(): void {
     this.contentService.getAllComponents(this.data).subscribe((result) => {
       console.log('connection success');
-
       this.mainCaroselItems = JSON.parse(result[0].subComponent);
       this.booking_widget_data = JSON.parse(result[1].subComponent);
       this.shedule_bar_data = JSON.parse(result[2].subComponent);
@@ -515,7 +542,87 @@ export class HomeComponent implements OnInit {
       this.special_services = JSON.parse(result[4].subComponent);
       this.our_network = JSON.parse(result[5].subComponent);
       this.worldwide_office_countries = JSON.parse(result[6].subComponent);
-      this.worldwide_office_branches = JSON.parse(result[7].subComponent);
+      //console.log(this.worldwide_office_countries);
+      //this.worldwide_office_branches = JSON.parse(result[7].subComponent);
+
+      this.contentService.getAllComponents(this.datas).subscribe((result) => {
+        this.worldwide_office_branches_Attr = JSON.parse(
+          result[0].subComponent
+        );
+        //console.log(this.worldwide_office_branches_Attr);
+        // for (var k = 0; k < this.worldwide_office_countries.length; k++) {
+        //   for (var j = 0; j < this.worldwide_office_branches_Attr.length; j++) {
+        //     if (
+        //       this.worldwide_office_countries[k].country ==
+        //       this.worldwide_office_branches_Attr[j].country_name
+        //     ) {
+        //       this.worldwide_office_branches.push(
+        //         this.worldwide_office_countries[k]
+        //       );
+        //       this.worldwide_office_branches_Attr_new = [];
+        //       this.worldwide_office_branches_Attr_new.push(
+        //         this.worldwide_office_branches_Attr[j]
+        //       );
+        //       this.worldwide_office_countries[k].locations = [];
+        //       this.worldwide_office_branches_Attr = [];
+        //       // this.worldwide_office_countries[k].locations.push(this.worldwide_office_branches_Attr_new[j])
+        //     }
+        //   }
+        // }
+        function combineArrays(countries:any, branches:any) {
+          var combined = [];
+        
+          for (var i = 0; i < countries.length; i++) {
+            var country = countries[i];
+            var combinedCountry: any = {
+              ComponentCode: country.ComponentCode,
+              SequenceNo: country.SequenceNo,
+              country: country.country,
+              country_code: country.country_code,
+              zoomLevel: country.zoomLevel,
+              country_longitude: country.country_longitude,
+              country_latitude: country.country_latitude,
+              locations: []
+            };
+        
+            for (var j = 0; j < branches.length; j++) {
+              var branch = branches[j];
+              if (branch.country_name === country.country) {
+                var combinedBranch: any = {
+                  ComponentCode: branch.ComponentCode,
+                  SequenceNo: branch.SequenceNo,
+                  station_address: branch.station_address,
+                  station_email: branch.station_email,
+                  country_name: branch.country_name,
+                  country_code: branch.country_code,
+                  station_location: branch.station_location,
+                  city_longitude: branch.city_longitude,
+                  station_active: branch.station_active,
+                  station_fax: branch.station_fax,
+                  station_telephone: branch.station_telephone,
+                  city_latitude: branch.city_latitude,
+                  station_title: branch.station_title,
+                  station_mobile: branch.station_mobile
+                };
+        
+                combinedCountry.locations.push(combinedBranch);
+              }
+            }
+        
+            combined.push(combinedCountry);
+          }
+        
+          return combined;
+        }
+        
+        // Usage
+        var combinedArray = combineArrays(this.worldwide_office_countries, this.worldwide_office_branches_Attr);
+        this.worldwide_office_branches = combinedArray;
+        console.log(combinedArray);
+        
+        
+      });
+
       this.dataFromAPI = JSON.parse(result[0].subComponent).map(
         (val: { title: any; content: any }) => ({
           title: val.title,
@@ -524,7 +631,6 @@ export class HomeComponent implements OnInit {
       );
       // console.log( this.mainCaroselItems);
     });
-
   }
 
   ngAfterViewInit() {
