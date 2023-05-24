@@ -36,7 +36,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Exports',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/Exports.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -68,7 +68,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Regular Approvals',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/Regular-Approvals.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -92,7 +92,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Special Handling Cargo',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/SpecialHandlingCargo.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -119,7 +119,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'e-AWB',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/e-AWB.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -138,7 +138,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Packing',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/Packing.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -159,7 +159,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Acceptance Cut Off time',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/AcceptanceCutOff.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -213,7 +213,7 @@ settings = {
         thumb_btn_redirect:"on",
         thumb_title: 'Charges',
         thumb_images: [
-          'assets/images/cargo-center/product-banner.jpg'
+          'assets/images/cargo-center/TimeCharges.jpg'
         ],
         button_visibility:'',
         thumb_btn_one_label:'Book Now',
@@ -242,7 +242,7 @@ settings = {
       thumb_title: 'Imports',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-3.jpg'
+        'assets/images/cargo-center/Imports.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -281,7 +281,7 @@ settings = {
       thumb_title: 'Required Documents',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/RequiredDocuments.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -305,7 +305,7 @@ settings = {
       thumb_title: 'Contact Details',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/ContactDetails.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -393,7 +393,7 @@ settings = {
       pdf_visibility:"",
       pdf_link:"/assets/pdf/cargo-center/WH-CHARGES-STRUCTURE.pdf",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/WarehouseCharges.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -466,7 +466,7 @@ settings = {
       thumb_title: 'Transfer / Transit Cargo',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/TransferTransitCargo.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -502,7 +502,7 @@ settings = {
       thumb_title: 'Cargo Claim Procedure',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/CargoClaimProcedure.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
@@ -538,7 +538,7 @@ settings = {
       thumb_title: 'Online Payments',
       pdf_visibility:"d-none",
       thumb_images: [
-        'assets/images/cargo-center/product-banner.jpg'
+        'assets/images/cargo-center/OnlinePayments.jpg'
       ],
       button_visibility:'',
       thumb_btn_one_label:'Book Now',
