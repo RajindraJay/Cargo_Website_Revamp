@@ -108,10 +108,10 @@
                   (click)="onClickTxtCountrySearch()" (keyup)="onKeyUpTxtCountrySearch(txtcountry.value)">
                 <mat-autocomplete #auto="matAutocomplete">
                   <mat-option (click)="onClickGetLocation($event)"   *ngFor="let country of countries"
-                    value="{{country.country_name}}">
+                    value="{{country.country}}">
                     <flag code="{{country.country_code}}" [size]="'lg'" [effect]="'wave'"></flag>
                     <span>&nbsp;&nbsp;</span>
-                    <small>{{country.country_name}}</small>
+                    <small>{{country.country}}</small>
                   </mat-option>
                 </mat-autocomplete>
               </mat-form-field>

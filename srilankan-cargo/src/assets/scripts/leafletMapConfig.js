@@ -34,7 +34,8 @@ $(document).ready(function () {
         var popupContent = '<strong>' + feature.properties.name + '</strong><br>' +
           'Telephone: ' + feature.properties.telephone + '<br>' +
           'Email: ' + feature.properties.email + '<br>' +
-          'Fax: ' + feature.properties.fax;
+          'Fax: ' + feature.properties.fax + '<br>' + 
+          'Address: ' + feature.properties.address ;
         layer.bindPopup(popupContent);
       },
       pointToLayer: function (feature, latlng) {
