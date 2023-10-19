@@ -17,7 +17,7 @@ export class NewsHighlightsComponent implements OnInit {
         banner_heading: 'News Highlights',
         banner_desc:
           '',     
-        banner_image: 'assets/images/our-fleet/our-fleet-banner.jpg',
+        banner_image: 'assets/images/news-highlights/newsbanner.jpg',
       },
     ];
 

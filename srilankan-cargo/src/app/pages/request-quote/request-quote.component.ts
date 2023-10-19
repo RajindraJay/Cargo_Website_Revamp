@@ -1318,7 +1318,13 @@ export class RequestQuoteComponent implements OnInit {
     this.contentServices.saveUserData(data).subscribe((result) => {
       this.output = result;
       const user_data = JSON.stringify(data);
-
+     // $('#alertmsgsuccess').show();
+      if(this.output == true){
+      $('#alertmsgsuccess').show();
+      }
+      else{
+      $('#alertmsgfail').show();
+      }
       const msg = 'Inquiry Submitted! Kindly check your email shortly.';
       //this.toast(TYPE.SUCCESS,false,msg)
       setTimeout(function () {

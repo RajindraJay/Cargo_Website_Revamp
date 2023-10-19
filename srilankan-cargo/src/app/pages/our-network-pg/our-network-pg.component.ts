@@ -46,7 +46,7 @@ export class OurNetworkPgComponent implements OnInit {
   contentImages = [
     {
       image_title: 'UL Network',
-      image_url: 'assets/images/our-network/net-1.jpg'
+      image_url: 'assets/images/our-network/net-4.jpg'
     },
     {
       image_title: 'Road Network',

@@ -21,8 +21,8 @@ settings = {
       {
         id: '1',
         banner_heading: 'Cargo Center',
-        banner_desc:
-          'The perfect hub in the ocean in South Asia, SriLankan Cargo flagship facility is conveniently located within the premises of the Bandaranaike International Airport, offering over 25,000 square metres of storage space. As the cargo arm of the award-winning National Carrier of Sri Lanka, it enjoys the unparalleled advantage of being strategically positioned in the Indian Ocean between the commercial centres of the East and West.',
+        banner_desc:'',
+          //'The perfect hub in the ocean in South Asia, SriLankan Cargo flagship facility is conveniently located within the premises of the Bandaranaike International Airport, offering over 25,000 square metres of storage space. As the cargo arm of the award-winning National Carrier of Sri Lanka, it enjoys the unparalleled advantage of being strategically positioned in the Indian Ocean between the commercial centres of the East and West.',
         banner_image: 'assets/images/cargo-center/product-banner.jpg',
       },
     ];

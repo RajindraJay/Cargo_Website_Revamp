@@ -16,7 +16,7 @@ export class RecentnewsHighlightItemComponent implements OnInit {
   }
 
   viewRecentNews(newsId:any){
-    this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId.SequenceNo}});
+    this.router.navigate(['/about-us/news-highlights/news-details'],{queryParams:{newsId:newsId}});
     this.contentServices.setMessage(newsId);
   }
 }

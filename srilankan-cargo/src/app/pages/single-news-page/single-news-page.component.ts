@@ -24,7 +24,7 @@ export class SingleNewsPageComponent implements OnInit {
   data: any = {
     PageCode: 'PA002',
     InnerPageCode: 'IP007',
-    CompoentList: ['COM054'],
+    CompoentList: ['COM055'],
     LanguageCode: 'CLG001',
   };
   allNewsItems: any;

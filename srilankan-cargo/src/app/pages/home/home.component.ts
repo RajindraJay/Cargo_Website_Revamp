@@ -82,6 +82,16 @@ export class HomeComponent implements OnInit {
       btnOneDisplay: '',
       btnUrl: '/ground-handling/facilities',
     },
+    {
+      id: 5,
+      title: '',
+      content:
+        '',
+      image: 'assets/images/main-carousel/img-5.jpg',
+      btnOneText: 'Explore',
+      btnOneDisplay: '',
+      btnUrl: '/about-us/about-cargo',
+    },
   ];
 
   /*----Main Carosel Configurations-------*/

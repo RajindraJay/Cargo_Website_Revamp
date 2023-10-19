@@ -35,7 +35,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
       {
         inquery_index:"1",
         inq_Q:"What items are not accepted by SriLankan Cargo ?",
-        inq_A:'<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr><td width="3%"><div align="right">-</div></td><td width="3%">&nbsp;</td><td width="94%">Any endangered species.</td></tr><tr><td><div align="right">&nbsp;-</div></td><td>&nbsp;</td><td>Crocodile skin products (bags, shoes, etc ...).</td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Antiques (export only).<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Shark Fins.<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Hunting trophies.</td></tr></tbody></table>'
+        inq_A:'<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(102, 102, 102); font-family: Arial; font-size: 12.8px; background-color: rgb(255, 255, 255);"><tbody><tr><td width="3%"><div align="right">-</div></td><td width="3%">&nbsp;</td><td width="94%">Any endangered species.</td></tr><tr><td><div align="right">&nbsp;-</div></td><td>&nbsp;</td><td>Crocodile skin products (bags, shoes, etc ...).</td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Antiques (export only).<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Shark Fins.<br></td></tr><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Hunting trophies.</td><tr><td height="19" valign="top"><div align="right">-<br></div></td><td>&nbsp;</td><td>Specific Dog and Cat breeds.</td></tr></tbody></table>'
       },
       {
         inquery_index:"2",
@@ -126,7 +126,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">08)\n' +
-          '  &nbsp;&nbsp;&nbsp;&nbsp;Human Remain<o:p></o:p></span></p>\n' +
+          '  &nbsp;&nbsp;&nbsp;&nbsp;Human Remains<o:p></o:p></span></p>\n' +
           '  <p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;line-height:\n' +
           '  normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\n' +
           '  mso-fareast-font-family:&quot;Times New Roman&quot;">09)&nbsp;&nbsp;&nbsp;&nbsp;\n' +

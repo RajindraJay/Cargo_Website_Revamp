@@ -87,7 +87,7 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
-          subNavName:"Cargo Center",
+          subNavName:"Cargo Centre",
           subNavLink:"/ground-handling/cargo-center"
         },
         {

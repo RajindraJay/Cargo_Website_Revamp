@@ -94,7 +94,7 @@ export class OurStoryComponent implements OnInit {
     {
       id: "1",
       vision_title: "our vision",
-      vision_content: 'To be the most preferred airline in Asia',
+      vision_content: 'We aspire to be the airline of choice for travelers seeking a unique, authentic Sri Lankan experience. delivered with warmth, care, and hospitality.',
       vision_ImgURL: 'assets/images/our-story/our-vision.jpg'
     }
   ]
@@ -104,7 +104,7 @@ export class OurStoryComponent implements OnInit {
     {
       id: "1",
       mission_title: "our mission",
-      mission_content: 'To delight our customers with a reliable and pleasant travel experience with warmth and hospitality, the Sri Lankan way. We strive to meet our stakeholder expectations as a competent, proactive and diligent organization which is financially viable.',
+      mission_content: 'To grow a sustainable, profitable airline that promotes Sri Lanka to the world, supports tourism, Sri Lankans overseas and the national economy whilst developing an air transport hub taking advantage our unique Indian Ocean location. To be an aviation centre of excellence, developing talent for the Airline and the wider industry. We are committed to do a business in an ethical manner, which yields is long-term, sustainable benefits for the country and the communities we serve.',
       mission_ImgURL: 'assets/images/our-story/our-mission.jpg'
     }
   ]

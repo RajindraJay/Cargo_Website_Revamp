@@ -268,14 +268,14 @@ const routes: Routes = [
             component:CargoCenterComponent,
             path: 'cargo-center',
             data: {
-              title: 'Cargo Center',
+              title: 'Cargo Centre',
               breadcrumb: [
                 {
                   label: 'Home',
                   url: '/home'
                 },
                 {
-                  label: 'Ground Handling / Cargo Center',
+                  label: 'Ground Handling / Cargo Centre',
                   url: ''
                 }
               ]
