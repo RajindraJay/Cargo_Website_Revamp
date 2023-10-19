@@ -8,12 +8,13 @@ $dark-blue: #153d8a;
 
 .flight-info-card {
   .fleet-data-wrapper {
-    width: 75%;
-    height: 350px;
+    width: 95%;
+    // height:400px;
+    height: 576px;
     overflow-x: hidden;
     .swiper {
-      width: 100%;
-      height: 100%;
+      width: 50%;
+      height:100%;
       overflow-x: hidden;
     }
 
@@ -37,12 +38,12 @@ $dark-blue: #153d8a;
       align-items: center;
     }
 
-    .swiper-slide img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    // .swiper-slide img {
+    //   display: block;
+    //   width: 68%;
+    //   height: 100%;
+    //   object-fit: cover;
+    // }
 
     .swiper-slide {
       background-size: cover;
@@ -74,10 +75,16 @@ $dark-blue: #153d8a;
     }
 
     .swiper-slide img {
+      // display: block;
+      // width:55%;
+      // height: 100%;
+      // object-fit: cover;
+      // border-radius: 10px;
       display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+    width: 86%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
     }
 
     // Swiper navigation button styles

@@ -34,7 +34,6 @@
                 <div *ngFor="let eachLink of top_nav_links" class="col-lg-2 col-md-3 col-sm-6 col-6">
                   <a style="cursor: pointer;" class="nav-link" (click)="redirectTo(eachLink.link)" >{{eachLink.label}}</a>
                 </div>
-               
               </div>
             </div>
 
@@ -46,10 +45,7 @@
                   <hr />
                   <div class="d-flex flex-column">
                     <a  style="display: inline;margin-bottom: 0.5rem;" *ngFor="let eachSub of eachSubNav.subNavs" class="nav-link" [routerLink]="[eachSub.subNavLink]">{{eachSub.subNavName}}</a>
-                
                   </div>
-                  
-               
                 </div>
 
               </div>
