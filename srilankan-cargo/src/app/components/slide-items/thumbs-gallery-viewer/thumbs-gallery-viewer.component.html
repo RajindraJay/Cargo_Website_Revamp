@@ -27,7 +27,7 @@
                 </lightgallery>
             </div>
         </div>
-        <div style="color: #7E7E7E !important;margin-top: -5rem;" class="col-md-12 flight-context" [innerHTML]="thumbGalleryData.thumb_content
+        <div style="color: #7E7E7E !important;" class="col-md-12 flight-context {{textHeight}}" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
         <!-- Buttons Handlers -->
         <div *ngIf="thumbRedirectType==false" class="button-section {{thumbGalleryData.button_visibility}}">

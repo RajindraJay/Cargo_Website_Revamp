@@ -70,6 +70,11 @@ export class ThumbsGalleryViewerComponent implements OnInit {
   thumbRedirectType=false;//check whether buttons contains links or not
   thumbImagesStatus='';
 
+  /**
+   * Text content adjustments
+   */
+  textHeight='';
+
   ngOnInit(): void { 
     
     if(this.thumbGalleryData.thumb_images.length==0){
@@ -84,6 +89,12 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     
     if(this.thumbGalleryData.thumb_btn_redirect=='on'){
       this.thumbRedirectType=true;
+    }
+
+    if(window.location.pathname=="/ground-handling/cargo-center"){
+      this.textHeight='text-height-cargo-center';
+    }else{
+      this.textHeight='text-height';
     }
     
   }

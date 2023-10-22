@@ -149,6 +149,15 @@ $dark-blue: #153d8a;
   }
 }
 
+//dynamic text height
+.text-height{
+  margin-top: -5rem;
+}
+
+.text-height-cargo-center{
+  margin-top:2rem;
+}
+
 @media (max-width: 425px) {
   .flight-info-card {
     .fleet-data-wrapper {
