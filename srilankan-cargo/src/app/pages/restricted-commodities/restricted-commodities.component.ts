@@ -15,7 +15,7 @@ export class RestrictedCommoditiesComponent implements OnInit {
         banner_heading: 'Restricted Commodities',
         banner_desc:
           "Certain items of carriage are categorized as \"restricted items \". Conditions of carriage for these items change occasionally due to amendments made to existing laws or when new laws are implemented in countries of the SriLankan Airlines network. We encourage you to check this site frequently and contact us if you need any assistance. ",
-        banner_image: 'assets/images/restricted-commodities/product-banner.jpg',
+        banner_image: 'assets/images/restricted-commodities/product-banner-new.jpg',
       },
     ];
 

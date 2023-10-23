@@ -28,7 +28,7 @@ export class AboutSrilankanCargoComponent implements OnInit {
       banner_heading: 'About SriLankan Cargo',
       banner_desc:
         'SriLankan Cargo is the Cargo Arm of SriLankan Airlines - The National Carrier of Sri Lanka.',
-      banner_image: 'assets/images/about-srilankan-cargo/intro-image.jpg',
+      banner_image: 'assets/images/about-srilankan-cargo/intro-image-new.jpg',
     },
   ];
   /*---news hightligt banner data---*/
