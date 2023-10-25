@@ -50,11 +50,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+93',
       code: 'AF',
     },
-    {
-      name: 'Aland Islands',
-      dial_code: '+358',
-      code: 'AX',
-    },
+    // {
+    //   name: 'Aland Islands',
+    //   dial_code: '+358',
+    //   code: 'AX',
+    // },
     {
       name: 'Albania',
       dial_code: '+355',
@@ -85,11 +85,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+1264',
       code: 'AI',
     },
-    {
-      name: 'Antarctica',
-      dial_code: '+672',
-      code: 'AQ',
-    },
+    // {
+    //   name: 'Antarctica',
+    //   dial_code: '+672',
+    //   code: 'AQ',
+    // },
     {
       name: 'Antigua and Barbuda',
       dial_code: '+1268',
@@ -195,11 +195,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+55',
       code: 'BR',
     },
-    {
-      name: 'British Indian Ocean Territory',
-      dial_code: '+246',
-      code: 'IO',
-    },
+    // {
+    //   name: 'British Indian Ocean Territory',
+    //   dial_code: '+246',
+    //   code: 'IO',
+    // },
     {
       name: 'Brunei Darussalam',
       dial_code: '+673',
@@ -480,11 +480,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+502',
       code: 'GT',
     },
-    {
-      name: 'Guernsey',
-      dial_code: '+44',
-      code: 'GG',
-    },
+    // {
+    //   name: 'Guernsey',
+    //   dial_code: '+44',
+    //   code: 'GG',
+    // },
     {
       name: 'Guinea',
       dial_code: '+224',
@@ -805,11 +805,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+31',
       code: 'NL',
     },
-    {
-      name: 'Netherlands Antilles',
-      dial_code: '+599',
-      code: 'AN',
-    },
+    // {
+    //   name: 'Netherlands Antilles',
+    //   dial_code: '+599',
+    //   code: 'AN',
+    // },
     {
       name: 'New Caledonia',
       dial_code: '+687',
@@ -900,11 +900,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+63',
       code: 'PH',
     },
-    {
-      name: 'Pitcairn',
-      dial_code: '+872',
-      code: 'PN',
-    },
+    // {
+    //   name: 'Pitcairn',
+    //   dial_code: '+872',
+    //   code: 'PN',
+    // },
     {
       name: 'Poland',
       dial_code: '+48',
@@ -945,11 +945,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+262',
       code: 'RE',
     },
-    {
-      name: 'Saint Barthelemy',
-      dial_code: '+590',
-      code: 'BL',
-    },
+    // {
+    //   name: 'Saint Barthelemy',
+    //   dial_code: '+590',
+    //   code: 'BL',
+    // },
     {
       name: 'Saint Helena, Ascension and Tristan Da Cunha',
       dial_code: '+290',
@@ -1055,11 +1055,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+211',
       code: 'SS',
     },
-    {
-      name: 'South Georgia and the South Sandwich Islands',
-      dial_code: '+500',
-      code: 'GS',
-    },
+    // {
+    //   name: 'South Georgia and the South Sandwich Islands',
+    //   dial_code: '+500',
+    //   code: 'GS',
+    // },
     {
       name: 'Spain',
       dial_code: '+34',
@@ -1080,11 +1080,11 @@ export class RequestQuoteComponent implements OnInit {
       dial_code: '+597',
       code: 'SR',
     },
-    {
-      name: 'Svalbard and Jan Mayen',
-      dial_code: '+47',
-      code: 'SJ',
-    },
+    // {
+    //   name: 'Svalbard and Jan Mayen',
+    //   dial_code: '+47',
+    //   code: 'SJ',
+    // },
     {
       name: 'Swaziland',
       dial_code: '+268',

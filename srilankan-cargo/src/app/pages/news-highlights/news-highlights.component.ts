@@ -234,11 +234,11 @@ getTopNews(){
       const currentDate = new Date();
       var startDate = new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, currentDate.getDate());
       var endDate = new Date();
-      this.recentNewsData = $.grep(this.recentNewsData, function(a:any){
-        var aDate = new Date(a.news_date);
-        return aDate >= startDate && aDate <= endDate;
+      // this.recentNewsData = $.grep(this.recentNewsData, function(a:any){
+      //   var aDate = new Date(a.news_date);
+      //   return aDate >= startDate && aDate <= endDate;
         
-    });
+    //});
     if(this.recentNewsData.length == 0){
           this.Isvisible = false;
     }

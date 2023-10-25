@@ -49,7 +49,7 @@ export class HomeComponent implements OnInit {
         'SriLankan Cargo “Bag It” allows you to conveniently carry up to 100kg to over 37 destinations from Sri Lanka, when you make that decision to move overseas.',
       image: 'assets/images/main-carousel/slider4.jpg',
       btnOneText: 'Explore',
-      btnOneDisplay: '',
+      btnOneDisplay: 'd-none',
       btnUrl: '/products/special-services',
     },
     {

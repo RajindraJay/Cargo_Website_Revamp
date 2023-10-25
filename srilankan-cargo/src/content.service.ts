@@ -7,9 +7,9 @@ import { environment } from './environments/environment';
   providedIn: 'root',
 })
 export class ContentServices {
-   baseUrl: string = 'http://localhost:5268/'
+  // baseUrl: string = 'http://localhost:5268/'
   //baseUrl: string = 'https://192.168.3.82/CubeAPI/' //test server
-   //baseUrl: string = 'https://stg.srilankancargo.com/CubeAPI/'; // staging server
+   baseUrl: string = 'https://stg.srilankancargo.com/CubeAPI/'; // staging server
 
   //baseUrl: string = '';
 
