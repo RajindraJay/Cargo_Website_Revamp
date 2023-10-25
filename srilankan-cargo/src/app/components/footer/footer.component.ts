@@ -163,6 +163,6 @@ export class FooterComponent implements OnInit {
 
   /**----redirectto Home------ */
   redirectByFooterLogo(){
-    this.router.navigate(['/home'])
+    this.router.navigate(['/'])
   }
 }
