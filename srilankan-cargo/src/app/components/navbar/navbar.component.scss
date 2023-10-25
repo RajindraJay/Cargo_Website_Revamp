@@ -236,7 +236,7 @@ $dark:#212121;
 							width: 100%;
 							display: block;
 							padding: 3px 30px;
-							text-transform: capitalize;
+							// text-transform: capitalize;
 							color: $body-text-color;
 							font-weight: 500;
 							position: relative;
@@ -552,7 +552,7 @@ $dark:#212121;
 				color: white;
 				// color:$light-blue;
 				padding:20px 0;
-				text-transform: capitalize;
+				// text-transform: capitalize;
 				
 			}
 			&.has-dropdown{
@@ -687,7 +687,7 @@ $dark:#212121;
                 color: $white;
                 @include border-radius(4px);
                 font-size: 12px;
-                text-transform: capitalize;
+                // text-transform: capitalize;
                 @include box-shadow(0px 8px 20px 0px rgba(1, 23, 133, 0.3));
 
 				@media #{$lg}{
