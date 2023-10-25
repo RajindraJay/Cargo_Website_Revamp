@@ -21,12 +21,13 @@ export class OurNetworkItemComponent implements OnInit {
 
 
   /*----Onclick seat map button-----*/
-openNetworkMapModal() {
+openNetworkMapModal(imageTitle:any) {
   const modalRef = this.modalService.open(NetworkMapModalComponent, {
     size: 'lg',
     windowClass: 'network-map-frame',
     centered: true,
   });
+  localStorage.setItem("selectedmap",imageTitle)
   //modalRef.componentInstance.fleetSeatMap = item;
 }
 
