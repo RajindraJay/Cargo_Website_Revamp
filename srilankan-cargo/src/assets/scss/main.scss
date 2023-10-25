@@ -38,6 +38,12 @@ body {
 
  }
 
+ //leaflet map watermark removal
+
+ .leaflet-control{
+      display: none !important;
+ }
+
 /*------hide bottom underlined border for mat tab for cargo center section------*/
 @media (min-width:768px) {
   .mat-tab-header{
