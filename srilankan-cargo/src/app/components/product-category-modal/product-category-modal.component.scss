@@ -23,11 +23,18 @@ $orange: #f26122;
         }
         .left-border-wrap {
             border-left: 1px solid $light-blue;
+            height: 100% !important;
             .content-section {
+                h3{
+                    margin-top: 1rem;
+                    font-weight: 600;
+                }
                 p {
                     color: $light-blue;
+                    margin-top: 2rem;
                 }
                 .button-section {
+                    margin-top: 5.5rem;
                     button {
                         background-color: $light-blue;
                         color: white;
