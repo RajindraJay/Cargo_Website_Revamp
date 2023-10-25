@@ -10,6 +10,7 @@ import {
 import { ErrorStateMatcher } from '@angular/material/core';
 import { map, Observable, startWith } from 'rxjs';
 import { TYPE } from 'src/app/values.constants';
+import { NotificationService } from 'src/app/notification.service';
 //import Swal from 'sweetalert2';
 declare let $: any;
 
@@ -1283,7 +1284,8 @@ export class RequestQuoteComponent implements OnInit {
 
   constructor(
     private contentServices: ContentServices,
-    private cdRef: ChangeDetectorRef
+    private cdRef: ChangeDetectorRef,
+    private notificationService:NotificationService
   ) {
     this.filteredCountryCodes = this.countycode.valueChanges.pipe(
       startWith(''),
@@ -1314,17 +1316,18 @@ export class RequestQuoteComponent implements OnInit {
   /**----------submit data--------- */
   getInquiryFormData(data: any, event: any) {
     this.clicked = !this.clicked;
-    $("#btnsubmit").hide();
+    // $("#btnsubmit").hide();
+    this.notificationService.notiflixBlockDots();
     this.contentServices.saveUserData(data).subscribe((result) => {
       this.output = result;
       const user_data = JSON.stringify(data);
      // $('#alertmsgsuccess').show();
-      if(this.output == true){
-      $('#alertmsgsuccess').show();
-      }
-      else{
-      $('#alertmsgfail').show();
-      }
+      // if(this.output == true){
+      // $('#alertmsgsuccess').show();
+      // }
+      // else{
+      // $('#alertmsgfail').show();
+      // }
       const msg = 'Inquiry Submitted! Kindly check your email shortly.';
       //this.toast(TYPE.SUCCESS,false,msg)
       setTimeout(function () {
