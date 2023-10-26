@@ -1265,7 +1265,6 @@ export class RequestQuoteComponent implements OnInit {
   /**------form related stuff-------- */
   formBuilder: any;
   requestQuoteData!: FormGroup;
-  inqType = new FormControl('');
   requestType = new FormControl('', [Validators.required]);
   requestBrief = new FormControl('', [Validators.required]);
   organization = new FormControl('', [Validators.required]);
@@ -1277,7 +1276,6 @@ export class RequestQuoteComponent implements OnInit {
     Validators.email,
     Validators.pattern('^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$'),
   ]);
-  agree = new FormControl(false, [Validators.required]);
   filteredCountryCodes: Observable<CountryCodes[]> | undefined;
   matcher = new MyErrorStateMatcher();
 
@@ -1285,12 +1283,7 @@ export class RequestQuoteComponent implements OnInit {
     private contentServices: ContentServices,
     private cdRef: ChangeDetectorRef
   ) {
-    this.filteredCountryCodes = this.countycode.valueChanges.pipe(
-      startWith(''),
-      map((country) =>
-        country ? this._filterCountries(country) : this.countries.slice()
-      )
-    );
+    
   }
 
   private _filterCountries(value: string): CountryCodes[] {
@@ -1299,39 +1292,36 @@ export class RequestQuoteComponent implements OnInit {
       country.name.toLocaleLowerCase().includes(filterValue)
     );
   }
-// Sweet Alert
-// toast(typeIcon: any, timerProgressBar: boolean, msg : string) {
-//   Swal.fire({
-//     toast: true,
-//     position: 'top',
-//     showConfirmButton: false,
-//     icon: typeIcon,
-//     timerProgressBar,
-//     timer: 5000,
-//     title: msg
-//   })
-// }
+
   /**----------submit data--------- */
   getInquiryFormData(data: any, event: any) {
-    this.clicked = !this.clicked;
-    $("#btnsubmit").hide();
+    if(this.requestQuoteData.valid){
+        this.clicked = !this.clicked;
+        // $("#btnsubmit").hide();
+        $('app-preloader').fadeIn('slow');
     this.contentServices.saveUserData(data).subscribe((result) => {
       this.output = result;
       const user_data = JSON.stringify(data);
+      console.log(result);
      // $('#alertmsgsuccess').show();
       if(this.output == true){
-      $('#alertmsgsuccess').show();
+        // $('#alertmsgsuccess').show();
+        $('app-preloader').fadeOut('slow');
+        $('.outlet-wrapper').css('visibility', 'visible');
       }
       else{
       $('#alertmsgfail').show();
       }
       const msg = 'Inquiry Submitted! Kindly check your email shortly.';
       //this.toast(TYPE.SUCCESS,false,msg)
-      setTimeout(function () {
-        location.reload();
-      }, 1000 * 5);
-      this.requestQuoteData.reset();
+      // setTimeout(function () {
+      //   location.reload();
+      // }, 1000);
+      
     });
+
+    this.requestQuoteData.reset();
+    }
   }
 
   output: any = '';
@@ -1344,6 +1334,12 @@ export class RequestQuoteComponent implements OnInit {
 
   requestTypes$!: Observable<any>;
   ngOnInit(): void {
+    this.filteredCountryCodes = this.countycode.valueChanges.pipe(
+      startWith(''),
+      map((country) =>
+        country ? this._filterCountries(country) : this.countries.slice()
+      )
+    );
     const storedValue = localStorage.getItem('option');
     console.log(storedValue);
 
@@ -1359,12 +1355,6 @@ export class RequestQuoteComponent implements OnInit {
       terms: new FormControl(false, [Validators.requiredTrue]),
       //'agree' : this.agree
     });
-    // this.contentServices.getRequestTypes(this.data).subscribe((result) => {
-    //   this.requestTypes = result;
-
-    // });
-
-    //this.requestQuoteData.get('requestType')?.setValue('2')
 
     this.requestTypes$ = this.contentServices.getRequestTypes(this.data);
     this.requestTypes$.subscribe((result) => {
