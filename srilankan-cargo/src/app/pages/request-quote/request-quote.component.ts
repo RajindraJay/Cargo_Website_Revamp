@@ -1316,7 +1316,7 @@ export class RequestQuoteComponent implements OnInit {
       //this.toast(TYPE.SUCCESS,false,msg)
       // setTimeout(function () {
       //   location.reload();
-      // }, 1000);
+      // }, 1000);vc
       
     });
 
