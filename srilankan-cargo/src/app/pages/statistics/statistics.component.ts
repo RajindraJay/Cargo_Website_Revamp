@@ -77,19 +77,19 @@ export class StatisticsComponent implements OnInit {
       id: '2',
       document_year: '2022',
       document_type: '2',
-      document_pdfurl: 'assets/pdf/statistics/sample.pdf',
+      document_pdfurl: 'assets/pdf/statistics/Web Update -IMPORT JAN-DEC-2022.pdf',
     },
     {
       id: '3',
       document_year: '2022',
       document_type: '3',
-      document_pdfurl: 'assets/pdf/statistics/sample.pdf',
+      document_pdfurl: 'assets/pdf/statistics/TOTAL UPLIFT & DISCHARGE 2022.pdf',
     },
     {
       id: '4',
       document_year: '2022',
       document_type: '4',
-      document_pdfurl: 'assets/pdf/statistics/sample.pdf',
+      document_pdfurl: 'assets/pdf/statistics/TOTAL UPLIFT, DISCHARGE & TRANSSHIPMENT - 2022.pdf',
     },
   ];
 

@@ -21,8 +21,7 @@ settings = {
       {
         id: '1',
         banner_heading: 'Cargo Center',
-        banner_desc:'',
-          //'The perfect hub in the ocean in South Asia, SriLankan Cargo flagship facility is conveniently located within the premises of the Bandaranaike International Airport, offering over 25,000 square metres of storage space. As the cargo arm of the award-winning National Carrier of Sri Lanka, it enjoys the unparalleled advantage of being strategically positioned in the Indian Ocean between the commercial centres of the East and West.',
+        banner_desc:'Our Cargo Centre which is conveniently located in the premises of the Bandaranaike International Airport with an impressive storage space of over 25,000 square meters has an unparalleled advantage of being strategically positioned in the Indian Ocean between the commercial centers of the East and West.',
         banner_image: 'assets/images/cargo-center/product-banner.jpg',
       },
     ];
@@ -66,7 +65,7 @@ settings = {
         id: '1',
         thumb_view_type:"",
         thumb_btn_redirect:"on",
-        thumb_title: 'Regular Approvals',
+        thumb_title: 'Regulatory Approvals',
         thumb_images: [
           'assets/images/cargo-center/Regular-Approvals.jpg'
         ],
@@ -548,7 +547,7 @@ settings = {
       thumb_btn_two_resources:'',
       thumb_btn_two_redirectLink:'/products/request-quote',
       thumb_btn_two_icon:'',
-      thumb_content:'<p>It is our pleasure to inform you that the facilities have been made to pay Import warehouse charges through online with effect from 15th April for your convenience.</p>\n' +
+      thumb_content:'<p>It is our pleasure to inform you that the facilities have been made to pay Import warehouse charges through online for your convenience.</p>\n' +
         '<table class="table table-bordered">\n' +
         '  <tbody>\n' +
         '    <tr><td style="text-align: center; "><b>Bank Name</b></td>\n' +
