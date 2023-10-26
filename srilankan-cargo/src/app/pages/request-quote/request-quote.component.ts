@@ -10,6 +10,7 @@ import {
 import { ErrorStateMatcher } from '@angular/material/core';
 import { map, Observable, startWith } from 'rxjs';
 import { TYPE } from 'src/app/values.constants';
+import { NotificationService } from 'src/app/notification.service';
 //import Swal from 'sweetalert2';
 declare let $: any;
 
@@ -1281,7 +1282,7 @@ export class RequestQuoteComponent implements OnInit {
 
   constructor(
     private contentServices: ContentServices,
-    private cdRef: ChangeDetectorRef
+    private cdRef: ChangeDetectorRef,private notificationService:NotificationService
   ) {
     
   }
@@ -1298,7 +1299,8 @@ export class RequestQuoteComponent implements OnInit {
     if(this.requestQuoteData.valid){
         this.clicked = !this.clicked;
         // $("#btnsubmit").hide();
-        $('app-preloader').fadeIn('slow');
+        // $('app-preloader').fadeIn('slow');
+        this.notificationService.notiflixLoadingCircle()
     this.contentServices.saveUserData(data).subscribe((result) => {
       this.output = result;
       const user_data = JSON.stringify(data);
@@ -1306,8 +1308,10 @@ export class RequestQuoteComponent implements OnInit {
      // $('#alertmsgsuccess').show();
       if(this.output == true){
         // $('#alertmsgsuccess').show();
-        $('app-preloader').fadeOut('slow');
-        $('.outlet-wrapper').css('visibility', 'visible');
+        // $('app-preloader').fadeOut('slow');
+        // $('.outlet-wrapper').css('visibility', 'visible');
+        this.notificationService.notiflixLoadingCircleRemove()
+        this.notificationService.showReportSuccess('Email Sent !','Thank you for contacting us. We will get back to you soon','Okay')
       }
       else{
       $('#alertmsgfail').show();
