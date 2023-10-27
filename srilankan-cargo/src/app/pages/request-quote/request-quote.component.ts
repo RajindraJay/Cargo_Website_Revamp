@@ -1270,7 +1270,7 @@ export class RequestQuoteComponent implements OnInit {
   requestBrief = new FormControl('', [Validators.required]);
   organization = new FormControl('', [Validators.required]);
   contactPerson = new FormControl('', [Validators.required]);
-  phoneno = new FormControl('', [Validators.required]);
+  phoneno = new FormControl('', [Validators.required,this.numbersOnly]);
   countycode = new FormControl('', [Validators.required]);
   email = new FormControl('', [
     Validators.required,
@@ -1279,6 +1279,11 @@ export class RequestQuoteComponent implements OnInit {
   ]);
   filteredCountryCodes: Observable<CountryCodes[]> | undefined;
   matcher = new MyErrorStateMatcher();
+
+  numbersOnly(control: FormControl): { [key: string]: any } | null {
+    const valid = /^\d+$/.test(control.value);
+    return valid ? null : { 'numbersOnly': true };
+  }
 
   constructor(
     private contentServices: ContentServices,
