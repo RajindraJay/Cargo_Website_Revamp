@@ -15,22 +15,20 @@
             <div class="col-lg-5 col-md-12 col-sm-12 col-12 d-flex justify-content-start align-items-center right">
                 <div class="form-area bg-white">
                     <form [formGroup]="requestQuoteData">
-
                         <div class="row inq-typ mb-2">
-
                             <div>
                                 <mat-form-field appearance="outline" class="w-100">
                                     <mat-label>Select your request type</mat-label>
                                     <mat-select formControlName="requestType" name="requestType"
                                          disableOptionCentering>
-                                        <mat-option *ngFor="let req of requestTypes" [value]="req.id">
+                                        <mat-option>--</mat-option>
+                                        <!-- <mat-option *ngFor="let req of requestTypes" [value]="req.id">
                                             {{req.contentDetail}}
-                                        </mat-option>
+                                        </mat-option> -->
                                     </mat-select>
                                 </mat-form-field>
                             </div>
                         </div>
-
                         <div class="row req-brief">
                             <mat-form-field class="example-full-width w-100" appearance="outline">
                                 <mat-label>Brief of the request</mat-label>
@@ -40,7 +38,6 @@
                                 <mat-hint align="end">{{message.value.length}} / 256</mat-hint>
                             </mat-form-field>
                         </div>
-
                         <div class="row org-name">
                             <mat-form-field appearance="outline">
                                 <mat-label>Organization Name</mat-label>
@@ -48,7 +45,6 @@
                                     name="organization" placeholder="Type your organization name here...">
                             </mat-form-field>
                         </div>
-
                         <div class="row cont-person">
                             <mat-form-field appearance="outline">
                                 <mat-label>Contact Person</mat-label>
@@ -57,7 +53,6 @@
                                     placeholder="Who is the contact person?">
                             </mat-form-field>
                         </div>
-
                         <div class="row cont-num">
                             <mat-form-field class="col-md-4" appearance="outline">
                                 <mat-label>Code</mat-label>

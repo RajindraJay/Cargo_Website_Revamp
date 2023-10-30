@@ -1266,7 +1266,7 @@ export class RequestQuoteComponent implements OnInit {
   /**------form related stuff-------- */
   formBuilder: any;
   requestQuoteData!: FormGroup;
-  requestType = new FormControl('', [Validators.required]);
+  requestType = new FormControl(null,[Validators.required]);
   requestBrief = new FormControl('', [Validators.required]);
   organization = new FormControl('', [Validators.required]);
   contactPerson = new FormControl('', [Validators.required]);
@@ -1354,8 +1354,8 @@ export class RequestQuoteComponent implements OnInit {
 
     this.requestQuoteData = new FormGroup({
       //'inqType' : this.inqType,
-      requestType: new FormControl(''),
-      requestBrief: new FormControl(''),
+      requestType:this.requestType,
+      requestBrief:this.requestBrief,
       organization: this.organization,
       contactPerson: this.contactPerson,
       phoneno: this.phoneno,
