@@ -7,13 +7,13 @@ $(document).ready(function(){
         var duomo = {
           Image: {
             xmlns: "http://schemas.microsoft.com/deepzoom/2008",
-            Url:"https://mphussey.github.io/MyResultingDZI_files/",
+            Url:"https://mphussey.github.io/CargoMap_files/",
             Format: "jpeg",
             Overlap: "1",
             TileSize: "254",
             Size: {
-              Width:  "19168",
-              Height: "12779"
+              Width:  "1200",
+              Height: "1200"
             }
           }
         };

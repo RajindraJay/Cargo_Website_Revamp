@@ -1,5 +1,7 @@
 $(document).ready(function () {
 
+  // https://forum.profantasy.com/discussion/11826/deepzoom-images-for-web-display
+  
   var map = null; // Variable to hold the map object
 
   var worldWideLatitude = JSON.parse(localStorage.getItem("worldWideLatitude"));
