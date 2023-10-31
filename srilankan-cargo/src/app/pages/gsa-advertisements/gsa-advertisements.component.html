@@ -10,7 +10,7 @@
 </div>
 
 <!-- advertisement viewer -->
-<div class="container pdf-frame">
+<!-- <div class="container pdf-frame">
   <div class="row">
     <div style="height:80vh" class="col-md-12 pdf-viewer-section mb-4">
       <ngx-extended-pdf-viewer [src]="gsaAdData[0].gsaAdertisements" [showHandToolButton]="true" [showPresentationModeButton]="true"
@@ -20,5 +20,26 @@
               [showTextEditor]="false" [showRotateButton]="false" disableHistory="true" class="pdf-gsa-advertisements" *ngIf="pdfView">
       </ngx-extended-pdf-viewer>
     </div>
+  </div>
+</div> -->
+<div class="container pdf-frame">
+  <div class="row">
+    <ng-container *ngIf="gsaAdData[0].gsaAdertisements; else noData">
+      <div style="height: 80vh" class="col-md-12 pdf-viewer-section mb-4">
+        <ngx-extended-pdf-viewer [src]="gsaAdData[0].gsaAdertisements" [showHandToolButton]="true" [showPresentationModeButton]="true"
+          style="height: 100%;" 
+          [showHandToolButton]="false" [showPresentationModeButton]="true" [showDownloadButton]="false" zoom="page-fit"
+          [useBrowserLocale]="true" [showDrawEditor]="false" [showOpenFileButton]="false"
+          [showTextEditor]="false" [showRotateButton]="false" disableHistory="true" class="pdf-gsa-advertisements" *ngIf="pdfView">
+        </ngx-extended-pdf-viewer>
+      </div>
+    </ng-container>
+    <ng-template #noData>
+      <div class="col-md-12">
+        <div class="alert alert-warning" role="alert">
+          No advertisements to display
+        </div>
+      </div>
+    </ng-template>
   </div>
 </div>
