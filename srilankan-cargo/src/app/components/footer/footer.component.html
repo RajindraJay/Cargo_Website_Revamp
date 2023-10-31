@@ -21,9 +21,21 @@
             </p>
             <p>For more information, <b>Follow Us</b></p>
             <!-- Social Media Icons -->
-            <div class="social-media-icons d-flex  mb-3">
+            <!-- <div class="social-media-icons d-flex  mb-3">
               <a target="_blank"  *ngFor="let mediaItem of footer_socialMedia" href="{{mediaItem.media_link}}" class="me-4">
                 <i class="{{mediaItem.media_icon}}"></i>
+                <img height="24" width="24" class="img-fluid" src="assets/images/twitter-new.svg" alt="twitter">
+              </a>
+            </div> -->
+            <!-- Social Media Icons -->
+            <div class="social-media-icons d-flex mb-3">
+              <a target="_blank" *ngFor="let mediaItem of footer_socialMedia" href="{{mediaItem.media_link}}" class="me-4">
+                <ng-container *ngIf="mediaItem.media_icon === 'bi bi-twitter'; else otherIcon">
+                  <img height="24" width="24" class="img-fluid" src="assets/images/twitter-new.svg" alt="twitter">
+                </ng-container>
+                <ng-template #otherIcon>
+                  <i class="{{mediaItem.media_icon}}"></i>
+                </ng-template>
               </a>
             </div>
           </div>
