@@ -8,9 +8,12 @@ import { environment } from './environments/environment';
 })
 export class ContentServices {
   // baseUrl: string = 'http://localhost:5268/'
-     //baseUrl: string = 'http://192.168.3.82/CubeAPI/' //test server
+   //  baseUrl: string = 'http://192.168.3.82/CubeAPI/' //test server
    baseUrl: string = 'https://stg.srilankancargo.com/CubeAPI/'; // staging server 
+   //baseUrl: string = 'https://www.srilankancargo.com/CubeAPI/'; // live server 
    //baseUrl: string = 'http://52.77.124.167/CubeAPI/';
+   //baseUrl: string = 'http://172.16.12.72/CubeAPI/'; // AWS server
+   //baseUrl: string = 'http://203.94.102.239/CubeAPI/'; // AWS server
 
   //baseUrl: string = '';
 
@@ -18,7 +21,9 @@ export class ContentServices {
   // baseUrl: string = 'http://cargotest.srilankan.com/server/'
   // cargoAPIURL: string = 'https://localhost:7082/'
   cargoAPIURL: string = 'https://stg.srilankancargo.com/CargoAPI/'; //staging server
-  //cargoAPIURL: string = '';
+  //cargoAPIURL: string = 'https://www.srilankancargo.com/CargoAPI/'; //live server
+  //cargoAPIURL: string = 'http://172.16.12.72/CargoAPI/'; //AWS server
+  //cargoAPIURL: string = 'http://203.94.102.239/CargoAPI/'; //AWS server
 
   //cargoAPIURL: string = 'http://192.168.3.82/CargoAPI/' // test server
   //cargoAPIURL: string = 'http://192.168.3.81/server/'

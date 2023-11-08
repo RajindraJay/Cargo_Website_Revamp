@@ -181,7 +181,7 @@ export class HomeComponent implements OnInit {
       category_name: 'General Cargo',
       category_desc:
         'General freight carried efficiently and reliably, worldwide',
-      category_image: 'assets/images/product-categories/product-1.png',
+      category_image: 'assets/images/product-categories/product-1-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -193,7 +193,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Dangerous Goods',
       category_desc:
         "We're experts in carrying dangerous goods, safely and responsibly",
-      category_image: 'assets/images/product-categories/product-2.png',
+      category_image: 'assets/images/product-categories/product-2-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -205,7 +205,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Live Animals',
       category_desc:
         'We handle beloved pets, precious livestock, and live animals with care and dignity, ensuring comfort and safety',
-      category_image: 'assets/images/product-categories/product-3.png',
+      category_image: 'aassets/images/product-categories/product-3-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -217,7 +217,7 @@ export class HomeComponent implements OnInit {
       category_name: 'Perishables',
       category_desc:
         'Your perishables will arrive fresh with us, and always on time',
-      category_image: 'assets/images/product-categories/product-4.png',
+      category_image: 'assets/images/product-categories/product-4-new_011.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -228,7 +228,7 @@ export class HomeComponent implements OnInit {
       category_id: '5',
       category_name: 'Valuables',
       category_desc: 'We ensure the highest security for your valuables',
-      category_image: 'assets/images/product-categories/product-5.png',
+      category_image: 'assets/images/product-categories/product-5-new_edited.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -239,7 +239,7 @@ export class HomeComponent implements OnInit {
       category_id: '6',
       category_name: 'Vulnerables',
       category_desc: "We're specialists in moving vulnerable items",
-      category_image: 'assets/images/product-categories/product-6.png',
+      category_image: 'assets/images/product-categories/product-6-new_edited.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -420,8 +420,8 @@ export class HomeComponent implements OnInit {
       country_name: 'Australia',
       country_code: '1064',
       station_active: '1',
-      station_fax: '00 617 3860 6755',
-      station_telephone: '00 617 3860 6700',
+      station_fax: '+61 738606755',
+      station_telephone: '+61 738606700',
       station_location: 'assets/images/worldwide-offices/map-colombo.png',
       station_title: ' Brisbane ',
       city_latitude: '-37.7265801',
@@ -446,8 +446,8 @@ export class HomeComponent implements OnInit {
           country_name: 'Australia',
           country_code: 'AU',
           station_active: '1',
-          station_fax: '0061 3 83185199',
-          station_telephone: '00 61 3 93397404',
+          station_fax: '+61 383185199',
+          station_telephone: '+61 393397404',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: ' Australia',
           city_latitude: '-37.7027368',
@@ -528,8 +528,8 @@ export class HomeComponent implements OnInit {
           country_name: 'Bangladesh',
           country_code: 'BD',
           station_active: '1',
-          station_fax: '0088029892623',
-          station_telephone: '0088029892618',
+          station_fax: '+88 029892623',
+          station_telephone: '+88 029892618',
           station_location: 'assets/images/worldwide-offices/map-colombo.png',
           station_title: 'Dhaka',
           city_latitude: '23.7866319',

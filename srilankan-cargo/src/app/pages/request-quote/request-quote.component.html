@@ -21,10 +21,10 @@
                                     <mat-label>Select your request type</mat-label>
                                     <mat-select formControlName="requestType" name="requestType"
                                          disableOptionCentering>
-                                        <mat-option>--</mat-option>
-                                        <!-- <mat-option *ngFor="let req of requestTypes" [value]="req.id">
+                                        <!-- <mat-option>--</mat-option> -->
+                                        <mat-option *ngFor="let req of requestTypes" [value]="req.id">
                                             {{req.contentDetail}}
-                                        </mat-option> -->
+                                        </mat-option>
                                     </mat-select>
                                 </mat-form-field>
                             </div>
