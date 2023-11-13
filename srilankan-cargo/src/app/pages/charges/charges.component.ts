@@ -22,7 +22,7 @@ export class ChargesComponent implements AfterViewInit {
       id: '1',
       banner_heading: 'Charges',
       banner_desc: '',
-      banner_image: 'assets/images/charges/product-banner-new.jpg',
+      banner_image: 'assets/images/charges/product-banner-new-edited.jpg',
     },
   ];
 

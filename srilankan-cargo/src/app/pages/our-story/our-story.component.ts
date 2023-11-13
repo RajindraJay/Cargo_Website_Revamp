@@ -15,7 +15,7 @@ export class OurStoryComponent implements OnInit {
       banner_heading: 'SriLankan Cargo',
       banner_desc:
         'Since 1979, SriLankan Cargo has continuously provided connectivity across the world through its ever-evolving fleet of modern aircraft and global network ',
-      banner_image: 'assets/images/our-story/our-story.jpg',
+      banner_image: 'assets/images/our-story/our-story-new.jpg',
     },
   ];
 

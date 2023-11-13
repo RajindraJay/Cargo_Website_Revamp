@@ -14,7 +14,7 @@ export class ConditionsComponent implements OnInit {
       banner_heading: 'Conditions of Carriage',
       banner_desc:
         '',
-      banner_image: 'assets/images/conditions/product-banner.jpg',
+      banner_image: 'assets/images/conditions/product-banner_edited.jpg',
     },
   ];
 

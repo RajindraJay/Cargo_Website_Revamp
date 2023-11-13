@@ -38,7 +38,7 @@ export class StatisticsComponent implements OnInit {
       banner_heading: 'Statistics',
       banner_desc:
         '',
-      banner_image: 'assets/images/about-srilankan-cargo/intro-image.jpg',
+      banner_image: 'assets/images/statistics/intro-image.jpg',
     },
   ];
 

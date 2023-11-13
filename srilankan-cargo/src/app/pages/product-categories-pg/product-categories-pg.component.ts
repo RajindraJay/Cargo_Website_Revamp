@@ -21,7 +21,7 @@ export class ProductCategoriesPgComponent implements OnInit {
         banner_heading: 'Product Categories',
         banner_desc:
           '<p>SriLankan Cargo team of experts, advanced equipment, and storage facilities allow us to handle any type of cargo quickly, reliably and safely<br></p>',
-        banner_image: 'assets/images/product-categories-page/product-banner.jpg',
+        banner_image: 'assets/images/product-categories-page/product-banner_image-new.jpg',
       },
     ];
 

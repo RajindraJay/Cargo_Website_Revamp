@@ -42,6 +42,7 @@
       background: linear-gradient(86deg, rgba(28,49,68,0.7763480392156863) 0%, rgba(232,195,169,0.15449929971988796) 100%),var(--background-image);
       background-repeat: no-repeat;
       background-size: cover;
+      min-height:80vh;
       .header-section {
         h1 {
           position: relative;
