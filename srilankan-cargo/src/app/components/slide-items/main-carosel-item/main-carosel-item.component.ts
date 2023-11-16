@@ -33,10 +33,10 @@ export class MainCaroselItemComponent implements OnInit {
     
     let imageSuffix = ''; // Initialize the image suffix
 
-    if (windowWidth < 768) {
+    if (windowWidth < 800) {
       imageSuffix = '-mobile';
-    } else if (windowWidth >= 768 && windowWidth < 992) {
-      imageSuffix = '-mobile';
+    } else if (windowWidth >= 800 && windowWidth < 1199) {
+      imageSuffix = '-tab';
     } else {
       imageSuffix = '';
     }
