@@ -193,3 +193,14 @@ $dark-blue: #153d8a;
     }
   }
 }
+
+@media (max-width:1000px) {
+  .flight-info-card {
+    margin-top: 2rem;
+    // .fleet-data-wrapper {
+    //   .mySwiper2 {
+    //     height: 60%;
+    //   }
+    // }
+  }
+}
