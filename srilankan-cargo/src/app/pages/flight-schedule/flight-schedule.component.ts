@@ -205,6 +205,13 @@ export class FlightScheduleComponent implements AfterViewInit {
     this.origin = this.route.snapshot.params['origin'];
     this.destination = this.route.snapshot.params['destination'];
     this.shdate = this.route.snapshot.params['date'];
+    
+    let message = this.contentService.getMessage();
+
+    if(message != 'Find Schedule'){
+       //window.location.href = '/about-us/flight-schedule'
+       return;
+    }
 
 
     const date = new Date(this.shdate);

@@ -1,5 +1,6 @@
 import { Component, Input, OnInit, ViewChild } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
+import { ContentServices } from 'src/content.service';
 import { valHooks } from 'jquery';
 import {
   debounceTime,
@@ -107,7 +108,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
   /*------flight schedule button label-----*/
   findScheduleBtn: any;
 
-  constructor(private router: Router) {
+  constructor(private router: Router,private contentServices: ContentServices) {
     this.departure_airports = gettdepartureairports();
   }
 
@@ -132,6 +133,7 @@ export class WidgetsFlightScheduleComponent implements OnInit {
         this.modelDatePicker.day
       ),
     };
+    this.contentServices.setMessage("Find Schedule");
     this.router.navigate(['/about-us/flight-schedule', routeParams]);
   }
 
