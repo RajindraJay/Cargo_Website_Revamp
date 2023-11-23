@@ -62,10 +62,14 @@ $dark-blue: #153d8a;
 
   .form-select,
   .form-control {
-    border-top: none;
-    border-right: none;
-    border-left: none;
-    border-bottom: 2px solid $light-blue;
+    // border-top: none;
+    // border-right: none;
+    // border-left: none;
+    // border-bottom: 2px solid $light-blue;
+    // border: 0px 2px solid $light-blue;
+    // border-bottom:2px solid $light-blue ;
+    border: 1px solid #ced4da00;
+    border-bottom:2px solid $light-blue ;
     font-size: small;
     color: $dark-blue;
   }
