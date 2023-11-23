@@ -5,7 +5,7 @@ $widget-boxshadow-hover: 0px 4px 20px rgba(0, 136, 221, 0.5);
 .product-item-frame {
     border-radius: 15px;
     .card {
-        height:190px;
+        height:150x;
         border-radius: 15px;
         --bs-card-border-color: none;
         box-shadow: $widget-box-shadow;
@@ -50,9 +50,9 @@ $widget-boxshadow-hover: 0px 4px 20px rgba(0, 136, 221, 0.5);
 }
 
 @media (max-width: 375px) {
-    .product-item-frame {
-        .card {
-            width: 150px;
-        }
-    }
+    // .product-item-frame {
+    //     .card {
+    //         width: 150px;
+    //     }
+    // }
 }

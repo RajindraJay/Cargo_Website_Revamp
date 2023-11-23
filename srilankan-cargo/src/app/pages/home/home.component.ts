@@ -264,6 +264,9 @@ export class HomeComponent implements OnInit {
         slidesPerView: 3,
       },
       1024: {
+        slidesPerView: 5,
+      },
+      1025: {
         slidesPerView: 6,
       },
     },
