@@ -4,9 +4,22 @@
             <ng-template mat-tab-label>
                 {{facility.label}}
             </ng-template>
-            <div class="container">
-                <div class="row m-1 d-flex justify-content-around">
-                    <div class="col-md-5 m-1 p-3 contact-box col-tele d-flex flex-column align-items-center {{facility.tel_visibility}}">
+            <div class="container min-version">
+                <div class="row mb-2 ">
+                    <div class="col-md-6 p-2">
+                        <div class="contact-box col-tele d-flex flex-column align-items-center">
+                            <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
+                        <h3 class="contact-type small">Telephone</h3>
+                        <div  class="d-flex flex-column align-items-center contact-card-body">
+                            <p *ngFor="let teleNum of facility.tel">
+                                <a *ngIf="checkIsNumber(teleNum)" href="tel:{{teleNum}}">{{teleNum}}</a>
+                                <span *ngIf="!checkIsNumber(teleNum)">{{teleNum}}</span>
+                            </p>
+
+                        </div>
+                        </div>
+                    </div>
+                    <!-- <div class="col-md-5 p-2 contact-box col-tele d-flex flex-column align-items-center {{facility.tel_visibility}}">
                         <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
                         <h3 class="contact-type small">Telephone</h3>
                         <div  class="d-flex flex-column align-items-center">
@@ -16,8 +29,19 @@
                             </p>
 
                         </div>
+                    </div> -->
+                    <div class="col-md-6 p-2">
+                        <div class="contact-box col-email d-flex flex-column align-items-center">
+                            <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>
+                        <h3 class="contact-type small">Email</h3>
+                        <div class="d-flex flex-column align-items-center contact-card-body">
+                            <p *ngFor="let emailAdd of facility.email">
+                                <a href="mailto:{{emailAdd}}">{{emailAdd}}</a></p>
+                           
+                        </div>
+                        </div>
                     </div>
-                    <div class="col-md-5 m-1 p-3 contact-box col-email d-flex flex-column align-items-center {{facility.email_visibility}}">
+                    <!-- <div class="col-md-5 p-2 contact-box col-email d-flex flex-column align-items-center {{facility.email_visibility}}">
                         <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>
                         <h3 class="contact-type small">Email</h3>
                         <div class="d-flex flex-column align-items-center">
@@ -25,10 +49,22 @@
                                 <a href="mailto:{{emailAdd}}">{{emailAdd}}</a></p>
                            
                         </div>
-                    </div>
+                    </div> -->
                 </div>
-                <div class="row m-1 d-flex justify-content-around">
-                    <div class="col-md-5 m-1 p-3 contact-box col-fax d-flex flex-column align-items-center {{facility.fax_visibility}}">
+                <div class="row mb-4 d-flex justify-content-around">
+                    <div class="col-md-6 p-2">
+                       <div class="contact-box col-fax d-flex flex-column align-items-center">
+                        <div class="p-2"><i class="fas fa-fax fa-2x"></i></div>
+                        <h3 class="contact-type small">Fax</h3>
+                        <div class="d-flex flex-column align-items-center contact-card-body">
+                            <p *ngFor="let faxNum of facility.fax">
+                                <a *ngIf="checkIsNumber(faxNum)" href="tel:{{faxNum}}">{{faxNum}}</a>
+                                <span *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
+                            </p>
+                        </div>
+                       </div>
+                    </div>
+                    <!-- <div class="col-md-5 p-2 contact-box col-fax d-flex flex-column align-items-center {{facility.fax_visibility}}">
                         <div class="p-2"><i class="fas fa-fax fa-2x"></i></div>
                         <h3 class="contact-type small">Fax</h3>
                         <div class="d-flex flex-column align-items-center">
@@ -37,14 +73,23 @@
                                 <span *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
                             </p>
                         </div>
+                    </div> -->
+                    <div class="col-md-6 p-2">
+                        <div class="contact-box col-website d-flex flex-column align-items-center">
+                            <div class="p-2"><i class="fas fa-globe-asia fa-2x"></i></div>
+                        <h3 class="contact-type small">Website</h3>
+                        <div class="d-flex flex-column align-items-center contact-card-body">
+                            <p *ngFor="let webAdd of facility.web"><a href="{{webAdd}}" target="_blank">{{webAdd}}</a></p>
+                        </div>
+                        </div>
                     </div>
-                    <div class="col-md-5 m-1 p-3 contact-box col-website d-flex flex-column align-items-center {{facility.web_visibility}}">
+                    <!-- <div class="col-md-5 p-2 contact-box col-website d-flex flex-column align-items-center {{facility.web_visibility}}">
                         <div class="p-2"><i class="fas fa-globe-asia fa-2x"></i></div>
                         <h3 class="contact-type small">Website</h3>
                         <div class="d-flex flex-column align-items-center">
                             <p *ngFor="let webAdd of facility.web"><a href="{{webAdd}}" target="_blank">{{webAdd}}</a></p>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
             </div>
 

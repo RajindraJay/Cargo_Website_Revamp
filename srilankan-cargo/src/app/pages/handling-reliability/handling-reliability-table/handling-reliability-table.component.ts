@@ -95,7 +95,7 @@ export class HandlingReliabilityTableComponent implements OnInit {
 
   /**----pagination config--------- */
   lowValue: number = 0;
-  highValue: number =3;
+  highValue: number =2;
   hidePageSize = false;
   showPageSizeOptions = true;
   showFirstLastButtons = true;

@@ -29,7 +29,12 @@ $dark-blue: #153d8a;
     }
 }
 
-@media (min-width: 768px) {
+.contact-card-body{
+    height:15vh;
+    overflow: auto;
+}
+
+@media (min-width:1025px) {
     :host {
         display: flex;
         flex-direction: column;
@@ -75,5 +80,11 @@ $dark-blue: #153d8a;
         min-width: 200px !important;
 
         /* background-color: lightgray; */
+    }
+}
+
+@media (max-width:1025px) {
+    .min-version{
+        margin-top: 1rem;
     }
 }
