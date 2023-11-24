@@ -10,7 +10,7 @@
                         <div class="contact-box col-tele d-flex flex-column align-items-center">
                             <div class="p-2"><i class="fas fa-phone fa-2x"></i></div>
                         <h3 class="contact-type small">Telephone</h3>
-                        <div  class="d-flex flex-column align-items-center contact-card-body">
+                        <div  class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let teleNum of facility.tel">
                                 <a *ngIf="checkIsNumber(teleNum)" href="tel:{{teleNum}}">{{teleNum}}</a>
                                 <span *ngIf="!checkIsNumber(teleNum)">{{teleNum}}</span>
@@ -34,7 +34,7 @@
                         <div class="contact-box col-email d-flex flex-column align-items-center">
                             <div class="p-2"><i class="fas fa-envelope fa-2x"></i></div>
                         <h3 class="contact-type small">Email</h3>
-                        <div class="d-flex flex-column align-items-center contact-card-body">
+                        <div class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let emailAdd of facility.email">
                                 <a href="mailto:{{emailAdd}}">{{emailAdd}}</a></p>
                            
@@ -56,7 +56,7 @@
                        <div class="contact-box col-fax d-flex flex-column align-items-center">
                         <div class="p-2"><i class="fas fa-fax fa-2x"></i></div>
                         <h3 class="contact-type small">Fax</h3>
-                        <div class="d-flex flex-column align-items-center contact-card-body">
+                        <div class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let faxNum of facility.fax">
                                 <a *ngIf="checkIsNumber(faxNum)" href="tel:{{faxNum}}">{{faxNum}}</a>
                                 <span *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
@@ -78,7 +78,7 @@
                         <div class="contact-box col-website d-flex flex-column align-items-center">
                             <div class="p-2"><i class="fas fa-globe-asia fa-2x"></i></div>
                         <h3 class="contact-type small">Website</h3>
-                        <div class="d-flex flex-column align-items-center contact-card-body">
+                        <div class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let webAdd of facility.web"><a href="{{webAdd}}" target="_blank">{{webAdd}}</a></p>
                         </div>
                         </div>

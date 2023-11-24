@@ -251,7 +251,6 @@ export class NewsHighlightsComponent implements OnInit {
       // this.recentNewsData = $.grep(this.recentNewsData, function(a:any){
       //   var aDate = new Date(a.news_date);
       //   return aDate >= startDate && aDate <= endDate;
-
       //});
       if (this.recentNewsData.length == 0) {
         this.Isvisible = false;
