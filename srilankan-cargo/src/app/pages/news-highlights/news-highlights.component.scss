@@ -5,14 +5,14 @@ $dark-blue: #153d8a;
     position: relative;
     color: $light-blue;
     &::after {
-      content: "";
-      display: inline;
-      width: 30%;
-      height: 2px;
-      background: $light-blue;
-      top: 100%;
-      left: 0%;
-      position: absolute;
+      // content: "";
+      // display: inline;
+      // width: 30%;
+      // height: 2px;
+      // background: $light-blue;
+      // top: 100%;
+      // left: 0%;
+      // position: absolute;
     }
   }
 
@@ -228,10 +228,12 @@ $dark-blue: #153d8a;
     .container {
       .mobile-banner-left {
         .download-btn-images{
-         
-          width:180px;
-          
-        } 
+          width:130px;
+          .img-play-store{
+            margin-left: 0.7rem;
+          }
+        }
+
       }
     }
   }
