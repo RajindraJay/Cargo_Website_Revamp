@@ -12,7 +12,7 @@
                         <h3 class="contact-type small">Telephone</h3>
                         <div  class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let teleNum of facility.tel">
-                                <a *ngIf="checkIsNumber(teleNum)" href="tel:{{teleNum}}">{{teleNum}}</a>
+                                <span *ngIf="checkIsNumber(teleNum)"><i class="fas fa-circle" style="color: #696969;font-size:0.4rem;"></i>&nbsp;&nbsp;&nbsp; <a  href="tel:{{teleNum}}">{{teleNum}}</a></span>
                                 <span *ngIf="!checkIsNumber(teleNum)">{{teleNum}}</span>
                             </p>
 
@@ -58,7 +58,8 @@
                         <h3 class="contact-type small">Fax</h3>
                         <div class="d-flex flex-column align-items-left contact-card-body">
                             <p *ngFor="let faxNum of facility.fax">
-                                <a *ngIf="checkIsNumber(faxNum)" href="tel:{{faxNum}}">{{faxNum}}</a>
+                                <span *ngIf="checkIsNumber(faxNum)"><i class="fas fa-circle" style="color: #696969;font-size:0.4rem;"></i>&nbsp;&nbsp;&nbsp; <a  href="tel:{{faxNum}}">{{faxNum}}</a></span>
+                                <!-- <a *ngIf="checkIsNumber(faxNum)" href="tel:{{faxNum}}">{{faxNum}}</a> -->
                                 <span *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
                             </p>
                         </div>
