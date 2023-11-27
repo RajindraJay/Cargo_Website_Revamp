@@ -56,6 +56,15 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   }
 }
 
+
+@media (max-width:425px) {
+  .main-carousel-section {
+    .swiper-pagination-horizontal {
+      padding-bottom: 2rem;
+    }
+  }
+}
+
 /*-----booking widget--main wrapper-----*/
 
 .booking-widget-wrapper {

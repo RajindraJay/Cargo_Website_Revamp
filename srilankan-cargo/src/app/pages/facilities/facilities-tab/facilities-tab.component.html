@@ -60,7 +60,7 @@
                             <p *ngFor="let faxNum of facility.fax">
                                 <span *ngIf="checkIsNumber(faxNum)"><i class="fas fa-circle" style="color: #696969;font-size:0.4rem;"></i>&nbsp;&nbsp;&nbsp; <a  href="tel:{{faxNum}}">{{faxNum}}</a></span>
                                 <!-- <a *ngIf="checkIsNumber(faxNum)" href="tel:{{faxNum}}">{{faxNum}}</a> -->
-                                <span *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
+                                <span  *ngIf="!checkIsNumber(faxNum)">{{faxNum}}</span>
                             </p>
                         </div>
                        </div>
