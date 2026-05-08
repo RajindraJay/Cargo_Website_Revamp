@@ -297,93 +297,93 @@ settings = {
         '<ul><li>Packing list</li></ul>\n' +
         '<ul><li>Any regulatory approvals-import permit etc.</li></ul>',
     },
-    {
-      id: '1',
-      thumb_view_type:"",
-      thumb_btn_redirect:"on",
-      thumb_title: 'Contact Details',
-      pdf_visibility:"d-none",
-      thumb_images: [
-        'assets/images/cargo-center/ContactDetails.jpg'
-      ],
-      button_visibility:'',
-      thumb_btn_one_label:'Book Now',
-      thumb_btn_one_resources:'',
-      thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
-      thumb_btn_two_label:'Request Quote',
-      thumb_btn_two_resources:'',
-      thumb_btn_two_redirectLink:'/products/request-quote',
-      thumb_btn_two_icon:'',
-      thumb_content:'<h4><b>Customer Support Unit (CSU)</b></h4>\n' +
-        '\n' +
-        '<p>SriLankan Cargo Customer support Unit is operational 24/7 and any information related to outbound or inbound shipment could be obtained through below contact numbers.</p>\n' +
-        '\t<p style="margin-left: 50px;">Tel: 0094 19733 3222/2328/2329</p>\n' +
-        '\t<p style="margin-left: 50px;">e-mail:&nbsp;<a href="mailto:customersupportunit@srilankan.com">customersupportunit@srilankan.com</a></p>\n' +
-        '<p><br></p>\n' +
-        '\n' +
-        '<h4><b>Other Important Contacts</b></h4>\n' +
-        '\n' +
-        '<table class="table table-bordered">\n' +
-        '  <tbody>\n' +
-        '    <tr><td style="text-align: center; "><b>Section</b></td>\n' +
-        '      <td style="text-align: center; "><b>Telex/Phone/Fax/e-mail</b></td>\n' +
-        '    </tr>\n' +
-        '    <tr><td>Capacity Control</td>\n' +
-        '      <td><p>SITA HDQFCUL</p><p>E mail<a href="capcon@srilankan.com">capcon@srilankan.com</a></p></td>\n' +
-        '    </tr>\n' +
-        '    <tr><td>Bag It</td>\n' +
-        '      <td><p>TEL 0094 1 9733 3255</p>\n' +
-        '        <p>MOB 0094 71 021 3255</p>\n' +
-        '        <p>E mail <a href="hashir.mohamed@srilankan.com"><u>hashir.mohamed@srilankan.com</u></a></p></td>\n' +
-        '    </tr>\n' +
-        '    <tr><td>Cargo Manager Admin &amp; Loigstics</td>\n' +
-        '      \t<td><p>SITA CMBDGUL</p>\n' +
-        '        <p>TEL 0094 1 9733 3269</p>\n' +
-        '        <p>MOB 0094 71 021 3269</p>\n' +
-        '        <p>FAX 0094 1 9733 5268</p>\n' +
-        '        <p>E mail <a href="thusharaw@srilankan.com"><u>thusharaw@srilankan.com</u></a></p></td>\n' +
-        '    </tr>\n' +
-        '    <tr>\n' +
-        '      <td>Manager Cargo Operations</td>\n' +
-        '      <td><p>TEL 0094 1 9733 2451</p>\n' +
-        '        <p>MOB 0094 71 021 2451</p>\n' +
-        '        <p>FAX 0094 1 9733 5275</p>\n' +
-        '        <p>E mail <a href="shehan@srilankan.com">shehan@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Duty Airport Manager (24 Hours)</td>\n' +
-        '      <td><p>TEL 0094 1 9733 2449</p>\n' +
-        '        <p>MOB 0094 71 021 2449<br></p>\n' +
-        '        <p>FAX 0094 1 9733 5267<br></p>\n' +
-        '        <p>E mail <a href="dmcargo@srilankan.com">dmcargo@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Dangerous Goods Unit (24 Hours)</td>\n' +
-        '      <td><p>SITA CMBDGUL</p>\n' +
-        '        <p>TEL 0094 1 9733 2455</p>\n' +
-        '        <p>MOB 0094 71 021 2455</p>\n' +
-        '        <p>FAX 0094 1 9733 5288</p>\n' +
-        '        <p>E mail <a href="cargodg@srilankan.com">cargodg@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Cargo Manager Standards &amp; Procedures</td>\n' +
-        '      <td><p>TEL 0094 1 9733 2442</p>\n' +
-        '        <p>MOB 0094 71 021 2442</p>\n' +
-        '        <p>FAX 0094 1 9733 5268</p>\n' +
-        '        <p>E mail <a href="arewatteu@srilankan.com">arewatteu@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Cargo Manager-Overseas Operations (SriLankan Airlines)</td>\n' +
-        '      <td><p>TEL 0094 1 9733 2466</p>\n' +
-        '        <p>MOB 0094 71 021 2466</p>\n' +
-        '        <p>FAX 0094 1 9733 5268</p>\n' +
-        '        <p>E mail <a href="sujithw@srilankan.com">sujithw@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Cargo Tracing (Irregularity Handling) 0800-1630hrs - only week days</td>\n' +
-        '      <td><p>SITA CMBFLUL</p>\n' +
-        '        <p>TEL 00 94 1 9733 2458</p>\n' +
-        '        <p>MOB 0094710212462</p>\n' +
-        '        <p>FAX 00 94 1 9733 5267</p>\n' +
-        '        <p>E mail <a href="cgotrace@srilankan.com">cgotrace@srilankan.com</a></p></td></tr>\n' +
-        '    <tr><td>Customer Support Unit (24 hours)</td>\n' +
-        '      <td><p>TEL 0094 1 9733 3222</p>\n' +
-        '        <p>FAX 0094 1 9733 5268</p>\n' +
-        '        <p>E mail <a href="customersupportunit@srilankan.com">customersupportunit@srilankan.com</a></p></td>\n' +
-        '    </tr>\n' +
-        '  </tbody>\n' +
-        '</table>',
-    },
+    // {
+    //   id: '1',
+    //   thumb_view_type:"",
+    //   thumb_btn_redirect:"on",
+    //   thumb_title: 'Contact Details',
+    //   pdf_visibility:"d-none",
+    //   thumb_images: [
+    //     'assets/images/cargo-center/ContactDetails.jpg'
+    //   ],
+    //   button_visibility:'',
+    //   thumb_btn_one_label:'Book Now',
+    //   thumb_btn_one_resources:'',
+    //   thumb_btn_one_redirectLink:'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+    //   thumb_btn_two_label:'Request Quote',
+    //   thumb_btn_two_resources:'',
+    //   thumb_btn_two_redirectLink:'/products/request-quote',
+    //   thumb_btn_two_icon:'',
+    //   thumb_content:'<h4><b>Customer Support Unit (CSU)</b></h4>\n' +
+    //     '\n' +
+    //     '<p>SriLankan Cargo Customer support Unit is operational 24/7 and any information related to outbound or inbound shipment could be obtained through below contact numbers.</p>\n' +
+    //     '\t<p style="margin-left: 50px;">Tel: 0094 19733 3222/2328/2329</p>\n' +
+    //     '\t<p style="margin-left: 50px;">e-mail:&nbsp;<a href="mailto:customersupportunit@srilankan.com">customersupportunit@srilankan.com</a></p>\n' +
+    //     '<p><br></p>\n' +
+    //     '\n' +
+    //     '<h4><b>Other Important Contacts</b></h4>\n' +
+    //     '\n' +
+    //     '<table class="table table-bordered">\n' +
+    //     '  <tbody>\n' +
+    //     '    <tr><td style="text-align: center; "><b>Section</b></td>\n' +
+    //     '      <td style="text-align: center; "><b>Telex/Phone/Fax/e-mail</b></td>\n' +
+    //     '    </tr>\n' +
+    //     '    <tr><td>Capacity Control</td>\n' +
+    //     '      <td><p>SITA HDQFCUL</p><p>E mail<a href="capcon@srilankan.com">capcon@srilankan.com</a></p></td>\n' +
+    //     '    </tr>\n' +
+    //     '    <tr><td>Bag It</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 3255</p>\n' +
+    //     '        <p>MOB 0094 71 021 3255</p>\n' +
+    //     '        <p>E mail <a href="hashir.mohamed@srilankan.com"><u>hashir.mohamed@srilankan.com</u></a></p></td>\n' +
+    //     '    </tr>\n' +
+    //     '    <tr><td>Cargo Manager Admin &amp; Loigstics</td>\n' +
+    //     '      \t<td><p>SITA CMBDGUL</p>\n' +
+    //     '        <p>TEL 0094 1 9733 3269</p>\n' +
+    //     '        <p>MOB 0094 71 021 3269</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5268</p>\n' +
+    //     '        <p>E mail <a href="thusharaw@srilankan.com"><u>thusharaw@srilankan.com</u></a></p></td>\n' +
+    //     '    </tr>\n' +
+    //     '    <tr>\n' +
+    //     '      <td>Manager Cargo Operations</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 2451</p>\n' +
+    //     '        <p>MOB 0094 71 021 2451</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5275</p>\n' +
+    //     '        <p>E mail <a href="shehan@srilankan.com">shehan@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Duty Airport Manager (24 Hours)</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 2449</p>\n' +
+    //     '        <p>MOB 0094 71 021 2449<br></p>\n' +
+    //     '        <p>FAX 0094 1 9733 5267<br></p>\n' +
+    //     '        <p>E mail <a href="dmcargo@srilankan.com">dmcargo@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Dangerous Goods Unit (24 Hours)</td>\n' +
+    //     '      <td><p>SITA CMBDGUL</p>\n' +
+    //     '        <p>TEL 0094 1 9733 2455</p>\n' +
+    //     '        <p>MOB 0094 71 021 2455</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5288</p>\n' +
+    //     '        <p>E mail <a href="cargodg@srilankan.com">cargodg@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Cargo Manager Standards &amp; Procedures</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 2442</p>\n' +
+    //     '        <p>MOB 0094 71 021 2442</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5268</p>\n' +
+    //     '        <p>E mail <a href="arewatteu@srilankan.com">arewatteu@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Cargo Manager-Overseas Operations (SriLankan Airlines)</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 2466</p>\n' +
+    //     '        <p>MOB 0094 71 021 2466</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5268</p>\n' +
+    //     '        <p>E mail <a href="sujithw@srilankan.com">sujithw@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Cargo Tracing (Irregularity Handling) 0800-1630hrs - only week days</td>\n' +
+    //     '      <td><p>SITA CMBFLUL</p>\n' +
+    //     '        <p>TEL 00 94 1 9733 2458</p>\n' +
+    //     '        <p>MOB 0094710212462</p>\n' +
+    //     '        <p>FAX 00 94 1 9733 5267</p>\n' +
+    //     '        <p>E mail <a href="cgotrace@srilankan.com">cgotrace@srilankan.com</a></p></td></tr>\n' +
+    //     '    <tr><td>Customer Support Unit (24 hours)</td>\n' +
+    //     '      <td><p>TEL 0094 1 9733 3222</p>\n' +
+    //     '        <p>FAX 0094 1 9733 5268</p>\n' +
+    //     '        <p>E mail <a href="customersupportunit@srilankan.com">customersupportunit@srilankan.com</a></p></td>\n' +
+    //     '    </tr>\n' +
+    //     '  </tbody>\n' +
+    //     '</table>',
+    // },
     {
       id: '1',
       thumb_view_type:"",

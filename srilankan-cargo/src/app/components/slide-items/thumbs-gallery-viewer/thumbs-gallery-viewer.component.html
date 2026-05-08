@@ -29,6 +29,24 @@
         </div>
         <div style="color: #7E7E7E !important;" class="col-md-12 flight-context {{textHeight}}" [innerHTML]="thumbGalleryData.thumb_content
         "></div>
+        <!-- <div class="security-box px-5 py-2" *ngIf="thumbGalleryData.thumb_security_info && thumbGalleryData.thumb_security_info == '1'">
+            <div class="row m-0 col-12">
+                <div class="col-lg-6 col-md-6 col-sm-12 lbl" *ngFor="let sec of security_features">
+                    <div class="security-info py-2">
+                        <img src="{{sec.imgUrl}}" style="margin-right: 10px; width: 25px; height: 25px" />
+                        <span>{{sec.feature}}</span>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <div class="security-box px-5 py-2"  *ngIf="thumbGalleryData.thumb_security_info && thumbGalleryData.thumb_security_info == '1'">
+            <ul style="list-style-type: none; padding: 0; margin: 0;" *ngFor="let sec of security_features">
+              <li style="display: flex; align-items: center;" class="py-2" *ngIf="thumbGalleryData.id == sec.procatid">
+                <img src="{{sec.imgUrl}}" style="margin-right: 10px; width: 25px; height: 25px" />
+                <span>{{sec.feature}}</span>
+              </li>
+            </ul>
+        </div>
         <!-- Buttons Handlers -->
         <div *ngIf="thumbRedirectType==false" class="button-section {{thumbGalleryData.button_visibility}}">
             <button (click)="openSeatMapModal(thumbGalleryData.thumb_btn_one_resources)"

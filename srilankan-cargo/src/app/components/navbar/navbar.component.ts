@@ -94,7 +94,9 @@ export class NavbarComponent implements OnInit {
       id: '4',
       mainNavName: 'Login',
       mainNavLink:
-        'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
+        'https://srilankancargo.ibsplc.aero/icargoneoportal/app/main/#/app'
+        //'https://www.srilankancargo.com/icargologin/'
+        //'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
     },
   ];
 

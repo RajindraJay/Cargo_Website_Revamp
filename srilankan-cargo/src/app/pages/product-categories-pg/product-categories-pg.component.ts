@@ -33,6 +33,7 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_btn_redirect:"on",
         thumb_title: 'General Freight',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
@@ -51,11 +52,12 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_content:'<p>Experience the most reliable global distribution air cargo service for general freight on all SriLankan Airlines flights. Register here (link) to make instant reservations online or contact your nearest SriLankan Cargo Office for further assistance.<br></p>',
       },
       {
-        id: '1',
+        id: '2',
         thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Dangerous Goods',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
@@ -74,11 +76,12 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_content:'<p>Our team of experts is trained in accordance with IATA laws and regulations to provide the safest and the most secure carriage of dangerous air cargo, complying with all international standards, regulations, and requirements.&nbsp;&nbsp;<br></p>',
       },
       {
-        id: '1',
+        id: '3',
         thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Live Animals',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
@@ -97,11 +100,12 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_content:'<p>We regularly move beloved pets,other valuable livestock, and live animals including birds, fish and more! Your precious live cargo will enjoy the best possible care and handling, complying with all IATA standards for comfort, feeding, hygiene, safety and beyond. We’re also able to assist you with certification and documentation for the movement of live animals across international borders, worldwide.<br></p>',
       },
       {
-        id: '1',
+        id: '4',
         thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Perishables ',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-1.jpg',
           'assets/images/product-categories-page/product-2.jpg',
@@ -120,11 +124,12 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_content:'<p>Our team of experts worldwide is fully-equipped, end-to-end, to ensure that your perishables, including fish, meat, dairy, fruit, vegetables and more, arrive in the freshest form.&nbsp;<br></p>',
       },
       {
-        id: '1',
+        id: '5',
         thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Valuables',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-3.jpg',
           'assets/images/product-categories-page/product-1.jpg',
@@ -144,11 +149,12 @@ export class ProductCategoriesPgComponent implements OnInit {
         thumb_content:'<p>We’re experts in the secure carriage of valuable items, including banknotes, jewellery and gemstones. From acceptance to final delivery at the destination, SriLankan Cargo provides seamless secure carriage, end-to-end, including high-security storage areas and constant surveillance for maximum trust and security.&nbsp;<br></p>',
       },
       {
-        id: '1',
+        id: '6',
         thumb_view_type:"slider",
         thumb_btn_redirect:"on",
         thumb_title: 'Vulnerables ',
         thumb_images_visibility:'',
+        thumb_security_info:'1',
         thumb_images: [
           'assets/images/product-categories-page/product-2.jpg',
           'assets/images/product-categories-page/product-1.jpg',

@@ -223,7 +223,7 @@ export class FlightScheduleComponent implements AfterViewInit {
 
     if(originValue!=='' && destValue!==''){
       this.modelOrigin = this.origin;
-      this.get_arrivalairports(this.origin);
+      //this.get_arrivalairports(this.origin);
       this.modelDestination = this.destination;
       this.findShedule();
     }

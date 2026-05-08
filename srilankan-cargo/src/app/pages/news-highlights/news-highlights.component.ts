@@ -241,6 +241,10 @@ export class NewsHighlightsComponent implements OnInit {
     this.contentServices.getAllComponents(this.data).subscribe((result) => {
       this.recentNewsData = JSON.parse(result[0].subComponent);
       this.allNewsData = JSON.parse(result[1].subComponent);
+      this.getTopNews();
+       this.allNewsData.sort((a, b) => +b.SequenceNo - +a.SequenceNo);
+       this.recentNewsData.sort((a, b) => +b.SequenceNo - +a.SequenceNo);
+
       const currentDate = new Date();
       var startDate = new Date(
         currentDate.getFullYear(),
@@ -257,7 +261,7 @@ export class NewsHighlightsComponent implements OnInit {
       } else {
         this.Isvisible = true;
       }
-      this.getTopNews();
+      
     });
     this.getTopNews();
     const currentDate = new Date();

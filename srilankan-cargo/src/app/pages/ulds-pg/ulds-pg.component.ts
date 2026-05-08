@@ -31,7 +31,7 @@ export class UldsPgComponent implements OnInit {
          },
          {
           label:"LD3 (AKE Series)",
-          desc:"Half width lower deck container suitable for wide-bodied aircraft (A340, A330)",
+          desc:"Half width lower deck container suitable for wide-bodied aircraft (A330)",
           uld_img:"assets/images/ulds-page/product-4.png",
           volume_val:"4.3 cubic metres",
           stw_val:"80 kg",

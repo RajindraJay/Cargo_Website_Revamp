@@ -1,6 +1,7 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { SwiperComponent } from 'swiper/angular';
 import lgZoom from 'lightgallery/plugins/zoom';
+import { ContentServices } from 'src/content.service';
 import {
   ModalDismissReasons,
   NgbActiveModal,
@@ -48,7 +49,7 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     navigation: true,
   };
 
-  constructor(config: NgbModalConfig, private modalService: NgbModal,private router:Router) {
+  constructor(config: NgbModalConfig, private modalService: NgbModal,private router:Router,private contentServices: ContentServices) {
     config.backdrop = 'static';
     config.keyboard = false;
   }
@@ -74,7 +75,13 @@ export class ThumbsGalleryViewerComponent implements OnInit {
    * Text content adjustments
    */
   textHeight='';
-
+  procatid: any;
+  data: any = {
+    PageCode: 'PA002',
+    InnerPageCode: 'IP008',
+    CompoentList: ['COM079'],
+    LanguageCode: 'CLG001',
+  };
   ngOnInit(): void { 
     
     if(this.thumbGalleryData.thumb_images.length==0){
@@ -96,9 +103,81 @@ export class ThumbsGalleryViewerComponent implements OnInit {
     }else{
       this.textHeight='text-height';
     }
-    
+   
+    this.contentServices.getAllComponents(this.data).subscribe((result) => {
+      this.security_features = JSON.parse(result[0].subComponent);
+    });
   }
+  security_features = [
+    {
+      procatid: '1',
+      secid: '1',
+      imgUrl: 'assets/images/product-categories/security/Icon-11.jpg',
+      feature: '24/7 security surveillance at all stages',
+    },
+    {
+      procatid: '1',
+      secid: '2',
+      imgUrl: 'assets/images/product-categories/security/Icon-12.jpg',
+      feature: 'Secured vaults',
+    },
+    {
+      procatid: '1',
+      secid: '3',
+      imgUrl: 'assets/images/product-categories/security/Icon-13.jpg',
+      feature: 'Authorised security personnel',
+    },
+    {
+      procatid: '1',
+      secid: '4',
+      imgUrl: 'assets/images/product-categories/security/Icon-14.jpg',
+      feature: 'IATA qualified handling staff',
+    },
+    {
+      procatid: '1',
+      secid: '5',
+      imgUrl: 'assets/images/product-categories/security/Icon-15.jpg',
+      feature: 'Security escort service',
+    },
+    {
+      procatid: '1',
+      secid: '6',
+      imgUrl: 'assets/images/product-categories/security/Icon-16.jpg',
+      feature: 'Priority booking and priority uplift',
+    },
+    {
+      procatid: '1',
+      secid: '7',
+      imgUrl: 'assets/images/product-categories/security/Icon-17.jpg',
+      feature: 'Milestone updates',
+    },
+    {
+      procatid: '1',
+      secid: '8',
+      imgUrl: 'assets/images/product-categories/security/Icon-18.jpg',
+      feature: '24/7 dedicated Call Centre',
+    },
+    {
+      procatid: '2',
+      secid: '1',
+      imgUrl: 'assets/images/product-categories/security/Icon-11.jpg',
+      feature: '24/7 security surveillance at all stages',
+    },
+    {
+      procatid: '2',
+      secid: '2',
+      imgUrl: 'assets/images/product-categories/security/Icon-12.jpg',
+      feature: 'Secured vaults',
+    },
+    {
+      procatid: '2',
+      secid: '3',
+      imgUrl: 'assets/images/product-categories/security/Icon-12.jpg',
+      feature: 'Secured vaults',
+    },
+  ]
 
+  
   
   redirectTo(url:string,optionName:string){
    

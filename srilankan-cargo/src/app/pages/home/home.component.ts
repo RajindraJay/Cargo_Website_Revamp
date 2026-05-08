@@ -178,9 +178,10 @@ export class HomeComponent implements OnInit {
   product_category = [
     {
       category_id: '1',
-      category_name: 'General Cargo',
+      category_name: 'Freshness Class',
       category_desc:
-        'General freight carried efficiently and reliably, worldwide',
+          'Specialist in perishable cargo',
+        //'General freight carried efficiently and reliably, worldwide',
       category_image: 'assets/images/product-categories/product-1-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
@@ -190,9 +191,10 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '2',
-      category_name: 'Dangerous Goods',
+      category_name: 'Wellness Class',
       category_desc:
-        "We're experts in carrying dangerous goods, safely and responsibly",
+      'Specialist in pharmaceutical cargo',
+        //"We're experts in carrying dangerous goods, safely and responsibly",
       category_image: 'assets/images/product-categories/product-2-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
@@ -202,10 +204,11 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '3',
-      category_name: 'Live Animals',
+      category_name: 'Guardian Class',
       category_desc:
-        'We handle beloved pets, precious livestock, and live animals with care and dignity, ensuring comfort and safety',
-      category_image: 'aassets/images/product-categories/product-3-new.jpg',
+      'Specialist in live animal cargo',
+        //'We handle beloved pets, precious livestock, and live animals with care and dignity, ensuring comfort and safety',
+      category_image: 'assets/images/product-categories/product-3-new.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
         'http://www.srilankanskychain.aero/skychain/app?service=page/nwp:Login',
@@ -214,9 +217,10 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '4',
-      category_name: 'Perishables',
+      category_name: 'Precious Class',
       category_desc:
-        'Your perishables will arrive fresh with us, and always on time',
+      'Specialist in valuable and vulnerable cargo',
+        //'Your perishables will arrive fresh with us, and always on time',
       category_image: 'assets/images/product-categories/product-4-new_011.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
@@ -226,8 +230,9 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '5',
-      category_name: 'Valuables',
-      category_desc: 'We ensure the highest security for your valuables',
+      category_name: 'ULX',
+      category_desc: '',
+      //'We ensure the highest security for your valuables',
       category_image: 'assets/images/product-categories/product-5-new_edited.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
@@ -237,8 +242,9 @@ export class HomeComponent implements OnInit {
     },
     {
       category_id: '6',
-      category_name: 'Vulnerables',
-      category_desc: "We're specialists in moving vulnerable items",
+      category_name: 'Bag-It',
+      category_desc: '',
+      //"We're specialists in moving vulnerable items",
       category_image: 'assets/images/product-categories/product-6-new_edited.jpg',
       category_btn1txt: 'Book Now',
       category_btn1txtURL:
@@ -278,18 +284,21 @@ export class HomeComponent implements OnInit {
       service_id: '1',
       lgcardText: 'Bag It services',
       lgcardImage: 'assets/images/special-services/service-1.png',
+      lgdesktopImage: 'assets/images/special-services/special-service-1.png',
       lgcardURLIndex: '0',
     },
     {
       service_id: '2',
       lgcardText: 'UL-Express (ULX)',
       lgcardImage: 'assets/images/special-services/service-2.png',
+      lgdesktopImage: 'assets/images/special-services/special-service-1.png',
       lgcardURLIndex: '1',
     },
     {
       service_id: '3',
       lgcardText: 'Charter Flights',
       lgcardImage: 'assets/images/special-services/service-3.png',
+      lgdesktopImage: 'assets/images/special-services/special-service-1.png',
       lgcardURLIndex: '2',
     },
   ];
@@ -314,7 +323,29 @@ export class HomeComponent implements OnInit {
       },
     },
   };
-
+/*----Special Serv New section----*/
+specialServ: SwiperOptions = {
+  spaceBetween: 90,
+  effect: 'fade',
+  centeredSlides: true,
+  autoplay: {
+    delay: 5500,
+    disableOnInteraction: false,
+  },
+  pagination: {
+    clickable: true,
+  },
+  navigation: true,
+  // breakpoints: {
+  //   slidesPerView: 1,
+  // },
+  on: {
+    slideChange: () => {
+      //console.log("slide changed");
+      //$.getScript('../assets/scripts/mainCaroselAnimation.js');
+    },
+  },
+};
   /*----our network section-----*/
   our_network = [
     {

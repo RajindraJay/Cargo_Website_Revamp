@@ -26,6 +26,7 @@ import { SpecialServicesComponent } from './pages/special-services/special-servi
 import { StatisticsComponent } from './pages/statistics/statistics.component';
 import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
+import { ContactDetailsComponent } from './pages/contact-details/contact-details.component';
 
 
 const routes: Routes = [
@@ -355,6 +356,23 @@ const routes: Routes = [
         component:HelpSupportComponent,
         path:'help-support',
         children:[
+          {
+            component:ContactDetailsComponent,
+            path: 'contact-details',
+            data: {
+              title: 'Contact Details',
+              breadcrumb: [
+                {
+                  label: 'Home',
+                  url: '/home'
+                },
+                {
+                  label: 'Help & Support / Contact Details',
+                  url: ''
+                }
+              ]
+            },
+          },
           {
             component:VolumeCalculatorComponent,
             path: 'volume-calculator',

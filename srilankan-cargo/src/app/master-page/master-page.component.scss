@@ -1,7 +1,90 @@
 $light-blue: #0088dd;
 $dark-blue: #153d8a;
 $dark:#212121;
-
+.floating-btn {
+    position: fixed;
+    right: 3rem;
+    bottom: 4rem;
+    z-index: 1000;
+  }
+  .open-button {
+    background-color: #555;
+    color: white;
+    padding: 16px 20px;
+    border: none;
+    cursor: pointer;
+    opacity: 0.8;
+    position: fixed;
+    bottom: 23px;
+    right: 28px;
+    width: 280px;
+  }
+  
+  /* The popup chat - hidden by default */
+  .chat-popup {
+    display: none;
+    position: fixed;
+    bottom: 125px;
+    right: 15px;
+    border: 3px solid #f1f1f1;
+    z-index: 1000;
+    width: 312px;
+    height: 427px;
+    background-color: white;
+  }
+  .fa {
+    display: inline-block;
+    font: normal normal normal 14px / 1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  // /* Add styles to the form container */
+  // .form-container {
+  //   max-width: 300px;
+  //   padding: 10px;
+  //   background-color: white;
+  // }
+  
+  // /* Full-width textarea */
+  // .form-container textarea {
+  //   width: 100%;
+  //   padding: 15px;
+  //   margin: 5px 0 22px 0;
+  //   border: none;
+  //   background: #f1f1f1;
+  //   resize: none;
+  //   min-height: 400px;
+  // }
+  
+  // /* When the textarea gets focus, do something */
+  // .form-container textarea:focus {
+  //   background-color: #ddd;
+  //   outline: none;
+  // }
+  
+  // /* Set a style for the submit/send button */
+  // .form-container .btn {
+  //   background-color: #04AA6D;
+  //   color: white;
+  //   padding: 16px 20px;
+  //   border: none;
+  //   cursor: pointer;
+  //   width: 100%;
+  //   margin-bottom:10px;
+  //   opacity: 0.8;
+  // }
+  
+  // /* Add a red background color to the cancel button */
+  // .form-container .cancel {
+  //   background-color: red;
+  // }
+  
+  // /* Add some hover effects to buttons */
+  // .form-container .btn:hover, .open-button:hover {
+  //   opacity: 1;
+  // }
 
 
 

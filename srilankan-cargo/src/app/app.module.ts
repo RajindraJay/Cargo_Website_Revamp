@@ -78,6 +78,10 @@ import { SingleNewsPageComponent } from './pages/single-news-page/single-news-pa
 import { NgxSkeletonLoaderModule } from 'ngx-skeleton-loader';
 import { PreloaderComponent } from './components/preloader/preloader.component';
 import { NetworkMapModalComponent } from './components/network-map-modal/network-map-modal.component';
+import { SpecialServicesNewComponent } from './components/special-services-new/special-services-new.component';
+import { ContactModelComponent } from './components/contact-model/contact-model.component';
+import { ContactDetailsComponent } from './pages/contact-details/contact-details.component';
+import { VerticalContactTabComponent } from './components/vertical-contact-tab/vertical-contact-tab.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -130,6 +134,10 @@ import { NetworkMapModalComponent } from './components/network-map-modal/network
         SingleNewsPageComponent,
         PreloaderComponent,
         NetworkMapModalComponent,
+        SpecialServicesNewComponent,
+        ContactModelComponent,
+        ContactDetailsComponent,
+        VerticalContactTabComponent
     ],
     providers: [],
     bootstrap: [AppComponent],

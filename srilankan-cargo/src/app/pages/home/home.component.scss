@@ -152,8 +152,23 @@ $widget-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
     height: 2rem;
   }
 
-  .swiper-button-prev{
-    margin-left: -0.5rem;
+  //.swiper-button-prev{
+    //margin-left: -0.5rem;
+  //}
+  /*--- new change for Special service 20th March 2024---*/
+  .desktop-service{
+    display: block;
+  }
+  .mobile-service{
+    display: none;
+  }
+  @media(max-width: 768px){
+    .desktop-service{
+      display: none;
+    }
+    .mobile-service{
+      display: block;
+    }
   }
 
   .swiper-button-next{

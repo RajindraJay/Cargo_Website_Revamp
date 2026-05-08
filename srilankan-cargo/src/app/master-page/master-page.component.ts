@@ -1,5 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ContentServices } from 'src/content.service';
+import { NgbActiveModal, NgbModal, NgbModalConfig } from '@ng-bootstrap/ng-bootstrap';
+import { ContactModelComponent } from '../components/contact-model/contact-model.component';
 declare let $:any
 
 // declare function test():any;
@@ -117,6 +119,10 @@ export class MasterPageComponent implements OnInit {
       dropDown:"menu-item-has-children has-droupdown",
       subNavs:[
         {
+          subNavName:"Contact Us",
+          subNavLink:"/help-support/contact-details"
+        },
+        {
           subNavName:"Volume Calculator",
           subNavLink:"/help-support/volume-calculator"
         },
@@ -173,12 +179,23 @@ subNavLink = [{
     LanguageCode : "CLG001",
   }
   newsHeadlineList: any;
-  constructor(private contentService:ContentServices) {
+  constructor(private contentService:ContentServices,private modalService: NgbModal) {
     // this.city=test();
     // console.log(this.city);
    }
-
+   openContactModal(){
+    $("#myForm").css("display", "block");
+    $('#open').hide();
+    $('#close').show();
+   }
+  
+  closeForm() {
+    $('#myForm').hide();
+    $('#open').show();
+    $('#close').hide();
+  }
   ngOnInit(): void {
+    $('#close').hide();
   //  // console.log(this.city);
   //   this.contentService.getAllComponents(this.datas).subscribe((result) => {
   //     this.navLinks = JSON.parse(result[0].subComponent);

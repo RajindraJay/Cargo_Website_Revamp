@@ -9,3 +9,24 @@
 
 <!-- footer section -->
 <app-footer [footer_data]="navLinks"></app-footer>
+<!-- Contact floating button -->
+<!-- <div class="floating-btn">
+    <button mat-fab color="light" id="open" mat-fab aria-label="Example icon button with a heart icon" (click)="openContactModal()">
+      <i class="fa fa-comments-o"></i>
+    </button>
+    <button mat-fab color="light" id="close" mat-fab aria-label="Example icon button with a heart icon" (click)="closeForm()">
+      <i class="fa fa-times"></i>
+    </button>
+  </div> -->
+  <!-- <button class="open-button" (click)="openForm()">Chat</button> -->
+
+<div class="chat-popup" id="myForm"> 
+<div style="width: 40vw !important;height: 20vh !important;"  class="copilot-chat">
+    <!-- <iframe src="https://copilotstudio.microsoft.com/environments/Default-0691cc66-52a1-4c62-83bf-0bf729644421/bots/cr145_copilotUlCargoChat/webchat?__version__=2" frameborder="0" style="width: 100%; height: 100%;"></iframe> -->
+         <!-- <iframe src="https://copilotstudio.microsoft.com/environments/Default-0691cc66-52a1-4c62-83bf-0bf729644421/bots/cr145_copilotUlCargoChat/webchat?__version__=2" frameborder="0" style="width: 100%; height: 100%;"></iframe> -->
+         <iframe src="https://copilotstudio.microsoft.com/environments/Default-0691cc66-52a1-4c62-83bf-0bf729644421/bots/cr145_project/webchat?__version__=2"frameborder="0" style="width: 100%; height: 100%;"></iframe>
+
+</div>
+   
+    <!-- <button type="button" class="btn cancel" (click)="closeForm()">Close</button> -->
+</div>
