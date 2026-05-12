@@ -27,6 +27,7 @@ import { StatisticsComponent } from './pages/statistics/statistics.component';
 import { UldsPgComponent } from './pages/ulds-pg/ulds-pg.component';
 import { VolumeCalculatorComponent } from './pages/volume-calculator/volume-calculator.component';
 import { ContactDetailsComponent } from './pages/contact-details/contact-details.component';
+import { CertificationsAndStandardsComponent } from './pages/certifications-and-standards/certifications-and-standards.component';
 
 
 const routes: Routes = [
@@ -193,6 +194,23 @@ const routes: Routes = [
                 },
                 {
                   label:'About Us / GSA-Advertisements',
+                  url:''
+                }
+              ]
+            }
+          },
+          {
+            component:CertificationsAndStandardsComponent,
+            path:'certifications-and-standards',
+            data:{
+              title:'Certifications & Standards',
+              breadcrumb:[
+                {
+                  label:'Home',
+                  url:'/home'
+                },
+                {
+                  label:'About Us / Certifications & Standards',
                   url:''
                 }
               ]

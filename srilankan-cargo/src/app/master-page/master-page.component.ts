@@ -56,6 +56,10 @@ export class MasterPageComponent implements OnInit {
         {
           subNavName:"GSA Advertisements",
           subNavLink:"/about-us/gsa-advertisement"
+        },
+        {
+          subNavName:"Certifications & Standards",
+          subNavLink:"/about-us/certifications-and-standards"
         }
       ],
     },

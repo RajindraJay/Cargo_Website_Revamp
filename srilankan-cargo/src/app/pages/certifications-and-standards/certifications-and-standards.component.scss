@@ -1,0 +1,394 @@
+.certifications-container {
+  padding: 0;
+}
+
+.heading-style-match {
+  font-family: 'Hind', sans-serif !important;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+// Committed Section
+.committed-section {
+  background-color: #f8f9fa;
+  
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #8e949c;
+    margin-bottom: 30px;
+  }
+
+  .section-description {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.8;
+  }
+}
+
+// Excellence Section
+.excellence-section {
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #8e949c;
+    margin-bottom: 40px;
+  }
+
+  .container {
+    position: relative;
+  }
+}
+
+.certifications-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 10px 0 50px;
+}
+
+.carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+}
+
+.certification-card {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #c9c9c9;
+  border-radius: 0;
+  padding: 32px 18px 28px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &.active-card {
+    background: #1188d9;
+    color: #ffffff;
+
+    h5,
+    .cert-description {
+      color: #ffffff;
+    }
+
+    .title-divider {
+      background: rgba(255, 255, 255, 0.85);
+    }
+  }
+
+  &.side-card {
+    color: #8e949c;
+
+    h5 {
+      color: #8e949c !important;
+      font-weight: 700;
+    }
+
+    .cert-description {
+      color: #8e949c !important;
+    }
+  }
+
+  .cert-image {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    
+    img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  h5 {
+    font-size: 18px;
+    font-weight: 600;
+    color: inherit;
+    margin-bottom: 10px;
+    line-height: 1.35;
+    min-height: 72px;
+  }
+
+  .title-divider {
+    width: 80%;
+    height: 1px;
+    background: #222;
+    margin: 0 0 16px;
+  }
+
+  .cert-description {
+    font-size: 14px;
+    color: inherit;
+    line-height: 1.5;
+  }
+}
+
+.carousel-arrow {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #cfcfcf;
+  font-size: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  z-index: 1;
+
+  i {
+    line-height: 1;
+  }
+}
+
+.carousel-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.carousel-dot {
+  width: 2px;
+  height: 2px;
+  border-radius: 30%;
+  border: none;
+  background: #d2d2d2;
+  padding: 0;
+
+  &.active-dot {
+    background: #8f8f8f;
+  }
+}
+
+// Achievements Timeline Section
+.achievements-section {
+  background-color: #f8f9fa;
+  
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #8e949c;
+    margin-bottom: 40px;
+  }
+}
+
+.achievements-timeline {
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, #0088DD, #0066AA);
+    z-index: 0;
+  }
+}
+
+.achievement-item {
+  position: relative;
+  margin-bottom: 30px;
+  padding-left: 80px;
+  z-index: 1;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 20px; /* center aligns with the vertical line at 30px */
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border: 3px solid #0088DD;
+  border-radius: 50%;
+  z-index: 2;
+  box-sizing: border-box;
+  display: block;
+}
+
+.achievement-year {
+  background: #ffffff;
+  color: #2d3138;
+  padding: 15px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 1px solid #d9d9d9;
+
+  &.has-awards {
+    background: linear-gradient(135deg, #0088DD, #0066AA);
+    color: #ffffff;
+    border-color: transparent;
+  }
+
+  &.no-awards {
+    background: #ffffff;
+    color: #2d3138;
+  }
+  
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 136, 221, 0.3);
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  i {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+  }
+}
+
+.achievement-awards {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-top: none;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  
+  &.expanded {
+    max-height: 1000px;
+    padding: 20px;
+  }
+}
+
+.award-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  
+  &:last-child {
+    border-bottom: none;
+  }
+
+  .award-icon {
+    color: #0088DD;
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 16px;
+  }
+
+  span {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+    flex: 1;
+  }
+}
+
+// Responsive
+@media (max-width: 1200px) {
+  .excellence-section .container {
+    padding: 0 60px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .excellence-section .container {
+    padding: 0 15px !important;
+  }
+
+  .certifications-carousel {
+    flex-wrap: wrap;
+    padding: 20px 0 40px;
+  }
+
+  .carousel-arrow {
+    display: none;
+  }
+
+  .carousel-viewport {
+    order: 1;
+    width: 100%;
+  }
+
+  .carousel-dots {
+    bottom: 8px;
+  }
+
+  .certification-card {
+    padding: 20px 15px;
+    
+    .cert-image {
+      height: 140px;
+    }
+
+    h5 {
+      font-size: 15px;
+      min-height: 54px;
+    }
+
+    .cert-description {
+      font-size: 12px;
+    }
+  }
+
+  .achievements-timeline {
+    &::before {
+      left: 20px;
+    }
+  }
+
+  .timeline-marker {
+    left: 6px;
+    width: 18px;
+    height: 18px;
+    border-width: 3px;
+  }
+
+  .achievement-item {
+    padding-left: 60px;
+  }
+
+  .achievement-year {
+    padding: 12px 15px;
+    
+    h4 {
+      font-size: 16px;
+    }
+
+    i {
+      font-size: 16px;
+    }
+  }
+}

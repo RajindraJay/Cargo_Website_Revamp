@@ -82,6 +82,7 @@ import { SpecialServicesNewComponent } from './components/special-services-new/s
 import { ContactModelComponent } from './components/contact-model/contact-model.component';
 import { ContactDetailsComponent } from './pages/contact-details/contact-details.component';
 import { VerticalContactTabComponent } from './components/vertical-contact-tab/vertical-contact-tab.component';
+import { CertificationsAndStandardsComponent } from './pages/certifications-and-standards/certifications-and-standards.component';
 @NgModule({
     declarations: [
         AppComponent,
@@ -137,7 +138,8 @@ import { VerticalContactTabComponent } from './components/vertical-contact-tab/v
         SpecialServicesNewComponent,
         ContactModelComponent,
         ContactDetailsComponent,
-        VerticalContactTabComponent
+        VerticalContactTabComponent,
+        CertificationsAndStandardsComponent
     ],
     providers: [],
     bootstrap: [AppComponent],
